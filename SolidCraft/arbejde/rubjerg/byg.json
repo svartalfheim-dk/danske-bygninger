@@ -1,0 +1,9275 @@
+{
+ "commands": [
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Landskab",
+    "activate": true,
+    "grounded": true
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "sokkel_snit_Profil_1",
+    "offset": -0.99
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -7.8,
+      -7.0
+     ],
+     [
+      7.8,
+      -7.0
+     ],
+     [
+      8.5,
+      -6.3
+     ],
+     [
+      8.5,
+      6.3
+     ],
+     [
+      7.8,
+      7.0
+     ],
+     [
+      -7.8,
+      7.0
+     ],
+     [
+      -8.5,
+      6.3
+     ],
+     [
+      -8.5,
+      -6.3
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6",
+     "l7",
+     "l8"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "sokkel_bund_Underlag_1",
+    "body_name": "sokkel_bund_Underlag_1",
+    "operation": "new",
+    "sketch": "sokkel_snit_Profil_1",
+    "distance": 0.792
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "sokkel_snit_Profil_2",
+    "offset": -0.198
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -7.8,
+      -7.0
+     ],
+     [
+      7.8,
+      -7.0
+     ],
+     [
+      8.5,
+      -6.3
+     ],
+     [
+      8.5,
+      6.3
+     ],
+     [
+      7.8,
+      7.0
+     ],
+     [
+      -7.8,
+      7.0
+     ],
+     [
+      -8.5,
+      6.3
+     ],
+     [
+      -8.5,
+      -6.3
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6",
+     "l7",
+     "l8"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "sokkel_grus_Grund_1",
+    "body_name": "sokkel_grus_Grund_1",
+    "operation": "new",
+    "sketch": "sokkel_snit_Profil_2",
+    "distance": 0.198
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "sokkel_snit_Profil_3",
+    "offset": -0.04
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -0.789258,
+      4.91844
+     ],
+     [
+      -2.314505,
+      6.046336
+     ],
+     [
+      -4.598145,
+      6.392602
+     ],
+     [
+      -6.767903,
+      5.824974
+     ],
+     [
+      -7.995006,
+      4.560269
+     ],
+     [
+      -7.810742,
+      3.08156
+     ],
+     [
+      -6.285495,
+      1.953664
+     ],
+     [
+      -4.001855,
+      1.607398
+     ],
+     [
+      -1.832097,
+      2.175026
+     ],
+     [
+      -0.604994,
+      3.439731
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6",
+     "l7",
+     "l8",
+     "l9",
+     "l10"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "sokkel_snit_Profil_4",
+    "offset": 0.74
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.965918,
+      4.349007
+     ],
+     [
+      -3.545512,
+      4.777608
+     ],
+     [
+      -4.413295,
+      4.909189
+     ],
+     [
+      -5.237803,
+      4.69349
+     ],
+     [
+      -5.704102,
+      4.212902
+     ],
+     [
+      -5.634082,
+      3.650993
+     ],
+     [
+      -5.054488,
+      3.222392
+     ],
+     [
+      -4.186705,
+      3.090811
+     ],
+     [
+      -3.362197,
+      3.30651
+     ],
+     [
+      -2.895898,
+      3.787098
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6",
+     "l7",
+     "l8",
+     "l9",
+     "l10"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.loft",
+   "params": {
+    "name": "sokkel_bund_Klit_1",
+    "body_name": "sokkel_bund_Klit_1",
+    "operation": "new",
+    "sections": [
+     {
+      "sketch": "sokkel_snit_Profil_3"
+     },
+     {
+      "sketch": "sokkel_snit_Profil_4"
+     }
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "sokkel_snit_Profil_5",
+    "offset": -0.04
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      7.496562,
+      5.38883
+     ],
+     [
+      5.369242,
+      6.234752
+     ],
+     [
+      2.184167,
+      6.494451
+     ],
+     [
+      -0.842075,
+      6.068731
+     ],
+     [
+      -2.553561,
+      5.120202
+     ],
+     [
+      -2.296562,
+      4.01117
+     ],
+     [
+      -0.169242,
+      3.165248
+     ],
+     [
+      3.015833,
+      2.905549
+     ],
+     [
+      6.042075,
+      3.331269
+     ],
+     [
+      7.753561,
+      4.279798
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6",
+     "l7",
+     "l8",
+     "l9",
+     "l10"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "sokkel_snit_Profil_6",
+    "offset": 0.56
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      4.460693,
+      4.961755
+     ],
+     [
+      3.652312,
+      5.283206
+     ],
+     [
+      2.441983,
+      5.381891
+     ],
+     [
+      1.292012,
+      5.220118
+     ],
+     [
+      0.641647,
+      4.859677
+     ],
+     [
+      0.739307,
+      4.438245
+     ],
+     [
+      1.547688,
+      4.116794
+     ],
+     [
+      2.758017,
+      4.018109
+     ],
+     [
+      3.907988,
+      4.179882
+     ],
+     [
+      4.558353,
+      4.540323
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6",
+     "l7",
+     "l8",
+     "l9",
+     "l10"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.loft",
+   "params": {
+    "name": "sokkel_sand_Klit_2",
+    "body_name": "sokkel_sand_Klit_2",
+    "operation": "new",
+    "sections": [
+     {
+      "sketch": "sokkel_snit_Profil_5"
+     },
+     {
+      "sketch": "sokkel_snit_Profil_6"
+     }
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "sokkel_snit_Profil_7",
+    "offset": -0.04
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      7.882535,
+      1.02766
+     ],
+     [
+      6.999497,
+      2.719505
+     ],
+     [
+      5.67739,
+      3.238902
+     ],
+     [
+      4.421214,
+      2.387461
+     ],
+     [
+      3.710786,
+      0.490403
+     ],
+     [
+      3.817465,
+      -1.72766
+     ],
+     [
+      4.700503,
+      -3.419505
+     ],
+     [
+      6.02261,
+      -3.938902
+     ],
+     [
+      7.278786,
+      -3.087461
+     ],
+     [
+      7.989214,
+      -1.190403
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6",
+     "l7",
+     "l8",
+     "l9",
+     "l10"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "sokkel_snit_Profil_8",
+    "offset": 0.41
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      6.622363,
+      0.173511
+     ],
+     [
+      6.286809,
+      0.816412
+     ],
+     [
+      5.784408,
+      1.013783
+     ],
+     [
+      5.307061,
+      0.690235
+     ],
+     [
+      5.037099,
+      -0.030647
+     ],
+     [
+      5.077637,
+      -0.873511
+     ],
+     [
+      5.413191,
+      -1.516412
+     ],
+     [
+      5.915592,
+      -1.713783
+     ],
+     [
+      6.392939,
+      -1.390235
+     ],
+     [
+      6.662901,
+      -0.669353
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6",
+     "l7",
+     "l8",
+     "l9",
+     "l10"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.loft",
+   "params": {
+    "name": "sokkel_bund_Klit_3",
+    "body_name": "sokkel_bund_Klit_3",
+    "operation": "new",
+    "sections": [
+     {
+      "sketch": "sokkel_snit_Profil_7"
+     },
+     {
+      "sketch": "sokkel_snit_Profil_8"
+     }
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "sokkel_snit_Profil_9",
+    "offset": -0.04
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -3.967465,
+      -1.766755
+     ],
+     [
+      -4.850503,
+      -0.497872
+     ],
+     [
+      -6.17261,
+      -0.108323
+     ],
+     [
+      -7.428786,
+      -0.746904
+     ],
+     [
+      -8.139214,
+      -2.169698
+     ],
+     [
+      -8.032535,
+      -3.833245
+     ],
+     [
+      -7.149497,
+      -5.102128
+     ],
+     [
+      -5.82739,
+      -5.491677
+     ],
+     [
+      -4.571214,
+      -4.853096
+     ],
+     [
+      -3.860786,
+      -3.430302
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6",
+     "l7",
+     "l8",
+     "l9",
+     "l10"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "sokkel_snit_Profil_10",
+    "offset": 0.45
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -5.227637,
+      -2.407367
+     ],
+     [
+      -5.563191,
+      -1.925191
+     ],
+     [
+      -6.065592,
+      -1.777163
+     ],
+     [
+      -6.542939,
+      -2.019823
+     ],
+     [
+      -6.812901,
+      -2.560485
+     ],
+     [
+      -6.772363,
+      -3.192633
+     ],
+     [
+      -6.436809,
+      -3.674809
+     ],
+     [
+      -5.934408,
+      -3.822837
+     ],
+     [
+      -5.457061,
+      -3.580177
+     ],
+     [
+      -5.187099,
+      -3.039515
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6",
+     "l7",
+     "l8",
+     "l9",
+     "l10"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.loft",
+   "params": {
+    "name": "sokkel_sand_Klit_4",
+    "body_name": "sokkel_sand_Klit_4",
+    "operation": "new",
+    "sections": [
+     {
+      "sketch": "sokkel_snit_Profil_9"
+     },
+     {
+      "sketch": "sokkel_snit_Profil_10"
+     }
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "sokkel_snit_Profil_11",
+    "offset": -0.04
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      7.918354,
+      -4.187707
+     ],
+     [
+      6.433245,
+      -3.435776
+     ],
+     [
+      4.209701,
+      -3.204932
+     ],
+     [
+      2.097042,
+      -3.58335
+     ],
+     [
+      0.902231,
+      -4.426487
+     ],
+     [
+      1.081646,
+      -5.412293
+     ],
+     [
+      2.566755,
+      -6.164224
+     ],
+     [
+      4.790299,
+      -6.395068
+     ],
+     [
+      6.902958,
+      -6.01665
+     ],
+     [
+      8.097769,
+      -5.173513
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6",
+     "l7",
+     "l8",
+     "l9",
+     "l10"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "sokkel_snit_Profil_12",
+    "offset": 0.24
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      5.798975,
+      -4.567328
+     ],
+     [
+      5.234633,
+      -4.281595
+     ],
+     [
+      4.389687,
+      -4.193874
+     ],
+     [
+      3.586876,
+      -4.337673
+     ],
+     [
+      3.132848,
+      -4.658065
+     ],
+     [
+      3.201025,
+      -5.032672
+     ],
+     [
+      3.765367,
+      -5.318405
+     ],
+     [
+      4.610313,
+      -5.406126
+     ],
+     [
+      5.413124,
+      -5.262327
+     ],
+     [
+      5.867152,
+      -4.941935
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6",
+     "l7",
+     "l8",
+     "l9",
+     "l10"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.loft",
+   "params": {
+    "name": "sokkel_bund_Klit_5",
+    "body_name": "sokkel_bund_Klit_5",
+    "operation": "new",
+    "sections": [
+     {
+      "sketch": "sokkel_snit_Profil_11"
+     },
+     {
+      "sketch": "sokkel_snit_Profil_12"
+     }
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "sokkel_snit_Profil_13",
+    "offset": -0.04
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      2.987906,
+      -5.221646
+     ],
+     [
+      1.342244,
+      -4.6342
+     ],
+     [
+      -1.121682,
+      -4.453853
+     ],
+     [
+      -3.462737,
+      -4.749493
+     ],
+     [
+      -4.786717,
+      -5.408193
+     ],
+     [
+      -4.587906,
+      -6.178354
+     ],
+     [
+      -2.942244,
+      -6.7658
+     ],
+     [
+      -0.478318,
+      -6.946147
+     ],
+     [
+      1.862737,
+      -6.650507
+     ],
+     [
+      3.186717,
+      -5.991807
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6",
+     "l7",
+     "l8",
+     "l9",
+     "l10"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "sokkel_snit_Profil_14",
+    "offset": 0.13
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.639404,
+      -5.518225
+     ],
+     [
+      0.014053,
+      -5.294996
+     ],
+     [
+      -0.922239,
+      -5.226464
+     ],
+     [
+      -1.81184,
+      -5.338807
+     ],
+     [
+      -2.314952,
+      -5.589113
+     ],
+     [
+      -2.239404,
+      -5.881775
+     ],
+     [
+      -1.614053,
+      -6.105004
+     ],
+     [
+      -0.677761,
+      -6.173536
+     ],
+     [
+      0.21184,
+      -6.061193
+     ],
+     [
+      0.714952,
+      -5.810887
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6",
+     "l7",
+     "l8",
+     "l9",
+     "l10"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.loft",
+   "params": {
+    "name": "sokkel_sand_Klit_6",
+    "body_name": "sokkel_sand_Klit_6",
+    "operation": "new",
+    "sections": [
+     {
+      "sketch": "sokkel_snit_Profil_13"
+     },
+     {
+      "sketch": "sokkel_snit_Profil_14"
+     }
+    ]
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "sokkel_bund_Underlag_1",
+     "sokkel_bund_Klit_1",
+     "sokkel_bund_Klit_3",
+     "sokkel_bund_Klit_5"
+    ],
+    "color": "#d2c3ad"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "sokkel_grus_Grund_1"
+    ],
+    "color": "#e3cc99"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "sokkel_sand_Klit_2",
+     "sokkel_sand_Klit_4",
+     "sokkel_sand_Klit_6"
+    ],
+    "color": "#eed7ac"
+   }
+  },
+  {
+   "command": "component.activate.parent",
+   "params": {}
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Fundamentet",
+    "activate": true,
+    "grounded": true
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "fod_graa_Fundament_1",
+    "body_name": "fod_graa_Fundament_1",
+    "operation": "new",
+    "corner": [
+     -3.325,
+     -3.325,
+     0
+    ],
+    "length": 6.65,
+    "width": 6.65,
+    "height": 0.42
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "fod_puds_Fundament_2",
+    "body_name": "fod_puds_Fundament_2",
+    "operation": "new",
+    "corner": [
+     -3.15,
+     -3.15,
+     0.42
+    ],
+    "length": 6.3,
+    "width": 6.3,
+    "height": 0.52
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "fod_lys_Fundament_3",
+    "body_name": "fod_lys_Fundament_3",
+    "operation": "new",
+    "corner": [
+     -3.07,
+     -3.07,
+     0.94
+    ],
+    "length": 6.14,
+    "width": 6.14,
+    "height": 0.17999999999999994
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "fod_graa_Trin_1",
+    "body_name": "fod_graa_Trin_1",
+    "operation": "new",
+    "corner": [
+     -0.88,
+     -3.48,
+     0.0
+    ],
+    "length": 1.76,
+    "width": 0.3600000000000003,
+    "height": 0.63
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "fod_graa_Trin_2",
+    "body_name": "fod_graa_Trin_2",
+    "operation": "new",
+    "corner": [
+     -0.88,
+     -3.77,
+     0.0
+    ],
+    "length": 1.76,
+    "width": 0.3600000000000003,
+    "height": 0.42000000000000004
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "fod_graa_Trin_3",
+    "body_name": "fod_graa_Trin_3",
+    "operation": "new",
+    "corner": [
+     -0.88,
+     -4.06,
+     0.0
+    ],
+    "length": 1.76,
+    "width": 0.3599999999999999,
+    "height": 0.21000000000000002
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "fod_graa_Fundament_1",
+     "fod_graa_Trin_1",
+     "fod_graa_Trin_2",
+     "fod_graa_Trin_3"
+    ],
+    "color": "#aea79a"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "fod_puds_Fundament_2"
+    ],
+    "color": "#d1bd9e"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "fod_lys_Fundament_3"
+    ],
+    "color": "#eadabc"
+   }
+  },
+  {
+   "command": "component.activate.parent",
+   "params": {}
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Den hvide tårnkrop",
+    "activate": true,
+    "grounded": true
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "mur_snit_Profil_1",
+    "offset": 1.12
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.94,
+      -2.94
+     ],
+     [
+      2.94,
+      -2.94
+     ],
+     [
+      2.5,
+      -2.5
+     ],
+     [
+      -2.5,
+      -2.5
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "mur_snit_Profil_2",
+    "offset": 17.84
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.44,
+      -2.44
+     ],
+     [
+      2.44,
+      -2.44
+     ],
+     [
+      2.0,
+      -2.0
+     ],
+     [
+      -2.0,
+      -2.0
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.loft",
+   "params": {
+    "name": "mur_kalk_Mur_1",
+    "body_name": "mur_kalk_Mur_1",
+    "operation": "new",
+    "sections": [
+     {
+      "sketch": "mur_snit_Profil_1"
+     },
+     {
+      "sketch": "mur_snit_Profil_2"
+     }
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_puds_Fals_1",
+    "body_name": "mur_puds_Fals_1",
+    "operation": "new",
+    "corner": [
+     -0.415,
+     -2.8764473684210525,
+     4.695
+    ],
+    "length": 0.83,
+    "width": 0.08999999999999986,
+    "height": 1.5899999999999999
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_hul_Glug_1",
+    "body_name": "mur_hul_Glug_1",
+    "operation": "new",
+    "corner": [
+     -0.325,
+     -2.9164473684210526,
+     4.75
+    ],
+    "length": 0.65,
+    "width": 0.05999999999999961,
+    "height": 1.4800000000000004
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_kalk_Baenk_1",
+    "body_name": "mur_kalk_Baenk_1",
+    "operation": "new",
+    "corner": [
+     -0.47,
+     -2.9954473684210523,
+     4.66
+    ],
+    "length": 0.94,
+    "width": 0.17999999999999972,
+    "height": 0.08999999999999986
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_eg_Felt_1",
+    "body_name": "mur_eg_Felt_1",
+    "operation": "new",
+    "corner": [
+     -0.33,
+     -2.938447368421053,
+     5.6676
+    ],
+    "length": 0.66,
+    "width": 0.03000000000000025,
+    "height": 0.04600000000000026
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_puds_Fals_2",
+    "body_name": "mur_puds_Fals_2",
+    "operation": "new",
+    "corner": [
+     -0.415,
+     -2.745765550239234,
+     9.065
+    ],
+    "length": 0.83,
+    "width": 0.08999999999999986,
+    "height": 1.5899999999999999
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_hul_Glug_2",
+    "body_name": "mur_hul_Glug_2",
+    "operation": "new",
+    "corner": [
+     -0.325,
+     -2.7857655502392342,
+     9.12
+    ],
+    "length": 0.65,
+    "width": 0.05999999999999961,
+    "height": 1.4800000000000004
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_kalk_Baenk_2",
+    "body_name": "mur_kalk_Baenk_2",
+    "operation": "new",
+    "corner": [
+     -0.47,
+     -2.864765550239234,
+     9.03
+    ],
+    "length": 0.94,
+    "width": 0.17999999999999972,
+    "height": 0.08999999999999986
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_eg_Felt_2",
+    "body_name": "mur_eg_Felt_2",
+    "operation": "new",
+    "corner": [
+     -0.33,
+     -2.8077655502392345,
+     10.0376
+    ],
+    "length": 0.66,
+    "width": 0.03000000000000025,
+    "height": 0.045999999999999375
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_puds_Fals_3",
+    "body_name": "mur_puds_Fals_3",
+    "operation": "new",
+    "corner": [
+     -0.415,
+     -2.615980861244019,
+     13.405000000000001
+    ],
+    "length": 0.83,
+    "width": 0.08999999999999986,
+    "height": 1.5899999999999999
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_hul_Glug_3",
+    "body_name": "mur_hul_Glug_3",
+    "operation": "new",
+    "corner": [
+     -0.325,
+     -2.655980861244019,
+     13.46
+    ],
+    "length": 0.65,
+    "width": 0.05999999999999961,
+    "height": 1.4800000000000004
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_kalk_Baenk_3",
+    "body_name": "mur_kalk_Baenk_3",
+    "operation": "new",
+    "corner": [
+     -0.47,
+     -2.734980861244019,
+     13.370000000000001
+    ],
+    "length": 0.94,
+    "width": 0.17999999999999972,
+    "height": 0.08999999999999986
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_eg_Felt_3",
+    "body_name": "mur_eg_Felt_3",
+    "operation": "new",
+    "corner": [
+     -0.33,
+     -2.6779808612440195,
+     14.377600000000001
+    ],
+    "length": 0.66,
+    "width": 0.03000000000000025,
+    "height": 0.045999999999999375
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_puds_Fals_4",
+    "body_name": "mur_puds_Fals_4",
+    "operation": "new",
+    "corner": [
+     -0.415,
+     -2.5128110047846888,
+     16.855
+    ],
+    "length": 0.83,
+    "width": 0.08999999999999986,
+    "height": 0.8000000000000007
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_hul_Glug_4",
+    "body_name": "mur_hul_Glug_4",
+    "operation": "new",
+    "corner": [
+     -0.325,
+     -2.552811004784689,
+     16.91
+    ],
+    "length": 0.65,
+    "width": 0.05999999999999961,
+    "height": 0.6900000000000013
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_kalk_Baenk_4",
+    "body_name": "mur_kalk_Baenk_4",
+    "operation": "new",
+    "corner": [
+     -0.47,
+     -2.6318110047846885,
+     16.82
+    ],
+    "length": 0.94,
+    "width": 0.17999999999999972,
+    "height": 0.08999999999999986
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "mur_snit_Profil_3",
+    "offset": 1.12
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.94,
+      -2.94
+     ],
+     [
+      2.94,
+      -2.94
+     ],
+     [
+      2.5,
+      -2.5
+     ],
+     [
+      -2.5,
+      -2.5
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "mur_snit_Profil_4",
+    "offset": 17.84
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.44,
+      -2.44
+     ],
+     [
+      2.44,
+      -2.44
+     ],
+     [
+      2.0,
+      -2.0
+     ],
+     [
+      -2.0,
+      -2.0
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.loft",
+   "params": {
+    "name": "mur_kalk_Mur_2",
+    "body_name": "mur_kalk_Mur_2",
+    "operation": "new",
+    "sections": [
+     {
+      "sketch": "mur_snit_Profil_3"
+     },
+     {
+      "sketch": "mur_snit_Profil_4"
+     }
+    ]
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "mur_stilling_Vinkel_1",
+    "bodies": [
+     "mur_kalk_Mur_2"
+    ],
+    "angle": 90,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_puds_Fals_5",
+    "body_name": "mur_puds_Fals_5",
+    "operation": "new",
+    "corner": [
+     -0.415,
+     -2.920107655502392,
+     3.235
+    ],
+    "length": 0.83,
+    "width": 0.08999999999999986,
+    "height": 1.5900000000000003
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_hul_Glug_5",
+    "body_name": "mur_hul_Glug_5",
+    "operation": "new",
+    "corner": [
+     -0.325,
+     -2.960107655502392,
+     3.29
+    ],
+    "length": 0.65,
+    "width": 0.05999999999999961,
+    "height": 1.4799999999999995
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_kalk_Baenk_5",
+    "body_name": "mur_kalk_Baenk_5",
+    "operation": "new",
+    "corner": [
+     -0.47,
+     -3.039107655502392,
+     3.2
+    ],
+    "length": 0.94,
+    "width": 0.17999999999999972,
+    "height": 0.08999999999999986
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_eg_Felt_4",
+    "body_name": "mur_eg_Felt_4",
+    "operation": "new",
+    "corner": [
+     -0.33,
+     -2.9821076555023924,
+     4.2076
+    ],
+    "length": 0.66,
+    "width": 0.03000000000000025,
+    "height": 0.04600000000000026
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "mur_stilling_Vinkel_2",
+    "bodies": [
+     "mur_puds_Fals_5",
+     "mur_hul_Glug_5",
+     "mur_kalk_Baenk_5",
+     "mur_eg_Felt_4"
+    ],
+    "angle": 90,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_puds_Fals_6",
+    "body_name": "mur_puds_Fals_6",
+    "operation": "new",
+    "corner": [
+     -0.415,
+     -2.745765550239234,
+     9.065
+    ],
+    "length": 0.83,
+    "width": 0.08999999999999986,
+    "height": 1.5899999999999999
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_hul_Glug_6",
+    "body_name": "mur_hul_Glug_6",
+    "operation": "new",
+    "corner": [
+     -0.325,
+     -2.7857655502392342,
+     9.12
+    ],
+    "length": 0.65,
+    "width": 0.05999999999999961,
+    "height": 1.4800000000000004
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_kalk_Baenk_6",
+    "body_name": "mur_kalk_Baenk_6",
+    "operation": "new",
+    "corner": [
+     -0.47,
+     -2.864765550239234,
+     9.03
+    ],
+    "length": 0.94,
+    "width": 0.17999999999999972,
+    "height": 0.08999999999999986
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_eg_Felt_5",
+    "body_name": "mur_eg_Felt_5",
+    "operation": "new",
+    "corner": [
+     -0.33,
+     -2.8077655502392345,
+     10.0376
+    ],
+    "length": 0.66,
+    "width": 0.03000000000000025,
+    "height": 0.045999999999999375
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "mur_stilling_Vinkel_3",
+    "bodies": [
+     "mur_puds_Fals_6",
+     "mur_hul_Glug_6",
+     "mur_kalk_Baenk_6",
+     "mur_eg_Felt_5"
+    ],
+    "angle": 90,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_puds_Fals_7",
+    "body_name": "mur_puds_Fals_7",
+    "operation": "new",
+    "corner": [
+     -0.415,
+     -2.659641148325359,
+     11.945
+    ],
+    "length": 0.83,
+    "width": 0.08999999999999986,
+    "height": 1.5899999999999999
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_hul_Glug_7",
+    "body_name": "mur_hul_Glug_7",
+    "operation": "new",
+    "corner": [
+     -0.325,
+     -2.699641148325359,
+     12.0
+    ],
+    "length": 0.65,
+    "width": 0.05999999999999961,
+    "height": 1.4800000000000004
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_kalk_Baenk_7",
+    "body_name": "mur_kalk_Baenk_7",
+    "operation": "new",
+    "corner": [
+     -0.47,
+     -2.7786411483253586,
+     11.91
+    ],
+    "length": 0.94,
+    "width": 0.17999999999999972,
+    "height": 0.08999999999999986
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_eg_Felt_6",
+    "body_name": "mur_eg_Felt_6",
+    "operation": "new",
+    "corner": [
+     -0.33,
+     -2.721641148325359,
+     12.9176
+    ],
+    "length": 0.66,
+    "width": 0.03000000000000025,
+    "height": 0.045999999999999375
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "mur_stilling_Vinkel_4",
+    "bodies": [
+     "mur_puds_Fals_7",
+     "mur_hul_Glug_7",
+     "mur_kalk_Baenk_7",
+     "mur_eg_Felt_6"
+    ],
+    "angle": 90,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_puds_Fals_8",
+    "body_name": "mur_puds_Fals_8",
+    "operation": "new",
+    "corner": [
+     -0.415,
+     -2.5128110047846888,
+     16.855
+    ],
+    "length": 0.83,
+    "width": 0.08999999999999986,
+    "height": 0.8000000000000007
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_hul_Glug_8",
+    "body_name": "mur_hul_Glug_8",
+    "operation": "new",
+    "corner": [
+     -0.325,
+     -2.552811004784689,
+     16.91
+    ],
+    "length": 0.65,
+    "width": 0.05999999999999961,
+    "height": 0.6900000000000013
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_kalk_Baenk_8",
+    "body_name": "mur_kalk_Baenk_8",
+    "operation": "new",
+    "corner": [
+     -0.47,
+     -2.6318110047846885,
+     16.82
+    ],
+    "length": 0.94,
+    "width": 0.17999999999999972,
+    "height": 0.08999999999999986
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "mur_stilling_Vinkel_5",
+    "bodies": [
+     "mur_puds_Fals_8",
+     "mur_hul_Glug_8",
+     "mur_kalk_Baenk_8"
+    ],
+    "angle": 90,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "mur_snit_Profil_5",
+    "offset": 1.12
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.94,
+      -2.94
+     ],
+     [
+      2.94,
+      -2.94
+     ],
+     [
+      2.5,
+      -2.5
+     ],
+     [
+      -2.5,
+      -2.5
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "mur_snit_Profil_6",
+    "offset": 17.84
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.44,
+      -2.44
+     ],
+     [
+      2.44,
+      -2.44
+     ],
+     [
+      2.0,
+      -2.0
+     ],
+     [
+      -2.0,
+      -2.0
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.loft",
+   "params": {
+    "name": "mur_kalk_Mur_3",
+    "body_name": "mur_kalk_Mur_3",
+    "operation": "new",
+    "sections": [
+     {
+      "sketch": "mur_snit_Profil_5"
+     },
+     {
+      "sketch": "mur_snit_Profil_6"
+     }
+    ]
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "mur_stilling_Vinkel_6",
+    "bodies": [
+     "mur_kalk_Mur_3"
+    ],
+    "angle": 180,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_puds_Fals_9",
+    "body_name": "mur_puds_Fals_9",
+    "operation": "new",
+    "corner": [
+     -0.415,
+     -2.8764473684210525,
+     4.695
+    ],
+    "length": 0.83,
+    "width": 0.08999999999999986,
+    "height": 1.5899999999999999
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_hul_Glug_9",
+    "body_name": "mur_hul_Glug_9",
+    "operation": "new",
+    "corner": [
+     -0.325,
+     -2.9164473684210526,
+     4.75
+    ],
+    "length": 0.65,
+    "width": 0.05999999999999961,
+    "height": 1.4800000000000004
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_kalk_Baenk_9",
+    "body_name": "mur_kalk_Baenk_9",
+    "operation": "new",
+    "corner": [
+     -0.47,
+     -2.9954473684210523,
+     4.66
+    ],
+    "length": 0.94,
+    "width": 0.17999999999999972,
+    "height": 0.08999999999999986
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_eg_Felt_7",
+    "body_name": "mur_eg_Felt_7",
+    "operation": "new",
+    "corner": [
+     -0.33,
+     -2.938447368421053,
+     5.6676
+    ],
+    "length": 0.66,
+    "width": 0.03000000000000025,
+    "height": 0.04600000000000026
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "mur_stilling_Vinkel_7",
+    "bodies": [
+     "mur_puds_Fals_9",
+     "mur_hul_Glug_9",
+     "mur_kalk_Baenk_9",
+     "mur_eg_Felt_7"
+    ],
+    "angle": 180,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_puds_Fals_10",
+    "body_name": "mur_puds_Fals_10",
+    "operation": "new",
+    "corner": [
+     -0.415,
+     -2.615980861244019,
+     13.405000000000001
+    ],
+    "length": 0.83,
+    "width": 0.08999999999999986,
+    "height": 1.5899999999999999
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_hul_Glug_10",
+    "body_name": "mur_hul_Glug_10",
+    "operation": "new",
+    "corner": [
+     -0.325,
+     -2.655980861244019,
+     13.46
+    ],
+    "length": 0.65,
+    "width": 0.05999999999999961,
+    "height": 1.4800000000000004
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_kalk_Baenk_10",
+    "body_name": "mur_kalk_Baenk_10",
+    "operation": "new",
+    "corner": [
+     -0.47,
+     -2.734980861244019,
+     13.370000000000001
+    ],
+    "length": 0.94,
+    "width": 0.17999999999999972,
+    "height": 0.08999999999999986
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_eg_Felt_8",
+    "body_name": "mur_eg_Felt_8",
+    "operation": "new",
+    "corner": [
+     -0.33,
+     -2.6779808612440195,
+     14.377600000000001
+    ],
+    "length": 0.66,
+    "width": 0.03000000000000025,
+    "height": 0.045999999999999375
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "mur_stilling_Vinkel_8",
+    "bodies": [
+     "mur_puds_Fals_10",
+     "mur_hul_Glug_10",
+     "mur_kalk_Baenk_10",
+     "mur_eg_Felt_8"
+    ],
+    "angle": 180,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_puds_Fals_11",
+    "body_name": "mur_puds_Fals_11",
+    "operation": "new",
+    "corner": [
+     -0.415,
+     -2.5128110047846888,
+     16.855
+    ],
+    "length": 0.83,
+    "width": 0.08999999999999986,
+    "height": 0.8000000000000007
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_hul_Glug_11",
+    "body_name": "mur_hul_Glug_11",
+    "operation": "new",
+    "corner": [
+     -0.325,
+     -2.552811004784689,
+     16.91
+    ],
+    "length": 0.65,
+    "width": 0.05999999999999961,
+    "height": 0.6900000000000013
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_kalk_Baenk_11",
+    "body_name": "mur_kalk_Baenk_11",
+    "operation": "new",
+    "corner": [
+     -0.47,
+     -2.6318110047846885,
+     16.82
+    ],
+    "length": 0.94,
+    "width": 0.17999999999999972,
+    "height": 0.08999999999999986
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "mur_stilling_Vinkel_9",
+    "bodies": [
+     "mur_puds_Fals_11",
+     "mur_hul_Glug_11",
+     "mur_kalk_Baenk_11"
+    ],
+    "angle": 180,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "mur_snit_Profil_7",
+    "offset": 1.12
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.94,
+      -2.94
+     ],
+     [
+      2.94,
+      -2.94
+     ],
+     [
+      2.5,
+      -2.5
+     ],
+     [
+      -2.5,
+      -2.5
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "mur_snit_Profil_8",
+    "offset": 17.84
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.44,
+      -2.44
+     ],
+     [
+      2.44,
+      -2.44
+     ],
+     [
+      2.0,
+      -2.0
+     ],
+     [
+      -2.0,
+      -2.0
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.loft",
+   "params": {
+    "name": "mur_kalk_Mur_4",
+    "body_name": "mur_kalk_Mur_4",
+    "operation": "new",
+    "sections": [
+     {
+      "sketch": "mur_snit_Profil_7"
+     },
+     {
+      "sketch": "mur_snit_Profil_8"
+     }
+    ]
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "mur_stilling_Vinkel_10",
+    "bodies": [
+     "mur_kalk_Mur_4"
+    ],
+    "angle": 270,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_puds_Fals_12",
+    "body_name": "mur_puds_Fals_12",
+    "operation": "new",
+    "corner": [
+     -0.415,
+     -2.920107655502392,
+     3.235
+    ],
+    "length": 0.83,
+    "width": 0.08999999999999986,
+    "height": 1.5900000000000003
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_hul_Glug_12",
+    "body_name": "mur_hul_Glug_12",
+    "operation": "new",
+    "corner": [
+     -0.325,
+     -2.960107655502392,
+     3.29
+    ],
+    "length": 0.65,
+    "width": 0.05999999999999961,
+    "height": 1.4799999999999995
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_kalk_Baenk_12",
+    "body_name": "mur_kalk_Baenk_12",
+    "operation": "new",
+    "corner": [
+     -0.47,
+     -3.039107655502392,
+     3.2
+    ],
+    "length": 0.94,
+    "width": 0.17999999999999972,
+    "height": 0.08999999999999986
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_eg_Felt_9",
+    "body_name": "mur_eg_Felt_9",
+    "operation": "new",
+    "corner": [
+     -0.33,
+     -2.9821076555023924,
+     4.2076
+    ],
+    "length": 0.66,
+    "width": 0.03000000000000025,
+    "height": 0.04600000000000026
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "mur_stilling_Vinkel_11",
+    "bodies": [
+     "mur_puds_Fals_12",
+     "mur_hul_Glug_12",
+     "mur_kalk_Baenk_12",
+     "mur_eg_Felt_9"
+    ],
+    "angle": 270,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_puds_Fals_13",
+    "body_name": "mur_puds_Fals_13",
+    "operation": "new",
+    "corner": [
+     -0.415,
+     -2.745765550239234,
+     9.065
+    ],
+    "length": 0.83,
+    "width": 0.08999999999999986,
+    "height": 1.5899999999999999
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_hul_Glug_13",
+    "body_name": "mur_hul_Glug_13",
+    "operation": "new",
+    "corner": [
+     -0.325,
+     -2.7857655502392342,
+     9.12
+    ],
+    "length": 0.65,
+    "width": 0.05999999999999961,
+    "height": 1.4800000000000004
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_kalk_Baenk_13",
+    "body_name": "mur_kalk_Baenk_13",
+    "operation": "new",
+    "corner": [
+     -0.47,
+     -2.864765550239234,
+     9.03
+    ],
+    "length": 0.94,
+    "width": 0.17999999999999972,
+    "height": 0.08999999999999986
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_eg_Felt_10",
+    "body_name": "mur_eg_Felt_10",
+    "operation": "new",
+    "corner": [
+     -0.33,
+     -2.8077655502392345,
+     10.0376
+    ],
+    "length": 0.66,
+    "width": 0.03000000000000025,
+    "height": 0.045999999999999375
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "mur_stilling_Vinkel_12",
+    "bodies": [
+     "mur_puds_Fals_13",
+     "mur_hul_Glug_13",
+     "mur_kalk_Baenk_13",
+     "mur_eg_Felt_10"
+    ],
+    "angle": 270,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_puds_Fals_14",
+    "body_name": "mur_puds_Fals_14",
+    "operation": "new",
+    "corner": [
+     -0.415,
+     -2.659641148325359,
+     11.945
+    ],
+    "length": 0.83,
+    "width": 0.08999999999999986,
+    "height": 1.5899999999999999
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_hul_Glug_14",
+    "body_name": "mur_hul_Glug_14",
+    "operation": "new",
+    "corner": [
+     -0.325,
+     -2.699641148325359,
+     12.0
+    ],
+    "length": 0.65,
+    "width": 0.05999999999999961,
+    "height": 1.4800000000000004
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_kalk_Baenk_14",
+    "body_name": "mur_kalk_Baenk_14",
+    "operation": "new",
+    "corner": [
+     -0.47,
+     -2.7786411483253586,
+     11.91
+    ],
+    "length": 0.94,
+    "width": 0.17999999999999972,
+    "height": 0.08999999999999986
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_eg_Felt_11",
+    "body_name": "mur_eg_Felt_11",
+    "operation": "new",
+    "corner": [
+     -0.33,
+     -2.721641148325359,
+     12.9176
+    ],
+    "length": 0.66,
+    "width": 0.03000000000000025,
+    "height": 0.045999999999999375
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "mur_stilling_Vinkel_13",
+    "bodies": [
+     "mur_puds_Fals_14",
+     "mur_hul_Glug_14",
+     "mur_kalk_Baenk_14",
+     "mur_eg_Felt_11"
+    ],
+    "angle": 270,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_puds_Fals_15",
+    "body_name": "mur_puds_Fals_15",
+    "operation": "new",
+    "corner": [
+     -0.415,
+     -2.5128110047846888,
+     16.855
+    ],
+    "length": 0.83,
+    "width": 0.08999999999999986,
+    "height": 0.8000000000000007
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_hul_Glug_15",
+    "body_name": "mur_hul_Glug_15",
+    "operation": "new",
+    "corner": [
+     -0.325,
+     -2.552811004784689,
+     16.91
+    ],
+    "length": 0.65,
+    "width": 0.05999999999999961,
+    "height": 0.6900000000000013
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_kalk_Baenk_15",
+    "body_name": "mur_kalk_Baenk_15",
+    "operation": "new",
+    "corner": [
+     -0.47,
+     -2.6318110047846885,
+     16.82
+    ],
+    "length": 0.94,
+    "width": 0.17999999999999972,
+    "height": 0.08999999999999986
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "mur_stilling_Vinkel_14",
+    "bodies": [
+     "mur_puds_Fals_15",
+     "mur_hul_Glug_15",
+     "mur_kalk_Baenk_15"
+    ],
+    "angle": 270,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_puds_Felt_12",
+    "body_name": "mur_puds_Felt_12",
+    "operation": "new",
+    "corner": [
+     -2.625,
+     -2.625,
+     15.65
+    ],
+    "length": 5.25,
+    "width": 0.46999999999999975,
+    "height": 0.13000000000000078
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_puds_Felt_13",
+    "body_name": "mur_puds_Felt_13",
+    "operation": "new",
+    "corner": [
+     -2.625,
+     2.1550000000000002,
+     15.65
+    ],
+    "length": 5.25,
+    "width": 0.46999999999999975,
+    "height": 0.13000000000000078
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_puds_Felt_14",
+    "body_name": "mur_puds_Felt_14",
+    "operation": "new",
+    "corner": [
+     -2.625,
+     -2.1550000000000002,
+     15.65
+    ],
+    "length": 0.46999999999999975,
+    "width": 4.3100000000000005,
+    "height": 0.13000000000000078
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_puds_Felt_15",
+    "body_name": "mur_puds_Felt_15",
+    "operation": "new",
+    "corner": [
+     2.1550000000000002,
+     -2.1550000000000002,
+     15.65
+    ],
+    "length": 0.46999999999999975,
+    "width": 4.3100000000000005,
+    "height": 0.13000000000000078
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_lys_Felt_16",
+    "body_name": "mur_lys_Felt_16",
+    "operation": "new",
+    "corner": [
+     -2.735,
+     -2.735,
+     15.78
+    ],
+    "length": 5.47,
+    "width": 0.46999999999999975,
+    "height": 0.15000000000000036
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_lys_Felt_17",
+    "body_name": "mur_lys_Felt_17",
+    "operation": "new",
+    "corner": [
+     -2.735,
+     2.265,
+     15.78
+    ],
+    "length": 5.47,
+    "width": 0.46999999999999975,
+    "height": 0.15000000000000036
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_lys_Felt_18",
+    "body_name": "mur_lys_Felt_18",
+    "operation": "new",
+    "corner": [
+     -2.735,
+     -2.2649999999999997,
+     15.78
+    ],
+    "length": 0.46999999999999975,
+    "width": 4.529999999999999,
+    "height": 0.15000000000000036
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_lys_Felt_19",
+    "body_name": "mur_lys_Felt_19",
+    "operation": "new",
+    "corner": [
+     2.265,
+     -2.2649999999999997,
+     15.78
+    ],
+    "length": 0.46999999999999975,
+    "width": 4.529999999999999,
+    "height": 0.15000000000000036
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_kalk_Felt_20",
+    "body_name": "mur_kalk_Felt_20",
+    "operation": "new",
+    "corner": [
+     -2.61,
+     -2.61,
+     15.93
+    ],
+    "length": 5.22,
+    "width": 0.46999999999999975,
+    "height": 0.17999999999999972
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_kalk_Felt_21",
+    "body_name": "mur_kalk_Felt_21",
+    "operation": "new",
+    "corner": [
+     -2.61,
+     2.14,
+     15.93
+    ],
+    "length": 5.22,
+    "width": 0.46999999999999975,
+    "height": 0.17999999999999972
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_kalk_Felt_22",
+    "body_name": "mur_kalk_Felt_22",
+    "operation": "new",
+    "corner": [
+     -2.61,
+     -2.1399999999999997,
+     15.93
+    ],
+    "length": 0.46999999999999975,
+    "width": 4.279999999999999,
+    "height": 0.17999999999999972
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_kalk_Felt_23",
+    "body_name": "mur_kalk_Felt_23",
+    "operation": "new",
+    "corner": [
+     2.14,
+     -2.1399999999999997,
+     15.93
+    ],
+    "length": 0.46999999999999975,
+    "width": 4.279999999999999,
+    "height": 0.17999999999999972
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_kalk_Felt_24",
+    "body_name": "mur_kalk_Felt_24",
+    "operation": "new",
+    "corner": [
+     -2.57,
+     -2.57,
+     17.82
+    ],
+    "length": 5.14,
+    "width": 0.46999999999999975,
+    "height": 0.17999999999999972
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_kalk_Felt_25",
+    "body_name": "mur_kalk_Felt_25",
+    "operation": "new",
+    "corner": [
+     -2.57,
+     2.1,
+     17.82
+    ],
+    "length": 5.14,
+    "width": 0.46999999999999975,
+    "height": 0.17999999999999972
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_kalk_Felt_26",
+    "body_name": "mur_kalk_Felt_26",
+    "operation": "new",
+    "corner": [
+     -2.57,
+     -2.0999999999999996,
+     17.82
+    ],
+    "length": 0.46999999999999975,
+    "width": 4.199999999999999,
+    "height": 0.17999999999999972
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "mur_kalk_Felt_27",
+    "body_name": "mur_kalk_Felt_27",
+    "operation": "new",
+    "corner": [
+     2.1,
+     -2.0999999999999996,
+     17.82
+    ],
+    "length": 0.46999999999999975,
+    "width": 4.199999999999999,
+    "height": 0.17999999999999972
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "mur_kalk_Mur_1",
+     "mur_kalk_Baenk_1",
+     "mur_kalk_Baenk_2",
+     "mur_kalk_Baenk_3",
+     "mur_kalk_Baenk_4",
+     "mur_kalk_Mur_2",
+     "mur_kalk_Baenk_5",
+     "mur_kalk_Baenk_6",
+     "mur_kalk_Baenk_7",
+     "mur_kalk_Baenk_8",
+     "mur_kalk_Mur_3",
+     "mur_kalk_Baenk_9",
+     "mur_kalk_Baenk_10",
+     "mur_kalk_Baenk_11",
+     "mur_kalk_Mur_4",
+     "mur_kalk_Baenk_12",
+     "mur_kalk_Baenk_13",
+     "mur_kalk_Baenk_14",
+     "mur_kalk_Baenk_15",
+     "mur_kalk_Felt_20",
+     "mur_kalk_Felt_21",
+     "mur_kalk_Felt_22",
+     "mur_kalk_Felt_23",
+     "mur_kalk_Felt_24",
+     "mur_kalk_Felt_25",
+     "mur_kalk_Felt_26",
+     "mur_kalk_Felt_27"
+    ],
+    "color": "#efe4c9"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "mur_puds_Fals_1",
+     "mur_puds_Fals_2",
+     "mur_puds_Fals_3",
+     "mur_puds_Fals_4",
+     "mur_puds_Fals_5",
+     "mur_puds_Fals_6",
+     "mur_puds_Fals_7",
+     "mur_puds_Fals_8",
+     "mur_puds_Fals_9",
+     "mur_puds_Fals_10",
+     "mur_puds_Fals_11",
+     "mur_puds_Fals_12",
+     "mur_puds_Fals_13",
+     "mur_puds_Fals_14",
+     "mur_puds_Fals_15",
+     "mur_puds_Felt_12",
+     "mur_puds_Felt_13",
+     "mur_puds_Felt_14",
+     "mur_puds_Felt_15"
+    ],
+    "color": "#d1bd9e"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "mur_hul_Glug_1",
+     "mur_hul_Glug_2",
+     "mur_hul_Glug_3",
+     "mur_hul_Glug_4",
+     "mur_hul_Glug_5",
+     "mur_hul_Glug_6",
+     "mur_hul_Glug_7",
+     "mur_hul_Glug_8",
+     "mur_hul_Glug_9",
+     "mur_hul_Glug_10",
+     "mur_hul_Glug_11",
+     "mur_hul_Glug_12",
+     "mur_hul_Glug_13",
+     "mur_hul_Glug_14",
+     "mur_hul_Glug_15"
+    ],
+    "color": "#313536"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "mur_eg_Felt_1",
+     "mur_eg_Felt_2",
+     "mur_eg_Felt_3",
+     "mur_eg_Felt_4",
+     "mur_eg_Felt_5",
+     "mur_eg_Felt_6",
+     "mur_eg_Felt_7",
+     "mur_eg_Felt_8",
+     "mur_eg_Felt_9",
+     "mur_eg_Felt_10",
+     "mur_eg_Felt_11"
+    ],
+    "color": "#c69b6b"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "mur_lys_Felt_16",
+     "mur_lys_Felt_17",
+     "mur_lys_Felt_18",
+     "mur_lys_Felt_19"
+    ],
+    "color": "#eadabc"
+   }
+  },
+  {
+   "command": "component.activate.parent",
+   "params": {}
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Døren i klitten",
+    "activate": true,
+    "grounded": true
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XZ",
+    "name": "doer_snit_Profil_1",
+    "offset": -3.12
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -0.82,
+      -0.51
+     ],
+     [
+      0.82,
+      -0.51
+     ],
+     [
+      0.82,
+      -2.6884
+     ],
+     [
+      0.779866,
+      -2.911387
+     ],
+     [
+      0.663394,
+      -3.112546
+     ],
+     [
+      0.481984,
+      -3.272187
+     ],
+     [
+      0.253394,
+      -3.374682
+     ],
+     [
+      0.0,
+      -3.41
+     ],
+     [
+      -0.253394,
+      -3.374682
+     ],
+     [
+      -0.481984,
+      -3.272187
+     ],
+     [
+      -0.663394,
+      -3.112546
+     ],
+     [
+      -0.779866,
+      -2.911387
+     ],
+     [
+      -0.82,
+      -2.6884
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6",
+     "l7",
+     "l8",
+     "l9",
+     "l10",
+     "l11",
+     "l12",
+     "l13"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "doer_sandsten_Portbue_1",
+    "body_name": "doer_sandsten_Portbue_1",
+    "operation": "new",
+    "sketch": "doer_snit_Profil_1",
+    "distance": 0.27
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XZ",
+    "name": "doer_snit_Profil_2",
+    "offset": -3.18
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -0.595,
+      -0.61
+     ],
+     [
+      0.595,
+      -0.61
+     ],
+     [
+      0.595,
+      -2.6364
+     ],
+     [
+      0.565879,
+      -2.798201
+     ],
+     [
+      0.481365,
+      -2.944164
+     ],
+     [
+      0.349732,
+      -3.060001
+     ],
+     [
+      0.183865,
+      -3.134373
+     ],
+     [
+      0.0,
+      -3.16
+     ],
+     [
+      -0.183865,
+      -3.134373
+     ],
+     [
+      -0.349732,
+      -3.060001
+     ],
+     [
+      -0.481365,
+      -2.944164
+     ],
+     [
+      -0.565879,
+      -2.798201
+     ],
+     [
+      -0.595,
+      -2.6364
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4",
+     "l5",
+     "l6",
+     "l7",
+     "l8",
+     "l9",
+     "l10",
+     "l11",
+     "l12",
+     "l13"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "doer_port_Doer_1",
+    "body_name": "doer_port_Doer_1",
+    "operation": "new",
+    "sketch": "doer_snit_Profil_2",
+    "distance": 0.09
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "doer_trae_Felt_1",
+    "body_name": "doer_trae_Felt_1",
+    "operation": "new",
+    "corner": [
+     -0.49799999999999994,
+     -3.261,
+     0.62
+    ],
+    "length": 0.126,
+    "width": 0.04999999999999982,
+    "height": 2.03
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "doer_trae_Felt_2",
+    "body_name": "doer_trae_Felt_2",
+    "operation": "new",
+    "corner": [
+     -0.353,
+     -3.261,
+     0.62
+    ],
+    "length": 0.126,
+    "width": 0.04999999999999982,
+    "height": 2.03
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "doer_trae_Felt_3",
+    "body_name": "doer_trae_Felt_3",
+    "operation": "new",
+    "corner": [
+     -0.208,
+     -3.261,
+     0.62
+    ],
+    "length": 0.126,
+    "width": 0.04999999999999982,
+    "height": 2.03
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "doer_trae_Felt_4",
+    "body_name": "doer_trae_Felt_4",
+    "operation": "new",
+    "corner": [
+     -0.063,
+     -3.261,
+     0.62
+    ],
+    "length": 0.126,
+    "width": 0.04999999999999982,
+    "height": 2.03
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "doer_trae_Felt_5",
+    "body_name": "doer_trae_Felt_5",
+    "operation": "new",
+    "corner": [
+     0.08199999999999999,
+     -3.261,
+     0.62
+    ],
+    "length": 0.126,
+    "width": 0.04999999999999982,
+    "height": 2.03
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "doer_trae_Felt_6",
+    "body_name": "doer_trae_Felt_6",
+    "operation": "new",
+    "corner": [
+     0.22699999999999998,
+     -3.261,
+     0.62
+    ],
+    "length": 0.126,
+    "width": 0.04999999999999982,
+    "height": 2.03
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "doer_trae_Felt_7",
+    "body_name": "doer_trae_Felt_7",
+    "operation": "new",
+    "corner": [
+     0.37199999999999994,
+     -3.261,
+     0.62
+    ],
+    "length": 0.126,
+    "width": 0.04999999999999982,
+    "height": 2.03
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "doer_sort_Felt_8",
+    "body_name": "doer_sort_Felt_8",
+    "operation": "new",
+    "corner": [
+     -0.535,
+     -3.2945,
+     1.01
+    ],
+    "length": 1.07,
+    "width": 0.04900000000000038,
+    "height": 0.09099999999999997
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "doer_sort_Felt_9",
+    "body_name": "doer_sort_Felt_9",
+    "operation": "new",
+    "corner": [
+     -0.535,
+     -3.2945,
+     2.29
+    ],
+    "length": 1.07,
+    "width": 0.04900000000000038,
+    "height": 0.09100000000000019
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "doer_kant_Felt_10",
+    "body_name": "doer_kant_Felt_10",
+    "operation": "new",
+    "corner": [
+     -0.64,
+     -3.3175,
+     2.65
+    ],
+    "length": 1.28,
+    "width": 0.11500000000000021,
+    "height": 0.06999999999999984
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "doer_sandsten_Portbue_1"
+    ],
+    "color": "#c8ac83"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "doer_port_Doer_1"
+    ],
+    "color": "#46352d"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "doer_trae_Felt_1",
+     "doer_trae_Felt_2",
+     "doer_trae_Felt_3",
+     "doer_trae_Felt_4",
+     "doer_trae_Felt_5",
+     "doer_trae_Felt_6",
+     "doer_trae_Felt_7"
+    ],
+    "color": "#905d3e"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "doer_sort_Felt_8",
+     "doer_sort_Felt_9"
+    ],
+    "color": "#303035"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "doer_kant_Felt_10"
+    ],
+    "color": "#d8c6a9"
+   }
+  },
+  {
+   "command": "component.activate.parent",
+   "params": {}
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Trappen i tårnet",
+    "activate": true,
+    "grounded": true
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "trappe_staal_Trappetrin_1",
+    "body_name": "trappe_staal_Trappetrin_1",
+    "operation": "new",
+    "corner": [
+     0.49,
+     -1.513,
+     1.12
+    ],
+    "length": 1.06,
+    "width": 0.20599999999999996,
+    "height": 0.09200000000000008
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "name": "trappe_serie_Fag_1",
+    "bodies": [
+     "trappe_staal_Trappetrin_1"
+    ],
+    "dir1": [
+     0.0,
+     0.5863352796608691,
+     0.8100684784788322
+    ],
+    "count1": 16,
+    "spacing1": 0.32404667873625864
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "trappe_staal_Repos_1",
+    "body_name": "trappe_staal_Repos_1",
+    "operation": "new",
+    "corner": [
+     -1.62,
+     1.42,
+     5.2
+    ],
+    "length": 3.24,
+    "width": 0.6200000000000001,
+    "height": 0.1200000000000001
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "trappe_graa_Stang_1",
+    "body_name": "trappe_graa_Stang_1",
+    "operation": "new",
+    "base": [
+     0.54,
+     -1.47,
+     1.05
+    ],
+    "radius": 0.068,
+    "height": 5.148718287107967,
+    "axis": [
+     0.0,
+     0.5865537463103915,
+     0.8099103053358716
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "trappe_staal_Stang_2",
+    "body_name": "trappe_staal_Stang_2",
+    "operation": "new",
+    "base": [
+     0.54,
+     -1.47,
+     2.0
+    ],
+    "radius": 0.044,
+    "height": 5.148718287107967,
+    "axis": [
+     0.0,
+     0.5865537463103915,
+     0.8099103053358716
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "trappe_staal_Felt_1",
+    "body_name": "trappe_staal_Felt_1",
+    "operation": "new",
+    "corner": [
+     0.512,
+     -1.4075,
+     1.12
+    ],
+    "length": 0.05600000000000005,
+    "width": 0.05500000000000016,
+    "height": 1.0
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "name": "trappe_serie_Fag_2",
+    "bodies": [
+     "trappe_staal_Felt_1"
+    ],
+    "dir1": [
+     0.0,
+     0.5863352796608691,
+     0.8100684784788323
+    ],
+    "count1": 6,
+    "spacing1": 0.9721400362087758
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "trappe_graa_Stang_3",
+    "body_name": "trappe_graa_Stang_3",
+    "operation": "new",
+    "base": [
+     1.5,
+     -1.47,
+     1.05
+    ],
+    "radius": 0.068,
+    "height": 5.148718287107967,
+    "axis": [
+     0.0,
+     0.5865537463103915,
+     0.8099103053358716
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "trappe_staal_Stang_4",
+    "body_name": "trappe_staal_Stang_4",
+    "operation": "new",
+    "base": [
+     1.5,
+     -1.47,
+     2.0
+    ],
+    "radius": 0.044,
+    "height": 5.148718287107967,
+    "axis": [
+     0.0,
+     0.5865537463103915,
+     0.8099103053358716
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "trappe_staal_Felt_2",
+    "body_name": "trappe_staal_Felt_2",
+    "operation": "new",
+    "corner": [
+     1.472,
+     -1.4075,
+     1.12
+    ],
+    "length": 0.05600000000000005,
+    "width": 0.05500000000000016,
+    "height": 1.0
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "name": "trappe_serie_Fag_3",
+    "bodies": [
+     "trappe_staal_Felt_2"
+    ],
+    "dir1": [
+     0.0,
+     0.5863352796608691,
+     0.8100684784788323
+    ],
+    "count1": 6,
+    "spacing1": 0.9721400362087758
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "trappe_staal_Trappetrin_2",
+    "body_name": "trappe_staal_Trappetrin_2",
+    "operation": "new",
+    "corner": [
+     -1.55,
+     1.307,
+     5.32
+    ],
+    "length": 1.06,
+    "width": 0.20599999999999996,
+    "height": 0.09199999999999964
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "name": "trappe_serie_Fag_4",
+    "bodies": [
+     "trappe_staal_Trappetrin_2"
+    ],
+    "dir1": [
+     0.0,
+     -0.5863352796608691,
+     0.8100684784788322
+    ],
+    "count1": 16,
+    "spacing1": 0.32404667873625864
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "trappe_staal_Repos_2",
+    "body_name": "trappe_staal_Repos_2",
+    "operation": "new",
+    "corner": [
+     -1.62,
+     -2.04,
+     9.4
+    ],
+    "length": 3.24,
+    "width": 0.6200000000000001,
+    "height": 0.11999999999999922
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "trappe_graa_Stang_5",
+    "body_name": "trappe_graa_Stang_5",
+    "operation": "new",
+    "base": [
+     -1.5,
+     1.47,
+     5.25
+    ],
+    "radius": 0.068,
+    "height": 5.148718287107967,
+    "axis": [
+     0.0,
+     -0.5865537463103915,
+     0.8099103053358716
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "trappe_staal_Stang_6",
+    "body_name": "trappe_staal_Stang_6",
+    "operation": "new",
+    "base": [
+     -1.5,
+     1.47,
+     6.2
+    ],
+    "radius": 0.044,
+    "height": 5.148718287107968,
+    "axis": [
+     0.0,
+     -0.5865537463103914,
+     0.8099103053358717
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "trappe_staal_Felt_3",
+    "body_name": "trappe_staal_Felt_3",
+    "operation": "new",
+    "corner": [
+     -1.528,
+     1.3524999999999998,
+     5.32
+    ],
+    "length": 0.05600000000000005,
+    "width": 0.05500000000000016,
+    "height": 1.0
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "name": "trappe_serie_Fag_5",
+    "bodies": [
+     "trappe_staal_Felt_3"
+    ],
+    "dir1": [
+     0.0,
+     -0.5863352796608691,
+     0.8100684784788323
+    ],
+    "count1": 6,
+    "spacing1": 0.9721400362087758
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "trappe_graa_Stang_7",
+    "body_name": "trappe_graa_Stang_7",
+    "operation": "new",
+    "base": [
+     -0.54,
+     1.47,
+     5.25
+    ],
+    "radius": 0.068,
+    "height": 5.148718287107967,
+    "axis": [
+     0.0,
+     -0.5865537463103915,
+     0.8099103053358716
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "trappe_staal_Stang_8",
+    "body_name": "trappe_staal_Stang_8",
+    "operation": "new",
+    "base": [
+     -0.54,
+     1.47,
+     6.2
+    ],
+    "radius": 0.044,
+    "height": 5.148718287107968,
+    "axis": [
+     0.0,
+     -0.5865537463103914,
+     0.8099103053358717
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "trappe_staal_Felt_4",
+    "body_name": "trappe_staal_Felt_4",
+    "operation": "new",
+    "corner": [
+     -0.5680000000000001,
+     1.3524999999999998,
+     5.32
+    ],
+    "length": 0.05600000000000005,
+    "width": 0.05500000000000016,
+    "height": 1.0
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "name": "trappe_serie_Fag_6",
+    "bodies": [
+     "trappe_staal_Felt_4"
+    ],
+    "dir1": [
+     0.0,
+     -0.5863352796608691,
+     0.8100684784788323
+    ],
+    "count1": 6,
+    "spacing1": 0.9721400362087758
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "trappe_staal_Trappetrin_3",
+    "body_name": "trappe_staal_Trappetrin_3",
+    "operation": "new",
+    "corner": [
+     0.49,
+     -1.513,
+     9.52
+    ],
+    "length": 1.06,
+    "width": 0.20599999999999996,
+    "height": 0.09200000000000053
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "name": "trappe_serie_Fag_7",
+    "bodies": [
+     "trappe_staal_Trappetrin_3"
+    ],
+    "dir1": [
+     0.0,
+     0.5863352796608691,
+     0.8100684784788322
+    ],
+    "count1": 16,
+    "spacing1": 0.32404667873625864
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "trappe_staal_Repos_3",
+    "body_name": "trappe_staal_Repos_3",
+    "operation": "new",
+    "corner": [
+     -1.62,
+     1.42,
+     13.6
+    ],
+    "length": 3.24,
+    "width": 0.6200000000000001,
+    "height": 0.11999999999999922
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "trappe_graa_Stang_9",
+    "body_name": "trappe_graa_Stang_9",
+    "operation": "new",
+    "base": [
+     0.54,
+     -1.47,
+     9.45
+    ],
+    "radius": 0.068,
+    "height": 5.148718287107967,
+    "axis": [
+     0.0,
+     0.5865537463103915,
+     0.8099103053358716
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "trappe_staal_Stang_10",
+    "body_name": "trappe_staal_Stang_10",
+    "operation": "new",
+    "base": [
+     0.54,
+     -1.47,
+     10.4
+    ],
+    "radius": 0.044,
+    "height": 5.148718287107967,
+    "axis": [
+     0.0,
+     0.5865537463103915,
+     0.8099103053358716
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "trappe_staal_Felt_5",
+    "body_name": "trappe_staal_Felt_5",
+    "operation": "new",
+    "corner": [
+     0.512,
+     -1.4075,
+     9.52
+    ],
+    "length": 0.05600000000000005,
+    "width": 0.05500000000000016,
+    "height": 1.0
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "name": "trappe_serie_Fag_8",
+    "bodies": [
+     "trappe_staal_Felt_5"
+    ],
+    "dir1": [
+     0.0,
+     0.5863352796608691,
+     0.8100684784788323
+    ],
+    "count1": 6,
+    "spacing1": 0.9721400362087758
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "trappe_graa_Stang_11",
+    "body_name": "trappe_graa_Stang_11",
+    "operation": "new",
+    "base": [
+     1.5,
+     -1.47,
+     9.45
+    ],
+    "radius": 0.068,
+    "height": 5.148718287107967,
+    "axis": [
+     0.0,
+     0.5865537463103915,
+     0.8099103053358716
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "trappe_staal_Stang_12",
+    "body_name": "trappe_staal_Stang_12",
+    "operation": "new",
+    "base": [
+     1.5,
+     -1.47,
+     10.4
+    ],
+    "radius": 0.044,
+    "height": 5.148718287107967,
+    "axis": [
+     0.0,
+     0.5865537463103915,
+     0.8099103053358716
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "trappe_staal_Felt_6",
+    "body_name": "trappe_staal_Felt_6",
+    "operation": "new",
+    "corner": [
+     1.472,
+     -1.4075,
+     9.52
+    ],
+    "length": 0.05600000000000005,
+    "width": 0.05500000000000016,
+    "height": 1.0
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "name": "trappe_serie_Fag_9",
+    "bodies": [
+     "trappe_staal_Felt_6"
+    ],
+    "dir1": [
+     0.0,
+     0.5863352796608691,
+     0.8100684784788323
+    ],
+    "count1": 6,
+    "spacing1": 0.9721400362087758
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "trappe_staal_Trappetrin_4",
+    "body_name": "trappe_staal_Trappetrin_4",
+    "operation": "new",
+    "corner": [
+     -1.55,
+     1.307,
+     13.720000000000002
+    ],
+    "length": 1.06,
+    "width": 0.20599999999999996,
+    "height": 0.09200000000000053
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "name": "trappe_serie_Fag_10",
+    "bodies": [
+     "trappe_staal_Trappetrin_4"
+    ],
+    "dir1": [
+     0.0,
+     -0.5863352796608691,
+     0.8100684784788322
+    ],
+    "count1": 16,
+    "spacing1": 0.32404667873625864
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "trappe_staal_Repos_4",
+    "body_name": "trappe_staal_Repos_4",
+    "operation": "new",
+    "corner": [
+     -1.62,
+     -2.04,
+     17.800000000000004
+    ],
+    "length": 3.24,
+    "width": 0.6200000000000001,
+    "height": 0.120000000000001
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "trappe_graa_Stang_13",
+    "body_name": "trappe_graa_Stang_13",
+    "operation": "new",
+    "base": [
+     -1.5,
+     1.47,
+     13.650000000000002
+    ],
+    "radius": 0.068,
+    "height": 5.1487182871079655,
+    "axis": [
+     0.0,
+     -0.5865537463103917,
+     0.8099103053358716
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "trappe_staal_Stang_14",
+    "body_name": "trappe_staal_Stang_14",
+    "operation": "new",
+    "base": [
+     -1.5,
+     1.47,
+     14.600000000000003
+    ],
+    "radius": 0.044,
+    "height": 5.148718287107967,
+    "axis": [
+     0.0,
+     -0.5865537463103915,
+     0.8099103053358716
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "trappe_staal_Felt_7",
+    "body_name": "trappe_staal_Felt_7",
+    "operation": "new",
+    "corner": [
+     -1.528,
+     1.3524999999999998,
+     13.720000000000002
+    ],
+    "length": 0.05600000000000005,
+    "width": 0.05500000000000016,
+    "height": 1.0
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "name": "trappe_serie_Fag_11",
+    "bodies": [
+     "trappe_staal_Felt_7"
+    ],
+    "dir1": [
+     0.0,
+     -0.5863352796608691,
+     0.8100684784788323
+    ],
+    "count1": 6,
+    "spacing1": 0.9721400362087758
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "trappe_graa_Stang_15",
+    "body_name": "trappe_graa_Stang_15",
+    "operation": "new",
+    "base": [
+     -0.54,
+     1.47,
+     13.650000000000002
+    ],
+    "radius": 0.068,
+    "height": 5.1487182871079655,
+    "axis": [
+     0.0,
+     -0.5865537463103917,
+     0.8099103053358716
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "trappe_staal_Stang_16",
+    "body_name": "trappe_staal_Stang_16",
+    "operation": "new",
+    "base": [
+     -0.54,
+     1.47,
+     14.600000000000003
+    ],
+    "radius": 0.044,
+    "height": 5.148718287107967,
+    "axis": [
+     0.0,
+     -0.5865537463103915,
+     0.8099103053358716
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "trappe_staal_Felt_8",
+    "body_name": "trappe_staal_Felt_8",
+    "operation": "new",
+    "corner": [
+     -0.5680000000000001,
+     1.3524999999999998,
+     13.720000000000002
+    ],
+    "length": 0.05600000000000005,
+    "width": 0.05500000000000016,
+    "height": 1.0
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "name": "trappe_serie_Fag_12",
+    "bodies": [
+     "trappe_staal_Felt_8"
+    ],
+    "dir1": [
+     0.0,
+     -0.5863352796608691,
+     0.8100684784788323
+    ],
+    "count1": 6,
+    "spacing1": 0.9721400362087758
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "trappe_staal_Trappetrin_1",
+     "trappe_staal_Trappetrin_1 (2)",
+     "trappe_staal_Trappetrin_1 (3)",
+     "trappe_staal_Trappetrin_1 (4)",
+     "trappe_staal_Trappetrin_1 (5)",
+     "trappe_staal_Trappetrin_1 (6)",
+     "trappe_staal_Trappetrin_1 (7)",
+     "trappe_staal_Trappetrin_1 (8)",
+     "trappe_staal_Trappetrin_1 (9)",
+     "trappe_staal_Trappetrin_1 (10)",
+     "trappe_staal_Trappetrin_1 (11)",
+     "trappe_staal_Trappetrin_1 (12)",
+     "trappe_staal_Trappetrin_1 (13)",
+     "trappe_staal_Trappetrin_1 (14)",
+     "trappe_staal_Trappetrin_1 (15)",
+     "trappe_staal_Trappetrin_1 (16)",
+     "trappe_staal_Repos_1",
+     "trappe_staal_Stang_2",
+     "trappe_staal_Felt_1",
+     "trappe_staal_Felt_1 (2)",
+     "trappe_staal_Felt_1 (3)",
+     "trappe_staal_Felt_1 (4)",
+     "trappe_staal_Felt_1 (5)",
+     "trappe_staal_Felt_1 (6)",
+     "trappe_staal_Stang_4",
+     "trappe_staal_Felt_2",
+     "trappe_staal_Felt_2 (2)",
+     "trappe_staal_Felt_2 (3)",
+     "trappe_staal_Felt_2 (4)",
+     "trappe_staal_Felt_2 (5)",
+     "trappe_staal_Felt_2 (6)",
+     "trappe_staal_Trappetrin_2",
+     "trappe_staal_Trappetrin_2 (2)",
+     "trappe_staal_Trappetrin_2 (3)",
+     "trappe_staal_Trappetrin_2 (4)",
+     "trappe_staal_Trappetrin_2 (5)",
+     "trappe_staal_Trappetrin_2 (6)",
+     "trappe_staal_Trappetrin_2 (7)",
+     "trappe_staal_Trappetrin_2 (8)",
+     "trappe_staal_Trappetrin_2 (9)",
+     "trappe_staal_Trappetrin_2 (10)",
+     "trappe_staal_Trappetrin_2 (11)",
+     "trappe_staal_Trappetrin_2 (12)",
+     "trappe_staal_Trappetrin_2 (13)",
+     "trappe_staal_Trappetrin_2 (14)",
+     "trappe_staal_Trappetrin_2 (15)",
+     "trappe_staal_Trappetrin_2 (16)",
+     "trappe_staal_Repos_2",
+     "trappe_staal_Stang_6",
+     "trappe_staal_Felt_3",
+     "trappe_staal_Felt_3 (2)",
+     "trappe_staal_Felt_3 (3)",
+     "trappe_staal_Felt_3 (4)",
+     "trappe_staal_Felt_3 (5)",
+     "trappe_staal_Felt_3 (6)",
+     "trappe_staal_Stang_8",
+     "trappe_staal_Felt_4",
+     "trappe_staal_Felt_4 (2)",
+     "trappe_staal_Felt_4 (3)",
+     "trappe_staal_Felt_4 (4)",
+     "trappe_staal_Felt_4 (5)",
+     "trappe_staal_Felt_4 (6)",
+     "trappe_staal_Trappetrin_3",
+     "trappe_staal_Trappetrin_3 (2)",
+     "trappe_staal_Trappetrin_3 (3)",
+     "trappe_staal_Trappetrin_3 (4)",
+     "trappe_staal_Trappetrin_3 (5)",
+     "trappe_staal_Trappetrin_3 (6)",
+     "trappe_staal_Trappetrin_3 (7)",
+     "trappe_staal_Trappetrin_3 (8)",
+     "trappe_staal_Trappetrin_3 (9)",
+     "trappe_staal_Trappetrin_3 (10)",
+     "trappe_staal_Trappetrin_3 (11)",
+     "trappe_staal_Trappetrin_3 (12)",
+     "trappe_staal_Trappetrin_3 (13)",
+     "trappe_staal_Trappetrin_3 (14)",
+     "trappe_staal_Trappetrin_3 (15)",
+     "trappe_staal_Trappetrin_3 (16)",
+     "trappe_staal_Repos_3",
+     "trappe_staal_Stang_10",
+     "trappe_staal_Felt_5",
+     "trappe_staal_Felt_5 (2)",
+     "trappe_staal_Felt_5 (3)",
+     "trappe_staal_Felt_5 (4)",
+     "trappe_staal_Felt_5 (5)",
+     "trappe_staal_Felt_5 (6)",
+     "trappe_staal_Stang_12",
+     "trappe_staal_Felt_6",
+     "trappe_staal_Felt_6 (2)",
+     "trappe_staal_Felt_6 (3)",
+     "trappe_staal_Felt_6 (4)",
+     "trappe_staal_Felt_6 (5)",
+     "trappe_staal_Felt_6 (6)",
+     "trappe_staal_Trappetrin_4",
+     "trappe_staal_Trappetrin_4 (2)",
+     "trappe_staal_Trappetrin_4 (3)",
+     "trappe_staal_Trappetrin_4 (4)",
+     "trappe_staal_Trappetrin_4 (5)",
+     "trappe_staal_Trappetrin_4 (6)",
+     "trappe_staal_Trappetrin_4 (7)",
+     "trappe_staal_Trappetrin_4 (8)",
+     "trappe_staal_Trappetrin_4 (9)",
+     "trappe_staal_Trappetrin_4 (10)",
+     "trappe_staal_Trappetrin_4 (11)",
+     "trappe_staal_Trappetrin_4 (12)",
+     "trappe_staal_Trappetrin_4 (13)",
+     "trappe_staal_Trappetrin_4 (14)",
+     "trappe_staal_Trappetrin_4 (15)",
+     "trappe_staal_Trappetrin_4 (16)",
+     "trappe_staal_Repos_4",
+     "trappe_staal_Stang_14",
+     "trappe_staal_Felt_7",
+     "trappe_staal_Felt_7 (2)",
+     "trappe_staal_Felt_7 (3)",
+     "trappe_staal_Felt_7 (4)",
+     "trappe_staal_Felt_7 (5)",
+     "trappe_staal_Felt_7 (6)",
+     "trappe_staal_Stang_16",
+     "trappe_staal_Felt_8",
+     "trappe_staal_Felt_8 (2)",
+     "trappe_staal_Felt_8 (3)",
+     "trappe_staal_Felt_8 (4)",
+     "trappe_staal_Felt_8 (5)",
+     "trappe_staal_Felt_8 (6)"
+    ],
+    "color": "#8b9899"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "trappe_graa_Stang_1",
+     "trappe_graa_Stang_3",
+     "trappe_graa_Stang_5",
+     "trappe_graa_Stang_7",
+     "trappe_graa_Stang_9",
+     "trappe_graa_Stang_11",
+     "trappe_graa_Stang_13",
+     "trappe_graa_Stang_15"
+    ],
+    "color": "#aea79a"
+   }
+  },
+  {
+   "command": "component.activate.parent",
+   "params": {}
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Altanen og gesimsen",
+    "activate": true,
+    "grounded": true
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "galleri_snit_Profil_1",
+    "offset": -2.376
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.39,
+      17.2
+     ],
+     [
+      -2.39,
+      18.18
+     ],
+     [
+      -2.95,
+      18.18
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "galleri_puds_Konsol_1",
+    "body_name": "galleri_puds_Konsol_1",
+    "operation": "new",
+    "sketch": "galleri_snit_Profil_1",
+    "distance": 0.25
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "galleri_snit_Profil_2",
+    "offset": -1.626
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.39,
+      17.2
+     ],
+     [
+      -2.39,
+      18.18
+     ],
+     [
+      -2.95,
+      18.18
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "galleri_puds_Konsol_2",
+    "body_name": "galleri_puds_Konsol_2",
+    "operation": "new",
+    "sketch": "galleri_snit_Profil_2",
+    "distance": 0.25
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "galleri_snit_Profil_3",
+    "offset": -0.876
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.39,
+      17.2
+     ],
+     [
+      -2.39,
+      18.18
+     ],
+     [
+      -2.95,
+      18.18
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "galleri_puds_Konsol_3",
+    "body_name": "galleri_puds_Konsol_3",
+    "operation": "new",
+    "sketch": "galleri_snit_Profil_3",
+    "distance": 0.25
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "galleri_snit_Profil_4",
+    "offset": -0.126
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.39,
+      17.2
+     ],
+     [
+      -2.39,
+      18.18
+     ],
+     [
+      -2.95,
+      18.18
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "galleri_puds_Konsol_4",
+    "body_name": "galleri_puds_Konsol_4",
+    "operation": "new",
+    "sketch": "galleri_snit_Profil_4",
+    "distance": 0.25
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "galleri_snit_Profil_5",
+    "offset": 0.624
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.39,
+      17.2
+     ],
+     [
+      -2.39,
+      18.18
+     ],
+     [
+      -2.95,
+      18.18
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "galleri_puds_Konsol_5",
+    "body_name": "galleri_puds_Konsol_5",
+    "operation": "new",
+    "sketch": "galleri_snit_Profil_5",
+    "distance": 0.25
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "galleri_snit_Profil_6",
+    "offset": 1.374
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.39,
+      17.2
+     ],
+     [
+      -2.39,
+      18.18
+     ],
+     [
+      -2.95,
+      18.18
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "galleri_puds_Konsol_6",
+    "body_name": "galleri_puds_Konsol_6",
+    "operation": "new",
+    "sketch": "galleri_snit_Profil_6",
+    "distance": 0.25
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "galleri_snit_Profil_7",
+    "offset": 2.124
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.39,
+      17.2
+     ],
+     [
+      -2.39,
+      18.18
+     ],
+     [
+      -2.95,
+      18.18
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "galleri_puds_Konsol_7",
+    "body_name": "galleri_puds_Konsol_7",
+    "operation": "new",
+    "sketch": "galleri_snit_Profil_7",
+    "distance": 0.25
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "galleri_snit_Profil_8",
+    "offset": -2.376
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.39,
+      17.2
+     ],
+     [
+      -2.39,
+      18.18
+     ],
+     [
+      -2.95,
+      18.18
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "galleri_puds_Konsol_8",
+    "body_name": "galleri_puds_Konsol_8",
+    "operation": "new",
+    "sketch": "galleri_snit_Profil_8",
+    "distance": 0.25
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_1",
+    "bodies": [
+     "galleri_puds_Konsol_8"
+    ],
+    "angle": 90,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "galleri_snit_Profil_9",
+    "offset": -1.626
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.39,
+      17.2
+     ],
+     [
+      -2.39,
+      18.18
+     ],
+     [
+      -2.95,
+      18.18
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "galleri_puds_Konsol_9",
+    "body_name": "galleri_puds_Konsol_9",
+    "operation": "new",
+    "sketch": "galleri_snit_Profil_9",
+    "distance": 0.25
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_2",
+    "bodies": [
+     "galleri_puds_Konsol_9"
+    ],
+    "angle": 90,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "galleri_snit_Profil_10",
+    "offset": -0.876
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.39,
+      17.2
+     ],
+     [
+      -2.39,
+      18.18
+     ],
+     [
+      -2.95,
+      18.18
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "galleri_puds_Konsol_10",
+    "body_name": "galleri_puds_Konsol_10",
+    "operation": "new",
+    "sketch": "galleri_snit_Profil_10",
+    "distance": 0.25
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_3",
+    "bodies": [
+     "galleri_puds_Konsol_10"
+    ],
+    "angle": 90,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "galleri_snit_Profil_11",
+    "offset": -0.126
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.39,
+      17.2
+     ],
+     [
+      -2.39,
+      18.18
+     ],
+     [
+      -2.95,
+      18.18
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "galleri_puds_Konsol_11",
+    "body_name": "galleri_puds_Konsol_11",
+    "operation": "new",
+    "sketch": "galleri_snit_Profil_11",
+    "distance": 0.25
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_4",
+    "bodies": [
+     "galleri_puds_Konsol_11"
+    ],
+    "angle": 90,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "galleri_snit_Profil_12",
+    "offset": 0.624
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.39,
+      17.2
+     ],
+     [
+      -2.39,
+      18.18
+     ],
+     [
+      -2.95,
+      18.18
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "galleri_puds_Konsol_12",
+    "body_name": "galleri_puds_Konsol_12",
+    "operation": "new",
+    "sketch": "galleri_snit_Profil_12",
+    "distance": 0.25
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_5",
+    "bodies": [
+     "galleri_puds_Konsol_12"
+    ],
+    "angle": 90,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "galleri_snit_Profil_13",
+    "offset": 1.374
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.39,
+      17.2
+     ],
+     [
+      -2.39,
+      18.18
+     ],
+     [
+      -2.95,
+      18.18
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "galleri_puds_Konsol_13",
+    "body_name": "galleri_puds_Konsol_13",
+    "operation": "new",
+    "sketch": "galleri_snit_Profil_13",
+    "distance": 0.25
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_6",
+    "bodies": [
+     "galleri_puds_Konsol_13"
+    ],
+    "angle": 90,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "galleri_snit_Profil_14",
+    "offset": 2.124
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.39,
+      17.2
+     ],
+     [
+      -2.39,
+      18.18
+     ],
+     [
+      -2.95,
+      18.18
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "galleri_puds_Konsol_14",
+    "body_name": "galleri_puds_Konsol_14",
+    "operation": "new",
+    "sketch": "galleri_snit_Profil_14",
+    "distance": 0.25
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_7",
+    "bodies": [
+     "galleri_puds_Konsol_14"
+    ],
+    "angle": 90,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "galleri_snit_Profil_15",
+    "offset": -2.376
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.39,
+      17.2
+     ],
+     [
+      -2.39,
+      18.18
+     ],
+     [
+      -2.95,
+      18.18
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "galleri_puds_Konsol_15",
+    "body_name": "galleri_puds_Konsol_15",
+    "operation": "new",
+    "sketch": "galleri_snit_Profil_15",
+    "distance": 0.25
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_8",
+    "bodies": [
+     "galleri_puds_Konsol_15"
+    ],
+    "angle": 180,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "galleri_snit_Profil_16",
+    "offset": -1.626
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.39,
+      17.2
+     ],
+     [
+      -2.39,
+      18.18
+     ],
+     [
+      -2.95,
+      18.18
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "galleri_puds_Konsol_16",
+    "body_name": "galleri_puds_Konsol_16",
+    "operation": "new",
+    "sketch": "galleri_snit_Profil_16",
+    "distance": 0.25
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_9",
+    "bodies": [
+     "galleri_puds_Konsol_16"
+    ],
+    "angle": 180,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "galleri_snit_Profil_17",
+    "offset": -0.876
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.39,
+      17.2
+     ],
+     [
+      -2.39,
+      18.18
+     ],
+     [
+      -2.95,
+      18.18
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "galleri_puds_Konsol_17",
+    "body_name": "galleri_puds_Konsol_17",
+    "operation": "new",
+    "sketch": "galleri_snit_Profil_17",
+    "distance": 0.25
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_10",
+    "bodies": [
+     "galleri_puds_Konsol_17"
+    ],
+    "angle": 180,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "galleri_snit_Profil_18",
+    "offset": -0.126
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.39,
+      17.2
+     ],
+     [
+      -2.39,
+      18.18
+     ],
+     [
+      -2.95,
+      18.18
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "galleri_puds_Konsol_18",
+    "body_name": "galleri_puds_Konsol_18",
+    "operation": "new",
+    "sketch": "galleri_snit_Profil_18",
+    "distance": 0.25
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_11",
+    "bodies": [
+     "galleri_puds_Konsol_18"
+    ],
+    "angle": 180,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "galleri_snit_Profil_19",
+    "offset": 0.624
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.39,
+      17.2
+     ],
+     [
+      -2.39,
+      18.18
+     ],
+     [
+      -2.95,
+      18.18
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "galleri_puds_Konsol_19",
+    "body_name": "galleri_puds_Konsol_19",
+    "operation": "new",
+    "sketch": "galleri_snit_Profil_19",
+    "distance": 0.25
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_12",
+    "bodies": [
+     "galleri_puds_Konsol_19"
+    ],
+    "angle": 180,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "galleri_snit_Profil_20",
+    "offset": 1.374
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.39,
+      17.2
+     ],
+     [
+      -2.39,
+      18.18
+     ],
+     [
+      -2.95,
+      18.18
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "galleri_puds_Konsol_20",
+    "body_name": "galleri_puds_Konsol_20",
+    "operation": "new",
+    "sketch": "galleri_snit_Profil_20",
+    "distance": 0.25
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_13",
+    "bodies": [
+     "galleri_puds_Konsol_20"
+    ],
+    "angle": 180,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "galleri_snit_Profil_21",
+    "offset": 2.124
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.39,
+      17.2
+     ],
+     [
+      -2.39,
+      18.18
+     ],
+     [
+      -2.95,
+      18.18
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "galleri_puds_Konsol_21",
+    "body_name": "galleri_puds_Konsol_21",
+    "operation": "new",
+    "sketch": "galleri_snit_Profil_21",
+    "distance": 0.25
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_14",
+    "bodies": [
+     "galleri_puds_Konsol_21"
+    ],
+    "angle": 180,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "galleri_snit_Profil_22",
+    "offset": -2.376
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.39,
+      17.2
+     ],
+     [
+      -2.39,
+      18.18
+     ],
+     [
+      -2.95,
+      18.18
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "galleri_puds_Konsol_22",
+    "body_name": "galleri_puds_Konsol_22",
+    "operation": "new",
+    "sketch": "galleri_snit_Profil_22",
+    "distance": 0.25
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_15",
+    "bodies": [
+     "galleri_puds_Konsol_22"
+    ],
+    "angle": 270,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "galleri_snit_Profil_23",
+    "offset": -1.626
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.39,
+      17.2
+     ],
+     [
+      -2.39,
+      18.18
+     ],
+     [
+      -2.95,
+      18.18
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "galleri_puds_Konsol_23",
+    "body_name": "galleri_puds_Konsol_23",
+    "operation": "new",
+    "sketch": "galleri_snit_Profil_23",
+    "distance": 0.25
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_16",
+    "bodies": [
+     "galleri_puds_Konsol_23"
+    ],
+    "angle": 270,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "galleri_snit_Profil_24",
+    "offset": -0.876
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.39,
+      17.2
+     ],
+     [
+      -2.39,
+      18.18
+     ],
+     [
+      -2.95,
+      18.18
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "galleri_puds_Konsol_24",
+    "body_name": "galleri_puds_Konsol_24",
+    "operation": "new",
+    "sketch": "galleri_snit_Profil_24",
+    "distance": 0.25
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_17",
+    "bodies": [
+     "galleri_puds_Konsol_24"
+    ],
+    "angle": 270,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "galleri_snit_Profil_25",
+    "offset": -0.126
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.39,
+      17.2
+     ],
+     [
+      -2.39,
+      18.18
+     ],
+     [
+      -2.95,
+      18.18
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "galleri_puds_Konsol_25",
+    "body_name": "galleri_puds_Konsol_25",
+    "operation": "new",
+    "sketch": "galleri_snit_Profil_25",
+    "distance": 0.25
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_18",
+    "bodies": [
+     "galleri_puds_Konsol_25"
+    ],
+    "angle": 270,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "galleri_snit_Profil_26",
+    "offset": 0.624
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.39,
+      17.2
+     ],
+     [
+      -2.39,
+      18.18
+     ],
+     [
+      -2.95,
+      18.18
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "galleri_puds_Konsol_26",
+    "body_name": "galleri_puds_Konsol_26",
+    "operation": "new",
+    "sketch": "galleri_snit_Profil_26",
+    "distance": 0.25
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_19",
+    "bodies": [
+     "galleri_puds_Konsol_26"
+    ],
+    "angle": 270,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "galleri_snit_Profil_27",
+    "offset": 1.374
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.39,
+      17.2
+     ],
+     [
+      -2.39,
+      18.18
+     ],
+     [
+      -2.95,
+      18.18
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "galleri_puds_Konsol_27",
+    "body_name": "galleri_puds_Konsol_27",
+    "operation": "new",
+    "sketch": "galleri_snit_Profil_27",
+    "distance": 0.25
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_20",
+    "bodies": [
+     "galleri_puds_Konsol_27"
+    ],
+    "angle": 270,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "galleri_snit_Profil_28",
+    "offset": 2.124
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -2.39,
+      17.2
+     ],
+     [
+      -2.39,
+      18.18
+     ],
+     [
+      -2.95,
+      18.18
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "galleri_puds_Konsol_28",
+    "body_name": "galleri_puds_Konsol_28",
+    "operation": "new",
+    "sketch": "galleri_snit_Profil_28",
+    "distance": 0.25
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_21",
+    "bodies": [
+     "galleri_puds_Konsol_28"
+    ],
+    "angle": 270,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_puds_Gesims_1",
+    "body_name": "galleri_puds_Gesims_1",
+    "operation": "new",
+    "corner": [
+     -2.74,
+     -2.74,
+     18
+    ],
+    "length": 5.48,
+    "width": 5.48,
+    "height": 0.120000000000001
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_lys_Gesims_2",
+    "body_name": "galleri_lys_Gesims_2",
+    "operation": "new",
+    "corner": [
+     -2.955,
+     -2.955,
+     18.12
+    ],
+    "length": 5.91,
+    "width": 5.91,
+    "height": 0.16000000000000014
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_kalk_Gesims_3",
+    "body_name": "galleri_kalk_Gesims_3",
+    "operation": "new",
+    "corner": [
+     -3.01,
+     -3.01,
+     18.28
+    ],
+    "length": 6.02,
+    "width": 6.02,
+    "height": 0.16000000000000014
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_graa_Gesims_4",
+    "body_name": "galleri_graa_Gesims_4",
+    "operation": "new",
+    "corner": [
+     -3.05,
+     -3.05,
+     18.44
+    ],
+    "length": 6.1,
+    "width": 6.1,
+    "height": 0.0799999999999983
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_1",
+    "body_name": "galleri_staal_Vaern_1",
+    "operation": "new",
+    "corner": [
+     -2.9059999999999997,
+     -2.907,
+     18.49
+    ],
+    "length": 0.0519999999999996,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_2",
+    "body_name": "galleri_staal_Vaern_2",
+    "operation": "new",
+    "corner": [
+     -2.3299999999999996,
+     -2.907,
+     18.49
+    ],
+    "length": 0.0519999999999996,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_3",
+    "body_name": "galleri_staal_Vaern_3",
+    "operation": "new",
+    "corner": [
+     -1.7539999999999998,
+     -2.907,
+     18.49
+    ],
+    "length": 0.052000000000000046,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_4",
+    "body_name": "galleri_staal_Vaern_4",
+    "operation": "new",
+    "corner": [
+     -1.178,
+     -2.907,
+     18.49
+    ],
+    "length": 0.052000000000000046,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_5",
+    "body_name": "galleri_staal_Vaern_5",
+    "operation": "new",
+    "corner": [
+     -0.602,
+     -2.907,
+     18.49
+    ],
+    "length": 0.052000000000000046,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_6",
+    "body_name": "galleri_staal_Vaern_6",
+    "operation": "new",
+    "corner": [
+     -0.026,
+     -2.907,
+     18.49
+    ],
+    "length": 0.052,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_7",
+    "body_name": "galleri_staal_Vaern_7",
+    "operation": "new",
+    "corner": [
+     0.5499999999999999,
+     -2.907,
+     18.49
+    ],
+    "length": 0.052000000000000046,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_8",
+    "body_name": "galleri_staal_Vaern_8",
+    "operation": "new",
+    "corner": [
+     1.126,
+     -2.907,
+     18.49
+    ],
+    "length": 0.052000000000000046,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_9",
+    "body_name": "galleri_staal_Vaern_9",
+    "operation": "new",
+    "corner": [
+     1.7019999999999997,
+     -2.907,
+     18.49
+    ],
+    "length": 0.052000000000000046,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_10",
+    "body_name": "galleri_staal_Vaern_10",
+    "operation": "new",
+    "corner": [
+     2.278,
+     -2.907,
+     18.49
+    ],
+    "length": 0.0519999999999996,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_11",
+    "body_name": "galleri_staal_Vaern_11",
+    "operation": "new",
+    "corner": [
+     -2.9059999999999997,
+     -2.907,
+     18.49
+    ],
+    "length": 0.0519999999999996,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_22",
+    "bodies": [
+     "galleri_staal_Vaern_11"
+    ],
+    "angle": 90,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_12",
+    "body_name": "galleri_staal_Vaern_12",
+    "operation": "new",
+    "corner": [
+     -2.3299999999999996,
+     -2.907,
+     18.49
+    ],
+    "length": 0.0519999999999996,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_23",
+    "bodies": [
+     "galleri_staal_Vaern_12"
+    ],
+    "angle": 90,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_13",
+    "body_name": "galleri_staal_Vaern_13",
+    "operation": "new",
+    "corner": [
+     -1.7539999999999998,
+     -2.907,
+     18.49
+    ],
+    "length": 0.052000000000000046,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_24",
+    "bodies": [
+     "galleri_staal_Vaern_13"
+    ],
+    "angle": 90,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_14",
+    "body_name": "galleri_staal_Vaern_14",
+    "operation": "new",
+    "corner": [
+     -1.178,
+     -2.907,
+     18.49
+    ],
+    "length": 0.052000000000000046,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_25",
+    "bodies": [
+     "galleri_staal_Vaern_14"
+    ],
+    "angle": 90,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_15",
+    "body_name": "galleri_staal_Vaern_15",
+    "operation": "new",
+    "corner": [
+     -0.602,
+     -2.907,
+     18.49
+    ],
+    "length": 0.052000000000000046,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_26",
+    "bodies": [
+     "galleri_staal_Vaern_15"
+    ],
+    "angle": 90,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_16",
+    "body_name": "galleri_staal_Vaern_16",
+    "operation": "new",
+    "corner": [
+     -0.026,
+     -2.907,
+     18.49
+    ],
+    "length": 0.052,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_27",
+    "bodies": [
+     "galleri_staal_Vaern_16"
+    ],
+    "angle": 90,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_17",
+    "body_name": "galleri_staal_Vaern_17",
+    "operation": "new",
+    "corner": [
+     0.5499999999999999,
+     -2.907,
+     18.49
+    ],
+    "length": 0.052000000000000046,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_28",
+    "bodies": [
+     "galleri_staal_Vaern_17"
+    ],
+    "angle": 90,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_18",
+    "body_name": "galleri_staal_Vaern_18",
+    "operation": "new",
+    "corner": [
+     1.126,
+     -2.907,
+     18.49
+    ],
+    "length": 0.052000000000000046,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_29",
+    "bodies": [
+     "galleri_staal_Vaern_18"
+    ],
+    "angle": 90,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_19",
+    "body_name": "galleri_staal_Vaern_19",
+    "operation": "new",
+    "corner": [
+     1.7019999999999997,
+     -2.907,
+     18.49
+    ],
+    "length": 0.052000000000000046,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_30",
+    "bodies": [
+     "galleri_staal_Vaern_19"
+    ],
+    "angle": 90,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_20",
+    "body_name": "galleri_staal_Vaern_20",
+    "operation": "new",
+    "corner": [
+     2.278,
+     -2.907,
+     18.49
+    ],
+    "length": 0.0519999999999996,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_31",
+    "bodies": [
+     "galleri_staal_Vaern_20"
+    ],
+    "angle": 90,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_21",
+    "body_name": "galleri_staal_Vaern_21",
+    "operation": "new",
+    "corner": [
+     -2.9059999999999997,
+     -2.907,
+     18.49
+    ],
+    "length": 0.0519999999999996,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_32",
+    "bodies": [
+     "galleri_staal_Vaern_21"
+    ],
+    "angle": 180,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_22",
+    "body_name": "galleri_staal_Vaern_22",
+    "operation": "new",
+    "corner": [
+     -2.3299999999999996,
+     -2.907,
+     18.49
+    ],
+    "length": 0.0519999999999996,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_33",
+    "bodies": [
+     "galleri_staal_Vaern_22"
+    ],
+    "angle": 180,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_23",
+    "body_name": "galleri_staal_Vaern_23",
+    "operation": "new",
+    "corner": [
+     -1.7539999999999998,
+     -2.907,
+     18.49
+    ],
+    "length": 0.052000000000000046,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_34",
+    "bodies": [
+     "galleri_staal_Vaern_23"
+    ],
+    "angle": 180,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_24",
+    "body_name": "galleri_staal_Vaern_24",
+    "operation": "new",
+    "corner": [
+     -1.178,
+     -2.907,
+     18.49
+    ],
+    "length": 0.052000000000000046,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_35",
+    "bodies": [
+     "galleri_staal_Vaern_24"
+    ],
+    "angle": 180,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_25",
+    "body_name": "galleri_staal_Vaern_25",
+    "operation": "new",
+    "corner": [
+     -0.602,
+     -2.907,
+     18.49
+    ],
+    "length": 0.052000000000000046,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_36",
+    "bodies": [
+     "galleri_staal_Vaern_25"
+    ],
+    "angle": 180,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_26",
+    "body_name": "galleri_staal_Vaern_26",
+    "operation": "new",
+    "corner": [
+     -0.026,
+     -2.907,
+     18.49
+    ],
+    "length": 0.052,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_37",
+    "bodies": [
+     "galleri_staal_Vaern_26"
+    ],
+    "angle": 180,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_27",
+    "body_name": "galleri_staal_Vaern_27",
+    "operation": "new",
+    "corner": [
+     0.5499999999999999,
+     -2.907,
+     18.49
+    ],
+    "length": 0.052000000000000046,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_38",
+    "bodies": [
+     "galleri_staal_Vaern_27"
+    ],
+    "angle": 180,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_28",
+    "body_name": "galleri_staal_Vaern_28",
+    "operation": "new",
+    "corner": [
+     1.126,
+     -2.907,
+     18.49
+    ],
+    "length": 0.052000000000000046,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_39",
+    "bodies": [
+     "galleri_staal_Vaern_28"
+    ],
+    "angle": 180,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_29",
+    "body_name": "galleri_staal_Vaern_29",
+    "operation": "new",
+    "corner": [
+     1.7019999999999997,
+     -2.907,
+     18.49
+    ],
+    "length": 0.052000000000000046,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_40",
+    "bodies": [
+     "galleri_staal_Vaern_29"
+    ],
+    "angle": 180,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_30",
+    "body_name": "galleri_staal_Vaern_30",
+    "operation": "new",
+    "corner": [
+     2.278,
+     -2.907,
+     18.49
+    ],
+    "length": 0.0519999999999996,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_41",
+    "bodies": [
+     "galleri_staal_Vaern_30"
+    ],
+    "angle": 180,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_31",
+    "body_name": "galleri_staal_Vaern_31",
+    "operation": "new",
+    "corner": [
+     -2.9059999999999997,
+     -2.907,
+     18.49
+    ],
+    "length": 0.0519999999999996,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_42",
+    "bodies": [
+     "galleri_staal_Vaern_31"
+    ],
+    "angle": 270,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_32",
+    "body_name": "galleri_staal_Vaern_32",
+    "operation": "new",
+    "corner": [
+     -2.3299999999999996,
+     -2.907,
+     18.49
+    ],
+    "length": 0.0519999999999996,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_43",
+    "bodies": [
+     "galleri_staal_Vaern_32"
+    ],
+    "angle": 270,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_33",
+    "body_name": "galleri_staal_Vaern_33",
+    "operation": "new",
+    "corner": [
+     -1.7539999999999998,
+     -2.907,
+     18.49
+    ],
+    "length": 0.052000000000000046,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_44",
+    "bodies": [
+     "galleri_staal_Vaern_33"
+    ],
+    "angle": 270,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_34",
+    "body_name": "galleri_staal_Vaern_34",
+    "operation": "new",
+    "corner": [
+     -1.178,
+     -2.907,
+     18.49
+    ],
+    "length": 0.052000000000000046,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_45",
+    "bodies": [
+     "galleri_staal_Vaern_34"
+    ],
+    "angle": 270,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_35",
+    "body_name": "galleri_staal_Vaern_35",
+    "operation": "new",
+    "corner": [
+     -0.602,
+     -2.907,
+     18.49
+    ],
+    "length": 0.052000000000000046,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_46",
+    "bodies": [
+     "galleri_staal_Vaern_35"
+    ],
+    "angle": 270,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_36",
+    "body_name": "galleri_staal_Vaern_36",
+    "operation": "new",
+    "corner": [
+     -0.026,
+     -2.907,
+     18.49
+    ],
+    "length": 0.052,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_47",
+    "bodies": [
+     "galleri_staal_Vaern_36"
+    ],
+    "angle": 270,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_37",
+    "body_name": "galleri_staal_Vaern_37",
+    "operation": "new",
+    "corner": [
+     0.5499999999999999,
+     -2.907,
+     18.49
+    ],
+    "length": 0.052000000000000046,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_48",
+    "bodies": [
+     "galleri_staal_Vaern_37"
+    ],
+    "angle": 270,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_38",
+    "body_name": "galleri_staal_Vaern_38",
+    "operation": "new",
+    "corner": [
+     1.126,
+     -2.907,
+     18.49
+    ],
+    "length": 0.052000000000000046,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_49",
+    "bodies": [
+     "galleri_staal_Vaern_38"
+    ],
+    "angle": 270,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_39",
+    "body_name": "galleri_staal_Vaern_39",
+    "operation": "new",
+    "corner": [
+     1.7019999999999997,
+     -2.907,
+     18.49
+    ],
+    "length": 0.052000000000000046,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_50",
+    "bodies": [
+     "galleri_staal_Vaern_39"
+    ],
+    "angle": 270,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Vaern_40",
+    "body_name": "galleri_staal_Vaern_40",
+    "operation": "new",
+    "corner": [
+     2.278,
+     -2.907,
+     18.49
+    ],
+    "length": 0.0519999999999996,
+    "width": 0.05400000000000027,
+    "height": 1.0800000000000018
+   }
+  },
+  {
+   "command": "solid.move",
+   "params": {
+    "name": "galleri_stilling_Vinkel_51",
+    "bodies": [
+     "galleri_staal_Vaern_40"
+    ],
+    "angle": 270,
+    "origin": [
+     0,
+     0,
+     0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Felt_1",
+    "body_name": "galleri_staal_Felt_1",
+    "operation": "new",
+    "corner": [
+     -2.915,
+     -2.915,
+     18.68
+    ],
+    "length": 5.83,
+    "width": 0.06099999999999994,
+    "height": 0.054999999999999716
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Felt_2",
+    "body_name": "galleri_staal_Felt_2",
+    "operation": "new",
+    "corner": [
+     -2.915,
+     2.854,
+     18.68
+    ],
+    "length": 5.83,
+    "width": 0.06099999999999994,
+    "height": 0.054999999999999716
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Felt_3",
+    "body_name": "galleri_staal_Felt_3",
+    "operation": "new",
+    "corner": [
+     -2.915,
+     -2.854,
+     18.68
+    ],
+    "length": 0.06099999999999994,
+    "width": 5.708,
+    "height": 0.054999999999999716
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Felt_4",
+    "body_name": "galleri_staal_Felt_4",
+    "operation": "new",
+    "corner": [
+     2.854,
+     -2.854,
+     18.68
+    ],
+    "length": 0.06099999999999994,
+    "width": 5.708,
+    "height": 0.054999999999999716
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Felt_5",
+    "body_name": "galleri_staal_Felt_5",
+    "operation": "new",
+    "corner": [
+     -2.915,
+     -2.915,
+     19.0
+    ],
+    "length": 5.83,
+    "width": 0.06099999999999994,
+    "height": 0.054999999999999716
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Felt_6",
+    "body_name": "galleri_staal_Felt_6",
+    "operation": "new",
+    "corner": [
+     -2.915,
+     2.854,
+     19.0
+    ],
+    "length": 5.83,
+    "width": 0.06099999999999994,
+    "height": 0.054999999999999716
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Felt_7",
+    "body_name": "galleri_staal_Felt_7",
+    "operation": "new",
+    "corner": [
+     -2.915,
+     -2.854,
+     19.0
+    ],
+    "length": 0.06099999999999994,
+    "width": 5.708,
+    "height": 0.054999999999999716
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Felt_8",
+    "body_name": "galleri_staal_Felt_8",
+    "operation": "new",
+    "corner": [
+     2.854,
+     -2.854,
+     19.0
+    ],
+    "length": 0.06099999999999994,
+    "width": 5.708,
+    "height": 0.054999999999999716
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Felt_9",
+    "body_name": "galleri_staal_Felt_9",
+    "operation": "new",
+    "corner": [
+     -2.915,
+     -2.915,
+     19.5
+    ],
+    "length": 5.83,
+    "width": 0.06099999999999994,
+    "height": 0.054999999999999716
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Felt_10",
+    "body_name": "galleri_staal_Felt_10",
+    "operation": "new",
+    "corner": [
+     -2.915,
+     2.854,
+     19.5
+    ],
+    "length": 5.83,
+    "width": 0.06099999999999994,
+    "height": 0.054999999999999716
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Felt_11",
+    "body_name": "galleri_staal_Felt_11",
+    "operation": "new",
+    "corner": [
+     -2.915,
+     -2.854,
+     19.5
+    ],
+    "length": 0.06099999999999994,
+    "width": 5.708,
+    "height": 0.054999999999999716
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "galleri_staal_Felt_12",
+    "body_name": "galleri_staal_Felt_12",
+    "operation": "new",
+    "corner": [
+     2.854,
+     -2.854,
+     19.5
+    ],
+    "length": 0.06099999999999994,
+    "width": 5.708,
+    "height": 0.054999999999999716
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "galleri_puds_Konsol_1",
+     "galleri_puds_Konsol_2",
+     "galleri_puds_Konsol_3",
+     "galleri_puds_Konsol_4",
+     "galleri_puds_Konsol_5",
+     "galleri_puds_Konsol_6",
+     "galleri_puds_Konsol_7",
+     "galleri_puds_Konsol_8",
+     "galleri_puds_Konsol_9",
+     "galleri_puds_Konsol_10",
+     "galleri_puds_Konsol_11",
+     "galleri_puds_Konsol_12",
+     "galleri_puds_Konsol_13",
+     "galleri_puds_Konsol_14",
+     "galleri_puds_Konsol_15",
+     "galleri_puds_Konsol_16",
+     "galleri_puds_Konsol_17",
+     "galleri_puds_Konsol_18",
+     "galleri_puds_Konsol_19",
+     "galleri_puds_Konsol_20",
+     "galleri_puds_Konsol_21",
+     "galleri_puds_Konsol_22",
+     "galleri_puds_Konsol_23",
+     "galleri_puds_Konsol_24",
+     "galleri_puds_Konsol_25",
+     "galleri_puds_Konsol_26",
+     "galleri_puds_Konsol_27",
+     "galleri_puds_Konsol_28",
+     "galleri_puds_Gesims_1"
+    ],
+    "color": "#d1bd9e"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "galleri_lys_Gesims_2"
+    ],
+    "color": "#eadabc"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "galleri_kalk_Gesims_3"
+    ],
+    "color": "#efe4c9"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "galleri_graa_Gesims_4"
+    ],
+    "color": "#aea79a"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "galleri_staal_Vaern_1",
+     "galleri_staal_Vaern_2",
+     "galleri_staal_Vaern_3",
+     "galleri_staal_Vaern_4",
+     "galleri_staal_Vaern_5",
+     "galleri_staal_Vaern_6",
+     "galleri_staal_Vaern_7",
+     "galleri_staal_Vaern_8",
+     "galleri_staal_Vaern_9",
+     "galleri_staal_Vaern_10",
+     "galleri_staal_Vaern_11",
+     "galleri_staal_Vaern_12",
+     "galleri_staal_Vaern_13",
+     "galleri_staal_Vaern_14",
+     "galleri_staal_Vaern_15",
+     "galleri_staal_Vaern_16",
+     "galleri_staal_Vaern_17",
+     "galleri_staal_Vaern_18",
+     "galleri_staal_Vaern_19",
+     "galleri_staal_Vaern_20",
+     "galleri_staal_Vaern_21",
+     "galleri_staal_Vaern_22",
+     "galleri_staal_Vaern_23",
+     "galleri_staal_Vaern_24",
+     "galleri_staal_Vaern_25",
+     "galleri_staal_Vaern_26",
+     "galleri_staal_Vaern_27",
+     "galleri_staal_Vaern_28",
+     "galleri_staal_Vaern_29",
+     "galleri_staal_Vaern_30",
+     "galleri_staal_Vaern_31",
+     "galleri_staal_Vaern_32",
+     "galleri_staal_Vaern_33",
+     "galleri_staal_Vaern_34",
+     "galleri_staal_Vaern_35",
+     "galleri_staal_Vaern_36",
+     "galleri_staal_Vaern_37",
+     "galleri_staal_Vaern_38",
+     "galleri_staal_Vaern_39",
+     "galleri_staal_Vaern_40",
+     "galleri_staal_Felt_1",
+     "galleri_staal_Felt_2",
+     "galleri_staal_Felt_3",
+     "galleri_staal_Felt_4",
+     "galleri_staal_Felt_5",
+     "galleri_staal_Felt_6",
+     "galleri_staal_Felt_7",
+     "galleri_staal_Felt_8",
+     "galleri_staal_Felt_9",
+     "galleri_staal_Felt_10",
+     "galleri_staal_Felt_11",
+     "galleri_staal_Felt_12"
+    ],
+    "color": "#8b9899"
+   }
+  },
+  {
+   "command": "component.activate.parent",
+   "params": {}
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Lanternens glas",
+    "activate": true,
+    "grounded": true
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "lanterne_fyrr_Lanterne_1",
+    "body_name": "lanterne_fyrr_Lanterne_1",
+    "operation": "new",
+    "base": [
+     0,
+     0,
+     18.52
+    ],
+    "radius": 1.93,
+    "height": 0.19
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "lanterne_fyrr_Lanterne_2",
+    "body_name": "lanterne_fyrr_Lanterne_2",
+    "operation": "new",
+    "base": [
+     0,
+     0,
+     18.71
+    ],
+    "radius": 1.73,
+    "height": 0.79
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "lanterne_mork_Lanterne_3",
+    "body_name": "lanterne_mork_Lanterne_3",
+    "operation": "new",
+    "base": [
+     0,
+     0,
+     19.5
+    ],
+    "radius": 1.83,
+    "height": 0.09
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "lanterne_glas_Lanterne_4",
+    "body_name": "lanterne_glas_Lanterne_4",
+    "operation": "new",
+    "base": [
+     0,
+     0,
+     19.59
+    ],
+    "radius": 1.65,
+    "height": 1.86
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "lanterne_fyrr_Lanterne_5",
+    "body_name": "lanterne_fyrr_Lanterne_5",
+    "operation": "new",
+    "base": [
+     0,
+     0,
+     21.45
+    ],
+    "radius": 1.78,
+    "height": 0.11
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "lanterne_fyrr_Post_1",
+    "body_name": "lanterne_fyrr_Post_1",
+    "operation": "new",
+    "corner": [
+     -0.0355,
+     -1.7025,
+     19.55
+    ],
+    "length": 0.071,
+    "width": 0.08499999999999996,
+    "height": 1.9600000000000009
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "name": "lanterne_serie_Kreds_1",
+    "bodies": [
+     "lanterne_fyrr_Post_1"
+    ],
+    "axis": {
+     "origin": [
+      0,
+      0,
+      0
+     ],
+     "dir": [
+      0,
+      0,
+      1
+     ]
+    },
+    "angle": 360,
+    "count": 16
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": {
+     "origin": [
+      0,
+      0,
+      0
+     ],
+     "x_dir": [
+      1.0,
+      0.0,
+      0
+     ],
+     "y_dir": [
+      0,
+      0,
+      1
+     ]
+    },
+    "name": "lanterne_snit_Profil_1",
+    "offset": 0
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      1.64,
+      19.69
+     ],
+     [
+      1.71,
+      19.69
+     ],
+     [
+      1.71,
+      19.743
+     ],
+     [
+      1.64,
+      19.743
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "name": "lanterne_fyrr_Liste_1",
+    "body_name": "lanterne_fyrr_Liste_1",
+    "operation": "new",
+    "sketch": "lanterne_snit_Profil_1",
+    "axis": {
+     "origin": [
+      0,
+      0,
+      0
+     ],
+     "dir": [
+      0,
+      0,
+      1
+     ]
+    },
+    "angle": 360
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": {
+     "origin": [
+      0,
+      0,
+      0
+     ],
+     "x_dir": [
+      1.0,
+      0.0,
+      0
+     ],
+     "y_dir": [
+      0,
+      0,
+      1
+     ]
+    },
+    "name": "lanterne_snit_Profil_2",
+    "offset": 0
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      1.64,
+      21.32
+     ],
+     [
+      1.71,
+      21.32
+     ],
+     [
+      1.71,
+      21.373
+     ],
+     [
+      1.64,
+      21.373
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "name": "lanterne_fyrr_Liste_2",
+    "body_name": "lanterne_fyrr_Liste_2",
+    "operation": "new",
+    "sketch": "lanterne_snit_Profil_2",
+    "axis": {
+     "origin": [
+      0,
+      0,
+      0
+     ],
+     "dir": [
+      0,
+      0,
+      1
+     ]
+    },
+    "angle": 360
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "lanterne_fyrr_Udbygning_1",
+    "body_name": "lanterne_fyrr_Udbygning_1",
+    "operation": "new",
+    "corner": [
+     -1.7349999999999999,
+     0.18500000000000005,
+     18.5
+    ],
+    "length": 1.4699999999999998,
+    "width": 1.63,
+    "height": 2.990000000000002
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XZ",
+    "name": "lanterne_snit_Profil_3",
+    "offset": 0.17500000000000004
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -1.765,
+      -21.49
+     ],
+     [
+      -0.235,
+      -21.49
+     ],
+     [
+      -1,
+      -21.99
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "lanterne_fyrr_Gavl_1",
+    "body_name": "lanterne_fyrr_Gavl_1",
+    "operation": "new",
+    "sketch": "lanterne_snit_Profil_3",
+    "distance": 1.65
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XZ",
+    "name": "lanterne_snit_Profil_4",
+    "offset": 0.10500000000000004
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -1,
+      -21.99
+     ],
+     [
+      -1.765,
+      -21.49
+     ],
+     [
+      -1.765,
+      -21.59
+     ],
+     [
+      -1,
+      -22.09
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "lanterne_mork_Tagflade_1",
+    "body_name": "lanterne_mork_Tagflade_1",
+    "operation": "new",
+    "sketch": "lanterne_snit_Profil_4",
+    "distance": 1.79
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XZ",
+    "name": "lanterne_snit_Profil_5",
+    "offset": 0.10500000000000004
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -1,
+      -21.99
+     ],
+     [
+      -0.235,
+      -21.49
+     ],
+     [
+      -0.235,
+      -21.59
+     ],
+     [
+      -1,
+      -22.09
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.constraint.fix",
+   "params": {
+    "entities": [
+     "l1",
+     "l2",
+     "l3",
+     "l4"
+    ],
+    "fixed": true
+   }
+  },
+  {
+   "command": "sketch.solve",
+   "params": {}
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "lanterne_mork_Tagflade_2",
+    "body_name": "lanterne_mork_Tagflade_2",
+    "operation": "new",
+    "sketch": "lanterne_snit_Profil_5",
+    "distance": 1.79
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "lanterne_fyrr_Lanterne_1",
+     "lanterne_fyrr_Lanterne_2",
+     "lanterne_fyrr_Lanterne_5",
+     "lanterne_fyrr_Post_1",
+     "lanterne_fyrr_Post_1 (2)",
+     "lanterne_fyrr_Post_1 (3)",
+     "lanterne_fyrr_Post_1 (4)",
+     "lanterne_fyrr_Post_1 (5)",
+     "lanterne_fyrr_Post_1 (6)",
+     "lanterne_fyrr_Post_1 (7)",
+     "lanterne_fyrr_Post_1 (8)",
+     "lanterne_fyrr_Post_1 (9)",
+     "lanterne_fyrr_Post_1 (10)",
+     "lanterne_fyrr_Post_1 (11)",
+     "lanterne_fyrr_Post_1 (12)",
+     "lanterne_fyrr_Post_1 (13)",
+     "lanterne_fyrr_Post_1 (14)",
+     "lanterne_fyrr_Post_1 (15)",
+     "lanterne_fyrr_Post_1 (16)",
+     "lanterne_fyrr_Liste_1",
+     "lanterne_fyrr_Liste_2",
+     "lanterne_fyrr_Udbygning_1",
+     "lanterne_fyrr_Gavl_1"
+    ],
+    "color": "#a34a39"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "lanterne_mork_Lanterne_3",
+     "lanterne_mork_Tagflade_1",
+     "lanterne_mork_Tagflade_2"
+    ],
+    "color": "#654139"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "lanterne_glas_Lanterne_4"
+    ],
+    "color": "#435461"
+   }
+  },
+  {
+   "command": "component.activate.parent",
+   "params": {}
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Det røde tag",
+    "activate": true,
+    "grounded": true
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "hat_mork_Kant_1",
+    "body_name": "hat_mork_Kant_1",
+    "operation": "new",
+    "base": [
+     0,
+     0,
+     21.56
+    ],
+    "radius": 1.97,
+    "height": 0.11
+   }
+  },
+  {
+   "command": "solid.cone",
+   "params": {
+    "name": "hat_fyrr_Tag_1",
+    "body_name": "hat_fyrr_Tag_1",
+    "operation": "new",
+    "base": [
+     0,
+     0,
+     21.67
+    ],
+    "radius": 1.96,
+    "height": 1.14,
+    "top_radius": 0.49
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "hat_mork_Udluftning_1",
+    "body_name": "hat_mork_Udluftning_1",
+    "operation": "new",
+    "base": [
+     0,
+     0,
+     22.81
+    ],
+    "radius": 0.38,
+    "height": 0.32
+   }
+  },
+  {
+   "command": "solid.cone",
+   "params": {
+    "name": "hat_fyrr_Haette_1",
+    "body_name": "hat_fyrr_Haette_1",
+    "operation": "new",
+    "base": [
+     0,
+     0,
+     23.13
+    ],
+    "radius": 0.53,
+    "height": 0.27,
+    "top_radius": 0.12
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "hat_sort_Spids_1",
+    "body_name": "hat_sort_Spids_1",
+    "operation": "new",
+    "base": [
+     0,
+     0,
+     23.4
+    ],
+    "radius": 0.053,
+    "height": 1.23
+   }
+  },
+  {
+   "command": "solid.sphere",
+   "params": {
+    "name": "hat_sort_Kugle_1",
+    "body_name": "hat_sort_Kugle_1",
+    "operation": "new",
+    "center": [
+     0,
+     0,
+     23.56
+    ],
+    "radius": 0.116
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "hat_mork_Kant_1",
+     "hat_mork_Udluftning_1"
+    ],
+    "color": "#654139"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "hat_fyrr_Tag_1",
+     "hat_fyrr_Haette_1"
+    ],
+    "color": "#a34a39"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "hat_sort_Spids_1",
+     "hat_sort_Kugle_1"
+    ],
+    "color": "#303035"
+   }
+  },
+  {
+   "command": "component.activate.parent",
+   "params": {}
+  },
+  {
+   "command": "browser.visibility",
+   "params": {
+    "folder": "sketches",
+    "visible": false
+   }
+  },
+  {
+   "command": "view.set_home",
+   "params": {
+    "camera": {
+     "target": [
+      0,
+      0,
+      10.8
+     ],
+     "yaw": -1.0122909661567112,
+     "pitch": 0.2617993877991494,
+     "distance": 42,
+     "fov": 0.68
+    }
+   }
+  },
+  {
+   "command": "view.save",
+   "params": {
+    "name": "Overblik",
+    "camera": {
+     "target": [
+      0,
+      0,
+      10.8
+     ],
+     "yaw": -1.0122909661567112,
+     "pitch": 0.2617993877991494,
+     "distance": 42,
+     "fov": 0.68
+    }
+   }
+  },
+  {
+   "command": "view.save",
+   "params": {
+    "name": "Facade",
+    "camera": {
+     "target": [
+      0,
+      0,
+      10.8
+     ],
+     "yaw": -1.5707963267948966,
+     "pitch": 0.055,
+     "distance": 42,
+     "fov": 0.68
+    }
+   }
+  },
+  {
+   "command": "view.save",
+   "params": {
+    "name": "Ovenfra",
+    "camera": {
+     "target": [
+      0,
+      0,
+      10.8
+     ],
+     "yaw": -1.5707963267948966,
+     "pitch": 1.57075,
+     "distance": 42,
+     "fov": 0.68
+    }
+   }
+  }
+ ]
+}

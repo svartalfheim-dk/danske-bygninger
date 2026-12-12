@@ -1,0 +1,65 @@
+{
+ "sokkel": {
+  "name": "Landskab",
+  "size": 96,
+  "tri": 56,
+  "bytes": 244,
+  "count": 2
+ },
+ "sale": {
+  "name": "Gallerierne",
+  "size": 18600,
+  "tri": 18568,
+  "bytes": 58792,
+  "count": 50
+ },
+ "by": {
+  "name": "Byfløjen",
+  "size": 18566,
+  "tri": 18574,
+  "bytes": 57234,
+  "count": 48
+ },
+ "gade": {
+  "name": "Museumsgaden",
+  "size": 1460,
+  "tri": 1463,
+  "bytes": 9961,
+  "count": 20
+ },
+ "spiral": {
+  "name": "Spiraltrappen",
+  "size": 14340,
+  "tri": 13448,
+  "bytes": 27001,
+  "count": 367
+ },
+ "glas": {
+  "name": "Glasfacaderne",
+  "size": 960,
+  "tri": 480,
+  "bytes": 732,
+  "count": 40
+ },
+ "tag": {
+  "name": "Tagterrassen",
+  "size": 3768,
+  "tri": 1884,
+  "bytes": 1072,
+  "count": 157
+ },
+ "lys": {
+  "name": "Ringen på søjler",
+  "size": 13255,
+  "tri": 19064,
+  "bytes": 118688,
+  "count": 26
+ },
+ "farver": {
+  "name": "Your rainbow panorama",
+  "size": 4608,
+  "tri": 2304,
+  "bytes": 9265,
+  "count": 192
+ }
+}

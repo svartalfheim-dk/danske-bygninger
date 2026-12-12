@@ -1,0 +1,2 @@
+from byg import *
+build()

@@ -1,0 +1,100 @@
+{
+ "commands": [
+  {
+   "command": "explode.create",
+   "params": {
+    "name": "Bygningens dele",
+    "moves": [
+     {
+      "occurrence": 2,
+      "translate": [
+       0,
+       0,
+       -8
+      ]
+     },
+     {
+      "occurrence": 40,
+      "translate": [
+       0,
+       -6,
+       -5
+      ]
+     },
+     {
+      "occurrence": 57,
+      "translate": [
+       -35,
+       0,
+       2
+      ]
+     },
+     {
+      "occurrence": 200,
+      "translate": [
+       -8,
+       41,
+       4
+      ]
+     },
+     {
+      "occurrence": 236,
+      "translate": [
+       33,
+       8,
+       3
+      ]
+     },
+     {
+      "occurrence": 379,
+      "translate": [
+       7,
+       -25,
+       2
+      ]
+     },
+     {
+      "occurrence": 427,
+      "translate": [
+       0,
+       -2,
+       21
+      ]
+     },
+     {
+      "occurrence": 590,
+      "translate": [
+       0,
+       2,
+       39
+      ]
+     },
+     {
+      "occurrence": 690,
+      "translate": [
+       0,
+       0,
+       52
+      ]
+     },
+     {
+      "occurrence": 705,
+      "translate": [
+       0,
+       0,
+       65
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "command": "explode.show",
+   "params": {}
+  },
+  {
+   "command": "explode.list",
+   "params": {}
+  }
+ ]
+}

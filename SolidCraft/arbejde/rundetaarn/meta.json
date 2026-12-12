@@ -1,0 +1,163 @@
+{
+ "key": "rundetaarn",
+ "title": "Rundetaarn",
+ "view": [
+  23,
+  19
+ ],
+ "cut": [
+  "mur",
+  "portal",
+  "rebus",
+  "platform",
+  "stjerner"
+ ],
+ "center": [
+  0,
+  0,
+  20
+ ],
+ "distance": 72,
+ "framing": [
+  32,
+  24
+ ],
+ "objects": {
+  "sokkel": {
+   "name": "Landskab",
+   "delta": [
+    0,
+    0,
+    -8
+   ],
+   "view": [
+    23,
+    19
+   ],
+   "anchor": null
+  },
+  "mur": {
+   "name": "Den ydre cylinder",
+   "delta": [
+    16,
+    5,
+    0
+   ],
+   "view": [
+    23,
+    10
+   ],
+   "anchor": [
+    3.4,
+    -7.35,
+    27
+   ]
+  },
+  "portal": {
+   "name": "Portalen",
+   "delta": [
+    -12,
+    -7,
+    -1
+   ],
+   "view": [
+    22,
+    6
+   ],
+   "anchor": [
+    1.68,
+    -7.91,
+    3.8
+   ]
+  },
+  "rebus": {
+   "name": "Kongens rebus",
+   "delta": [
+    -8,
+    -14,
+    4
+   ],
+   "view": [
+    7,
+    10
+   ],
+   "anchor": [
+    0,
+    -7.91,
+    23
+   ]
+  },
+  "kerne": {
+   "name": "Den hule kerne",
+   "delta": [
+    -13,
+    10,
+    0
+   ],
+   "view": [
+    20,
+    35
+   ],
+   "anchor": [
+    0,
+    -1.96,
+    22
+   ]
+  },
+  "snegl": {
+   "name": "Sneglegangen",
+   "delta": [
+    1,
+    -4,
+    2
+   ],
+   "view": [
+    36,
+    20
+   ],
+   "anchor": [
+    0,
+    -4,
+    13
+   ]
+  },
+  "platform": {
+   "name": "Udsigtsplatformen",
+   "delta": [
+    -3,
+    4,
+    8
+   ],
+   "view": [
+    35,
+    27
+   ],
+   "anchor": [
+    0,
+    -7.85,
+    34.65
+   ]
+  },
+  "stjerner": {
+   "name": "Observatoriet",
+   "delta": [
+    7,
+    -4,
+    17
+   ],
+   "view": [
+    34,
+    17
+   ],
+   "anchor": [
+    0,
+    -3.07,
+    38
+   ]
+  }
+ },
+ "section": [
+  32,
+  12
+ ]
+}

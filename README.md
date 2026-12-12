@@ -8,9 +8,18 @@
 
 **Historie og kilder** samler en tidslinje, opslag, links og en sammenligning af model og kort for hver bygning. Søg efter *Riddersalen*, *klokkespil* eller *brønden* med forstørrelsesglasset eller tasten `/`. De 110 opslag beskriver dele og rum. De 24 fortællinger har hver sin quiz.
 
+![De ti bygninger i Bygningsatlas](SolidCraft/Samlet.png)
+
+## Projektfiler
+
+- [De ti hovedmodeller i SolidCraft](SolidCraft/model) og [modellerne skilt ad](SolidCraft/Adskilt.png)
+- [Mål, modelafgrænsninger og kilder](SolidCraft/Modeller.md)
+- [Genopbygning og tilføjelse af nye bygninger](SolidCraft/Genopbygning.md)
+- [Hjemmeside](dist), [værktøjer](tools) og [prøver](tests)
+
 ## Åbn og del
 
-Filen `Bygningsatlas.html` kan åbnes direkte i en moderne browser. Den indeholder modeller, billeder og skrifter. Kildelinks kræver internet, og interaktiv 3D kræver WebGL. Historier, opslag, quizzer og kort kan bruges uden 3D.
+Kør `node tools/standalone.mjs Bygningsatlas.html` fra projektets rodmappe for at samle en offlineudgave. Den genererede fil kan åbnes direkte i en moderne browser. Den indeholder modeller, billeder og skrifter. Kildelinks kræver internet, og interaktiv 3D kræver WebGL. Historier, opslag, quizzer og kort kan bruges uden 3D.
 
 Til webbrug skal indholdet af `dist/` ligge samlet på en statisk webserver. Modellerne hentes først, når de åbnes. Websiden kræver ingen database. Kør fra projektmappen for at se den lokalt.
 
@@ -39,19 +48,21 @@ python3 -m http.server 48136 --bind 127.0.0.1 --directory dist
 
 1. **Find kilderne.** Sammenhold daterede grundplaner, opstalter og snit med nyere fotos, offentlige kort og højder. Tjek om tegningerne viser et forslag, den opførte bygning eller en senere ændring. Gem links til kilderne ved de udsagn og dele, som de dokumenterer. Beskriv forskellen på byggeår, indvielse og færdiggørelse, når kilderne angiver forskellige år.
 2. **Tegn og kontrollér i SolidCraft.** Brug SolidCraft via CLI eller MCP til geometri, inspektion og eksport. Navngiv de dele der kan vælges. Sammenlign omrids med det valgte datagrundlag, og kontrollér højder og facader særskilt. Et overlap i plan siger kun noget om de sammenlignede flader. Dokumentér skøn og forenklinger. Gem sammenligningen i `dist/assets/plan-<id>.png`.
-3. **Tilslut visningen.** Hver bygning skal have et stabilt id med små engelske bogstaver, tal og bindestreger. Læg visningen i `dist/models/<id>.html` og delene i `dist/register.js`. For husene fra Grundtvigs Kirke til Rubjerg Knude Fyr følger kildefiler og fremgangsmåde med i SolidCraft-pakken. De to første visninger har en anden importvej, som er beskrevet nedenfor.
-4. **Skriv en post i `dist/bygninger.js`.** Brug Aarhus som eksempel. Medtag adresse, koordinater, arkitekt, stil, `year` og `yearNote`, historisk introduktion, tidslinje, kilder, modelafgrænsning og fortællinger. Hver fortælling har et unikt id, et billede, en del i modellen og en quiz. Det første svar har indeks 0. Brug kun `inside:true` for rum med ståsteder. Teksterne er redaktionelt indhold og skal være betroet. Galleri, tidslinje, kort, søgning og lister læser de samme data. Nye poster kommer til sidst i galleriet, hvis de ikke står i `sequence` i `dist/atlas.js`. Ved automatisk import af de otte nyeste modeller gendannes teksten mellem de to kommentarer i `dist/bygninger.js`. Ret i så fald i `src/historier.py` i SolidCraft-pakken.
+3. **Tilslut visningen.** Hver bygning skal have et stabilt id med små engelske bogstaver, tal og bindestreger. Læg visningen i `dist/models/<id>.html` og delene i `dist/register.js`. For husene fra Grundtvigs Kirke til Rubjerg Knude Fyr følger kildefiler og fremgangsmåde med i mappen `SolidCraft/`. De to første visninger har en anden importvej, som er beskrevet nedenfor.
+4. **Skriv en post i `dist/bygninger.js`.** Brug Aarhus som eksempel. Medtag adresse, koordinater, arkitekt, stil, `year` og `yearNote`, historisk introduktion, tidslinje, kilder, modelafgrænsning og fortællinger. Hver fortælling har et unikt id, et billede, en del i modellen og en quiz. Det første svar har indeks 0. Brug kun `inside:true` for rum med ståsteder. Teksterne er redaktionelt indhold og skal være betroet. Galleri, tidslinje, kort, søgning og lister læser de samme data. Nye poster kommer til sidst i galleriet, hvis de ikke står i `sequence` i `dist/atlas.js`. Ved automatisk import af de otte nyeste modeller gendannes teksten mellem de to kommentarer i `dist/bygninger.js`. Ret i så fald i `src/historier.py` i mappen `SolidCraft/`.
 5. **Gem billeder fra viseren.** De to kortbilleder hedder `<id>.webp` og `dele-<id>.webp`. Fortællingerne bruger `<cover>.webp`. Gennemse udsnittene før de lægges i `dist/assets/`. Kontrollér også adskilt tilstand, læsbarhed på mobil, kildelinks og browserens tilbageknap.
 
 ### Genbrug den nuværende webviser
 
-Importværktøjet er skrevet til samme format som de to første bygningspakker. Det kræver bygningens selvstændige HTML-fil og den tilhørende mappe `site/` med bl.a. `guide.js`, `parts.json`, `view.js` og installerede npm-afhængigheder. Det henter både modellen og opslagsdataene. Det erstatter posten med samme id i `dist/register.js` og filen i `dist/models/`. Her er et eksempel med en udpakket rådhuspakke i nabomappen.
+Importværktøjet er skrevet til samme format som de to første bygningspakker. Det kræver bygningens selvstændige HTML-fil og den tilhørende mappe `site/` med bl.a. `guide.js`, `parts.json`, `view.js` og installerede npm-afhængigheder. Det henter både modellen og opslagsdataene. Det erstatter posten med samme id i `dist/register.js` og filen i `dist/models/`. Kilderne til de to første modeller ligger i `SolidCraft/oprindelige/`. Genopbyg webviseren for rådhuset fra den medfølgende SolidCraft-eksport, og indlæs den i samlingen med følgende kommandoer fra projektets rodmappe.
 
 ```sh
-npm ci --prefix ../Aarhus/site
-node tools/import-model.mjs aarhus-raadhus ../Aarhus/AarhusRaadhus.html
+(cd SolidCraft/oprindelige/Aarhus/site && npm ci && node bundle.mjs)
+node tools/import-model.mjs aarhus-raadhus SolidCraft/oprindelige/Aarhus/AarhusRaadhus.html
 python3 tools/billeder.py http://127.0.0.1:48136/ aarhus-raadhus udsnit
 ```
+
+For Christiansborg er mappen `SolidCraft/oprindelige/Christiansborg`, id'et er `christiansborg`, og filen hedder `Christiansborg.html`. Skal geometrien ændres, ligger CAD-koden i bygningens egen `cad/`-mappe. Fra bygningens mappe køres `bash cad/genskab.sh` for Christiansborg eller `bash cad/saml.sh` efterfulgt af `(cd site && npm ci && node pack.mjs && node bundle.mjs)` for Aarhus Rådhus. Kopiér den opdaterede hovedfil fra den lokale `model/` til den tilsvarende fil under `SolidCraft/model/`.
 
 Kør billedværktøjet med den lokale server i gang. Det skriver webviserens gengivelser til mappen `udsnit/`. Ved andre formater skal webviseren tilpasses de samme beskeder og valg som i `tools/import-model.mjs`.
 

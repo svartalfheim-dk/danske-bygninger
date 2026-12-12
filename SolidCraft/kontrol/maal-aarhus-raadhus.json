@@ -1,0 +1,23 @@
+{
+  "komponenter": 21,
+  "legemer": 8168,
+  "skitser": 321,
+  "trin": 2761,
+  "med_plade": [
+    88.0,
+    168.0,
+    62.2
+  ],
+  "bygning": [
+    66.865,
+    136.77,
+    60.0
+  ],
+  "trekanter": 198100,
+  "par": 190,
+  "mindste_afstand": [
+    1.3126736075658785,
+    "hoved",
+    "indgang"
+  ]
+}

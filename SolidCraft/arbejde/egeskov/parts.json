@@ -1,0 +1,72 @@
+{
+ "sokkel": {
+  "name": "Landskab",
+  "size": 210,
+  "tri": 116,
+  "bytes": 842,
+  "count": 6
+ },
+ "vest": {
+  "name": "Det vestre langhus",
+  "size": 24656,
+  "tri": 14828,
+  "bytes": 10922,
+  "count": 405
+ },
+ "oest": {
+  "name": "Det østre langhus",
+  "size": 26432,
+  "tri": 15860,
+  "bytes": 10972,
+  "count": 443
+ },
+ "midte": {
+  "name": "Dobbeltmuren og brønden",
+  "size": 4851,
+  "tri": 6442,
+  "bytes": 35465,
+  "count": 72
+ },
+ "tage": {
+  "name": "De to tagrygge",
+  "size": 1144,
+  "tri": 572,
+  "bytes": 1044,
+  "count": 48
+ },
+ "gavle": {
+  "name": "De kamtakkede gavle",
+  "size": 8064,
+  "tri": 4752,
+  "bytes": 2730,
+  "count": 156
+ },
+ "taarne": {
+  "name": "De runde hjørnetårne",
+  "size": 31174,
+  "tri": 24576,
+  "bytes": 92411,
+  "count": 354
+ },
+ "spir": {
+  "name": "Kobberspirene",
+  "size": 17263,
+  "tri": 25610,
+  "bytes": 138324,
+  "count": 64
+ },
+ "trappe": {
+  "name": "Trappetårnet",
+  "size": 5365,
+  "tri": 3392,
+  "bytes": 8637,
+  "count": 110
+ },
+ "bro": {
+  "name": "Broerne",
+  "size": 2549,
+  "tri": 1816,
+  "bytes": 3275,
+  "count": 82
+ }
+}

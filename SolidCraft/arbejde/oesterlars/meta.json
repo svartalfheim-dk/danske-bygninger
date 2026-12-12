@@ -1,0 +1,175 @@
+{
+ "key": "oesterlars",
+ "title": "Østerlars Rundkirke",
+ "view": [
+  -36,
+  22
+ ],
+ "cut": [
+  "tag",
+  "loft",
+  "ova",
+  "hvaelv"
+ ],
+ "center": [
+  1,
+  0,
+  9.7
+ ],
+ "distance": 62,
+ "framing": [
+  -22,
+  27
+ ],
+ "objects": {
+  "sokkel": {
+   "name": "Landskab",
+   "delta": [
+    0,
+    0,
+    -8
+   ],
+   "view": [
+    -36,
+    22
+   ],
+   "anchor": null
+  },
+  "rum": {
+   "name": "Rundskibet",
+   "delta": [
+    -13,
+    0,
+    0
+   ],
+   "view": [
+    -52,
+    29
+   ],
+   "anchor": [
+    -4.7,
+    -3.92,
+    5.08
+   ]
+  },
+  "daab": {
+   "name": "Dåbskapellet",
+   "delta": [
+    1,
+    -3,
+    6
+   ],
+   "view": [
+    -28,
+    8
+   ],
+   "anchor": [
+    0.45,
+    -0.58,
+    2
+   ]
+  },
+  "hvaelv": {
+   "name": "Det ringformede hvælv",
+   "delta": [
+    -21,
+    -2,
+    9
+   ],
+   "view": [
+    37,
+    -25
+   ],
+   "anchor": null
+  },
+  "ova": {
+   "name": "De øvre etager",
+   "delta": [
+    3,
+    -1,
+    11
+   ],
+   "view": [
+    140,
+    18
+   ],
+   "anchor": [
+    1,
+    -6,
+    11.2
+   ]
+  },
+  "piller": {
+   "name": "Støttepillerne",
+   "delta": [
+    -5,
+    -21.5,
+    0
+   ],
+   "view": [
+    -81,
+    16
+   ],
+   "anchor": [
+    -8.23,
+    -1.34,
+    6.82
+   ]
+  },
+  "kor": {
+   "name": "Rundkor og apsis",
+   "delta": [
+    15,
+    4,
+    0
+   ],
+   "view": [
+    107,
+    16
+   ],
+   "anchor": [
+    15,
+    1,
+    6
+   ]
+  },
+  "vaaben": {
+   "name": "Våbenhuset",
+   "delta": [
+    9,
+    -12,
+    0
+   ],
+   "view": [
+    32,
+    13
+   ],
+   "anchor": [
+    1.5,
+    -13.1,
+    3
+   ]
+  },
+  "tag": {
+   "name": "Spåntaget",
+   "delta": [
+    0,
+    0,
+    21
+   ],
+   "view": [
+    41,
+    18
+   ],
+   "anchor": [
+    0,
+    -4,
+    18
+   ]
+  }
+ },
+ "section": [
+  -30,
+  65
+ ]
+}

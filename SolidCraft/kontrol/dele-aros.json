@@ -1,0 +1,63 @@
+{
+ "model": "aros.sc",
+ "maal_med_plade": [
+  78.02,
+  66.0,
+  41.64
+ ],
+ "legemer": 902,
+ "par": 28,
+ "mindste_afstand": 2.77,
+ "naermeste_par": [
+  "tag",
+  "lys"
+ ],
+ "visning": "Bygningens dele",
+ "forskydninger": {
+  "sokkel": [
+   0,
+   0,
+   -8
+  ],
+  "sale": [
+   -15,
+   -26,
+   1
+  ],
+  "by": [
+   9,
+   26,
+   2
+  ],
+  "gade": [
+   0,
+   -3,
+   -5
+  ],
+  "spiral": [
+   -31,
+   5,
+   0
+  ],
+  "glas": [
+   24,
+   -4,
+   2
+  ],
+  "tag": [
+   3,
+   -2,
+   10
+  ],
+  "lys": [
+   2,
+   1,
+   16
+  ],
+  "farver": [
+   -3,
+   0,
+   24
+  ]
+ }
+}

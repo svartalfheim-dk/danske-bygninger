@@ -1,0 +1,92 @@
+{
+  "filer": {
+    "Christiansborg": {
+      "legemer": 5425,
+      "skitser": 400,
+      "trin": 2594,
+      "maal": [
+        237.0,
+        368.67,
+        110.06
+      ]
+    },
+    "ridder": {
+      "legemer": 755,
+      "skitser": 14,
+      "trin": 225,
+      "maal": [
+        40.8,
+        14.8,
+        10.31
+      ]
+    },
+    "ridderluk": {
+      "legemer": 81,
+      "skitser": 0,
+      "trin": 27,
+      "maal": [
+        40.8,
+        14.8,
+        0.83
+      ]
+    },
+    "salen": {
+      "legemer": 862,
+      "skitser": 50,
+      "trin": 382,
+      "maal": [
+        24.0,
+        24.0,
+        13.63
+      ]
+    },
+    "salluk": {
+      "legemer": 151,
+      "skitser": 2,
+      "trin": 51,
+      "maal": [
+        24.0,
+        24.0,
+        13.75
+      ]
+    }
+  },
+  "maal": {
+    "Hovedslottets bredde": 116.0,
+    "nord mod Ridebanen": -95.4,
+    "syd mod Ridebanen": -95.4,
+    "ridehus ydermur": 84.7,
+    "ridehus arkader": 6.6,
+    "teater ydermur": 84.7,
+    "teater arkader": 6.6,
+    "nordstald tagryg": 13.0,
+    "nordstald arkader": 6.6,
+    "sydstald tagryg": 13.55,
+    "sydstald arkader": 6.6,
+    "Kirke bredde": 28.4,
+    "Kirke længde": 60.0,
+    "Kuppel med top": 32.6,
+    "Joniske søjler": 4,
+    "Tårn": 106.0,
+    "Kroner": 3,
+    "Topkote 107": 107.0,
+    "Topkote 106": 106.0,
+    "Mellem pavilloner": 8.8,
+    "Ved broen": -253.6,
+    "Brohvælv": 3,
+    "Riddersal Endevæg": 40.0,
+    "Riddersal Langvæg": 14.0,
+    "Riddersal loft": 10.0,
+    "Gobelinfelter": 17,
+    "Halvbuer i Folketingssalen": 12
+  },
+  "par": 231,
+  "mindste_afstand": [
+    17.995000000000005,
+    "ridehus",
+    "nordstald"
+  ],
+  "afvigelse_retur": 0.0,
+  "antal": 7274,
+  "trekanter": 333900
+}

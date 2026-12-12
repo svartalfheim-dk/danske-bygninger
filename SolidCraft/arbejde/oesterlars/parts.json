@@ -1,0 +1,65 @@
+{
+ "sokkel": {
+  "name": "Landskab",
+  "size": 1188,
+  "tri": 886,
+  "bytes": 4871,
+  "count": 25
+ },
+ "rum": {
+  "name": "Rundskibet",
+  "size": 4038,
+  "tri": 3435,
+  "bytes": 28567,
+  "count": 63
+ },
+ "daab": {
+  "name": "Dåbskapellet",
+  "size": 7816,
+  "tri": 6756,
+  "bytes": 27109,
+  "count": 118
+ },
+ "hvaelv": {
+  "name": "Det ringformede hvælv",
+  "size": 2523,
+  "tri": 2650,
+  "bytes": 24040,
+  "count": 1
+ },
+ "ova": {
+  "name": "De øvre etager",
+  "size": 8676,
+  "tri": 10126,
+  "bytes": 74238,
+  "count": 59
+ },
+ "piller": {
+  "name": "Støttepillerne",
+  "size": 336,
+  "tri": 168,
+  "bytes": 2131,
+  "count": 14
+ },
+ "kor": {
+  "name": "Rundkor og apsis",
+  "size": 2976,
+  "tri": 3086,
+  "bytes": 28328,
+  "count": 41
+ },
+ "vaaben": {
+  "name": "Våbenhuset",
+  "size": 318,
+  "tri": 176,
+  "bytes": 1050,
+  "count": 9
+ },
+ "tag": {
+  "name": "Spåntaget",
+  "size": 43456,
+  "tri": 64852,
+  "bytes": 225488,
+  "count": 64
+ }
+}

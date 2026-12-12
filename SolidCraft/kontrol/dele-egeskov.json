@@ -1,0 +1,68 @@
+{
+ "model": "egeskov.sc",
+ "maal_med_plade": [
+  59.0,
+  63.0,
+  35.09
+ ],
+ "legemer": 1740,
+ "par": 36,
+ "mindste_afstand": 1.687,
+ "naermeste_par": [
+  "oest",
+  "bro"
+ ],
+ "visning": "Bygningens dele",
+ "forskydninger": {
+  "sokkel": [
+   0,
+   0,
+   -8
+  ],
+  "vest": [
+   -21,
+   -6,
+   2
+  ],
+  "oest": [
+   15,
+   4,
+   0
+  ],
+  "midte": [
+   0,
+   0,
+   8
+  ],
+  "tage": [
+   0,
+   7,
+   26
+  ],
+  "gavle": [
+   -4,
+   -24,
+   10
+  ],
+  "taarne": [
+   31,
+   -3,
+   0
+  ],
+  "spir": [
+   34,
+   0,
+   18
+  ],
+  "trappe": [
+   -36,
+   4,
+   0
+  ],
+  "bro": [
+   -6,
+   -18,
+   -4
+  ]
+ }
+}

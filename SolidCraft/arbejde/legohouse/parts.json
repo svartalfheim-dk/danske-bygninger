@@ -1,0 +1,72 @@
+{
+ "sokkel": {
+  "name": "Landskab",
+  "size": 8679,
+  "tri": 11016,
+  "bytes": 50771,
+  "count": 34
+ },
+ "torv": {
+  "name": "Det overdækkede torv",
+  "size": 360,
+  "tri": 180,
+  "bytes": 350,
+  "count": 15
+ },
+ "vest": {
+  "name": "De gule terrasser",
+  "size": 7298,
+  "tri": 5994,
+  "bytes": 10520,
+  "count": 209
+ },
+ "nord": {
+  "name": "De grønne terrasser",
+  "size": 2496,
+  "tri": 1248,
+  "bytes": 1255,
+  "count": 104
+ },
+ "oest": {
+  "name": "Den blå trappe",
+  "size": 7570,
+  "tri": 6326,
+  "bytes": 12910,
+  "count": 211
+ },
+ "syd": {
+  "name": "De røde terrasser",
+  "size": 5459,
+  "tri": 4116,
+  "bytes": 10043,
+  "count": 118
+ },
+ "terrasser": {
+  "name": "Det forskudte lag",
+  "size": 11508,
+  "tri": 6516,
+  "bytes": 10083,
+  "count": 419
+ },
+ "zoner": {
+  "name": "Fire farvefelter",
+  "size": 6319,
+  "tri": 3616,
+  "bytes": 8293,
+  "count": 244
+ },
+ "klods": {
+  "name": "Masterpiece Gallery",
+  "size": 699,
+  "tri": 614,
+  "bytes": 2241,
+  "count": 13
+ },
+ "lys": {
+  "name": "Otte ovenlys",
+  "size": 23359,
+  "tri": 24168,
+  "bytes": 113786,
+  "count": 56
+ }
+}

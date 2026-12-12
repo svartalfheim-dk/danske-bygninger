@@ -1,0 +1,58 @@
+{
+ "model": "rundetaarn.sc",
+ "maal_med_plade": [
+  23.0,
+  21.0,
+  45.69
+ ],
+ "legemer": 1455,
+ "par": 21,
+ "mindste_afstand": 1.0419,
+ "naermeste_par": [
+  "mur",
+  "snegl"
+ ],
+ "visning": "Bygningens dele",
+ "forskydninger": {
+  "sokkel": [
+   0,
+   0,
+   -8
+  ],
+  "mur": [
+   16,
+   5,
+   0
+  ],
+  "portal": [
+   -12,
+   -7,
+   -1
+  ],
+  "rebus": [
+   -8,
+   -14,
+   4
+  ],
+  "kerne": [
+   -13,
+   10,
+   0
+  ],
+  "snegl": [
+   1,
+   -4,
+   2
+  ],
+  "platform": [
+   -3,
+   4,
+   8
+  ],
+  "stjerner": [
+   7,
+   -4,
+   17
+  ]
+ }
+}

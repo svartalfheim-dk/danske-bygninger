@@ -1,0 +1,68 @@
+{
+ "model": "legohouse.sc",
+ "maal_med_plade": [
+  118.0,
+  94.0,
+  24.27
+ ],
+ "legemer": 1423,
+ "par": 36,
+ "mindste_afstand": 6.4658,
+ "naermeste_par": [
+  "torv",
+  "syd"
+ ],
+ "visning": "Bygningens dele",
+ "forskydninger": {
+  "sokkel": [
+   0,
+   0,
+   -8
+  ],
+  "torv": [
+   0,
+   -6,
+   -5
+  ],
+  "vest": [
+   -35,
+   0,
+   2
+  ],
+  "nord": [
+   -8,
+   41,
+   4
+  ],
+  "oest": [
+   33,
+   8,
+   3
+  ],
+  "syd": [
+   7,
+   -25,
+   2
+  ],
+  "terrasser": [
+   0,
+   -2,
+   21
+  ],
+  "zoner": [
+   0,
+   2,
+   39
+  ],
+  "klods": [
+   0,
+   0,
+   52
+  ],
+  "lys": [
+   0,
+   0,
+   65
+  ]
+ }
+}

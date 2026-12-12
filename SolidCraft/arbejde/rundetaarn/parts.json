@@ -1,0 +1,58 @@
+{
+ "sokkel": {
+  "name": "Landskab",
+  "size": 192,
+  "tri": 104,
+  "bytes": 357,
+  "count": 6
+ },
+ "mur": {
+  "name": "Den ydre cylinder",
+  "size": 25092,
+  "tri": 20630,
+  "bytes": 104160,
+  "count": 470
+ },
+ "portal": {
+  "name": "Portalen",
+  "size": 954,
+  "tri": 504,
+  "bytes": 2077,
+  "count": 33
+ },
+ "rebus": {
+  "name": "Kongens rebus",
+  "size": 7231,
+  "tri": 5116,
+  "bytes": 23442,
+  "count": 223
+ },
+ "kerne": {
+  "name": "Den hule kerne",
+  "size": 3028,
+  "tri": 5080,
+  "bytes": 46181,
+  "count": 3
+ },
+ "snegl": {
+  "name": "Sneglegangen",
+  "size": 25725,
+  "tri": 26988,
+  "bytes": 36160,
+  "count": 278
+ },
+ "platform": {
+  "name": "Udsigtsplatformen",
+  "size": 30471,
+  "tri": 33144,
+  "bytes": 161386,
+  "count": 222
+ },
+ "stjerner": {
+  "name": "Observatoriet",
+  "size": 11216,
+  "tri": 13074,
+  "bytes": 82119,
+  "count": 220
+ }
+}

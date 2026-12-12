@@ -1,0 +1,58 @@
+{
+ "sokkel": {
+  "name": "Landskab",
+  "size": 679,
+  "tri": 614,
+  "bytes": 5479,
+  "count": 8
+ },
+ "fod": {
+  "name": "Fundamentet",
+  "size": 144,
+  "tri": 72,
+  "bytes": 323,
+  "count": 6
+ },
+ "mur": {
+  "name": "Den hvide tårnkrop",
+  "size": 1824,
+  "tri": 912,
+  "bytes": 1386,
+  "count": 76
+ },
+ "doer": {
+  "name": "Døren i klitten",
+  "size": 396,
+  "tri": 216,
+  "bytes": 915,
+  "count": 12
+ },
+ "trappe": {
+  "name": "Trappen i tårnet",
+  "size": 5648,
+  "tri": 5520,
+  "bytes": 14693,
+  "count": 132
+ },
+ "galleri": {
+  "name": "Altanen og gesimsen",
+  "size": 1848,
+  "tri": 896,
+  "bytes": 1007,
+  "count": 84
+ },
+ "lanterne": {
+  "name": "Lanternens glas",
+  "size": 3389,
+  "tri": 3174,
+  "bytes": 16950,
+  "count": 27
+ },
+ "hat": {
+  "name": "Det røde tag",
+  "size": 890,
+  "tri": 1226,
+  "bytes": 12177,
+  "count": 6
+ }
+}

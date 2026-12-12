@@ -1,0 +1,52 @@
+{
+ "titel": "Rubjerg Knude Fyr",
+ "model": "rubjerg.sc",
+ "dele": 7,
+ "legemer": 351,
+ "lukkede": 351,
+ "trin": 371,
+ "fejl": 0,
+ "advarsler": 0,
+ "maal": [
+  6.65,
+  7.38,
+  24.63
+ ],
+ "top": 24.63,
+ "beregnet": 94.3,
+ "valgte": [
+  "mur"
+ ],
+ "areal_kort": 34.15,
+ "areal_model": 34.86,
+ "kilde": "GeoDanmark Vektor, Klimadatastyrelsen og GeoDanmark, CC BY 4.0, omarbejdet",
+ "sted": [
+  546540,
+  6367639
+ ],
+ "lokal_vinkel": 13.7,
+ "lokalId": "1017658221",
+ "registreret": "2024-05-16T14:27:36.339000Z",
+ "omrids": [
+  [
+   2.804,
+   2.888
+  ],
+  [
+   -3.068,
+   2.868
+  ],
+  [
+   -3.07,
+   -2.926
+  ],
+  [
+   2.828,
+   -2.923
+  ],
+  [
+   2.804,
+   2.888
+  ]
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "sokkel": {
+  "name": "Landskab",
+  "size": 2691,
+  "tri": 3990,
+  "bytes": 24863,
+  "count": 18
+ },
+ "hus": {
+  "name": "Magasinbygningen",
+  "size": 2940,
+  "tri": 1460,
+  "bytes": 2069,
+  "count": 125
+ },
+ "bund": {
+  "name": "Undermøllen",
+  "size": 1360,
+  "tri": 1080,
+  "bytes": 8506,
+  "count": 36
+ },
+ "galleri": {
+  "name": "Omgangen",
+  "size": 15854,
+  "tri": 24880,
+  "bytes": 121393,
+  "count": 88
+ },
+ "krop": {
+  "name": "Møllekroppen",
+  "size": 2889,
+  "tri": 3384,
+  "bytes": 29376,
+  "count": 27
+ },
+ "hat": {
+  "name": "Den drejelige hat",
+  "size": 2725,
+  "tri": 3704,
+  "bytes": 30037,
+  "count": 24
+ },
+ "vinger": {
+  "name": "De fire vinger",
+  "size": 4480,
+  "tri": 2324,
+  "bytes": 4201,
+  "count": 182
+ },
+ "rose": {
+  "name": "Vindrosen",
+  "size": 1710,
+  "tri": 2180,
+  "bytes": 15376,
+  "count": 29
+ },
+ "kvaern": {
+  "name": "Kværnen",
+  "size": 3128,
+  "tri": 3254,
+  "bytes": 19545,
+  "count": 12
+ }
+}

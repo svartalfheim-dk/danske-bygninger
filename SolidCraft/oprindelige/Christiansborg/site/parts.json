@@ -1,0 +1,191 @@
+{
+ "kirke": {
+  "name": "Slotskirken",
+  "size": 8297,
+  "tri": 6480,
+  "bytes": 24845,
+  "count": 239
+ },
+ "kuppel": {
+  "name": "Kirkekuplen",
+  "size": 2496,
+  "tri": 2862,
+  "bytes": 24846,
+  "count": 6
+ },
+ "taarn": {
+  "name": "Tårnet",
+  "size": 24222,
+  "tri": 29224,
+  "bytes": 177232,
+  "count": 352
+ },
+ "kongeport": {
+  "name": "Slotspladsfløjen",
+  "size": 20825,
+  "tri": 14677,
+  "bytes": 46649,
+  "count": 488
+ },
+ "nord": {
+  "name": "Kongefløjen",
+  "size": 41840,
+  "tri": 28181,
+  "bytes": 69610,
+  "count": 1041
+ },
+ "syd": {
+  "name": "Folketingsfløjen",
+  "size": 40898,
+  "tri": 27492,
+  "bytes": 68095,
+  "count": 1052
+ },
+ "kirkgang": {
+  "name": "Kirkeløngangen",
+  "size": 3518,
+  "tri": 2014,
+  "bytes": 3057,
+  "count": 89
+ },
+ "ret": {
+  "name": "Højesterets indgang",
+  "size": 3235,
+  "tri": 3445,
+  "bytes": 19292,
+  "count": 56
+ },
+ "minister": {
+  "name": "Ministergangen",
+  "size": 3518,
+  "tri": 2014,
+  "bytes": 3056,
+  "count": 89
+ },
+ "passage": {
+  "name": "Forbindelsesbygningen",
+  "size": 2242,
+  "tri": 1366,
+  "bytes": 1972,
+  "count": 73
+ },
+ "ridehus": {
+  "name": "Ridehuset",
+  "size": 17214,
+  "tri": 10176,
+  "bytes": 7690,
+  "count": 351
+ },
+ "nordstald": {
+  "name": "Nordre stald",
+  "size": 7151,
+  "tri": 4779,
+  "bytes": 11653,
+  "count": 139
+ },
+ "teater": {
+  "name": "Hofteatret og staldene",
+  "size": 17214,
+  "tri": 10176,
+  "bytes": 7705,
+  "count": 351
+ },
+ "sydstald": {
+  "name": "Søndre stald",
+  "size": 7146,
+  "tri": 4767,
+  "bytes": 11837,
+  "count": 139
+ },
+ "buenord": {
+  "name": "Nordre buegang",
+  "size": 9994,
+  "tri": 10737,
+  "bytes": 85903,
+  "count": 80
+ },
+ "pavnord": {
+  "name": "Nordre pavillon",
+  "size": 3553,
+  "tri": 3152,
+  "bytes": 19578,
+  "count": 84
+ },
+ "buesyd": {
+  "name": "Søndre buegang",
+  "size": 10015,
+  "tri": 10773,
+  "bytes": 85534,
+  "count": 80
+ },
+ "pavsyd": {
+  "name": "Søndre pavillon",
+  "size": 3556,
+  "tri": 3156,
+  "bytes": 20046,
+  "count": 84
+ },
+ "bro": {
+  "name": "Marmorbroen",
+  "size": 4412,
+  "tri": 2702,
+  "bytes": 4979,
+  "count": 146
+ },
+ "gaard": {
+  "name": "Indre Slotsgård",
+  "size": 5128,
+  "tri": 3948,
+  "bytes": 14643,
+  "count": 177
+ },
+ "bane": {
+  "name": "Ridebanen",
+  "size": 9850,
+  "tri": 10985,
+  "bytes": 48158,
+  "count": 183
+ },
+ "plads": {
+  "name": "Slotspladsen",
+  "size": 15533,
+  "tri": 22331,
+  "bytes": 91299,
+  "count": 112
+ },
+ "sokkel": {
+  "name": "Terræn",
+  "size": 6914,
+  "tri": 10535,
+  "bytes": 82642,
+  "count": 14
+ },
+ "ridder": {
+  "name": "Riddersalen",
+  "size": 32728,
+  "tri": 35610,
+  "bytes": 130946,
+  "count": 755
+ },
+ "salen": {
+  "name": "Folketingssalen",
+  "size": 61322,
+  "tri": 68518,
+  "bytes": 371407,
+  "count": 862
+ },
+ "salluk": {
+  "name": "Folketingssalen · loft og bagvæg",
+  "size": 4164,
+  "tri": 2172,
+  "bytes": 2307,
+  "count": 151
+ },
+ "ridderluk": {
+  "name": "Riddersalen · loft",
+  "size": 2552,
+  "tri": 1628,
+  "bytes": 3411,
+  "count": 81
+ }
+}

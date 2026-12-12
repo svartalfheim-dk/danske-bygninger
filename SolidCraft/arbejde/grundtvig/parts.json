@@ -1,0 +1,79 @@
+{
+ "sokkel": {
+  "name": "Landskab",
+  "size": 4127,
+  "tri": 6126,
+  "bytes": 32221,
+  "count": 32
+ },
+ "vest": {
+  "name": "Vestfacaden",
+  "size": 6126,
+  "tri": 3188,
+  "bytes": 6110,
+  "count": 247
+ },
+ "indgang": {
+  "name": "De tre portaler",
+  "size": 3882,
+  "tri": 2048,
+  "bytes": 4091,
+  "count": 135
+ },
+ "taarn": {
+  "name": "Tårnkirken",
+  "size": 9798,
+  "tri": 5272,
+  "bytes": 7334,
+  "count": 315
+ },
+ "skib": {
+  "name": "Midterskibet",
+  "size": 5144,
+  "tri": 3456,
+  "bytes": 4175,
+  "count": 145
+ },
+ "stole": {
+  "name": "Stolene i kirkerummet",
+  "size": 19872,
+  "tri": 9936,
+  "bytes": 3387,
+  "count": 828
+ },
+ "nord": {
+  "name": "Nordre sideskib",
+  "size": 10692,
+  "tri": 5556,
+  "bytes": 5993,
+  "count": 393
+ },
+ "syd": {
+  "name": "Søndre sideskib",
+  "size": 10692,
+  "tri": 5556,
+  "bytes": 5962,
+  "count": 393
+ },
+ "hvaelv": {
+  "name": "De spidse hvælv",
+  "size": 18696,
+  "tri": 28960,
+  "bytes": 156647,
+  "count": 155
+ },
+ "kor": {
+  "name": "Koret",
+  "size": 8609,
+  "tri": 10610,
+  "bytes": 94189,
+  "count": 129
+ },
+ "tag": {
+  "name": "Tegltaget",
+  "size": 45092,
+  "tri": 65864,
+  "bytes": 182707,
+  "count": 78
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "grundtvig": [
+  "https://www.grundtvigskirke.dk/kirken",
+  null,
+  "https://www.grundtvigskirke.dk/kirken/historien",
+  "https://dkarkitekter.dk/arkitekturstudier/grundtvigs-kirke",
+  null
+ ],
+ "rundetaarn": [
+  "https://www.rundetaarn.dk/article/maal-og-vaegt/",
+  "https://www.rundetaarn.dk/wp-content/uploads/2022/01/rt-udstilllingsplan-og-snit-1-200.pdf#page=1",
+  null,
+  "https://lex.dk/Rundet%C3%A5rn",
+  "https://www.rundetaarn.dk/intro/restaurering/"
+ ],
+ "egeskov": [
+  "https://trap.lex.dk/Egeskov_-_Slots-_og_Kulturstyrelsen",
+  "https://egeskov.dk/oplevelser/slottet/slottets-arkitektur",
+  "https://egeskov.dk/oplevelser/slottet/slotsguide",
+  "https://www.danskeherregaarde.dk/nutid/egeskov",
+  null,
+  null,
+  "https://egeskov.dk/oplevelser/slottet/ejerraekke"
+ ],
+ "dybboel": [
+  "https://www.moelle-forum.dk/rundt-til-danske-m-ller/register/d/dybb-l-m-lle",
+  null,
+  "https://lex.dk/Dybb%C3%B8l_M%C3%B8lle",
+  null,
+  "https://dagensbyggeri.dk/renovering/dybbol-molle-restaureres-for-35-millioner-kroner/"
+ ],
+ "oesterlars": [
+  "https://dac.dk/magazine/steder/osterlars-rundkirke-392",
+  null,
+  null,
+  "https://lex.dk/%C3%98sterlars_Kirke",
+  "https://www.oesterlarskirke.dk/",
+  "https://www.oesterlarskirke.dk/om-kirken/default-00793d1c32"
+ ],
+ "rubjerg": [
+  "https://naturstyrelsen.dk/nyheder/2025/marts/danmarksberoemt-fyr-renoveres-med-stoette-fra-realdania",
+  "https://naturstyrelsen.dk/find-et-naturomraade/naturguider/thy-og-vendsyssel/rubjerg-knude-og-rubjerg-klitplantage/oplevelser",
+  "https://realdania.dk/projekter/rubjergknude",
+  "https://www.arkitekturbilleder.dk/bygning/rubjerg-knude-fyr",
+  "https://naturstyrelsen.dk/nyheder/2019/november/nu-bliver-rubjerg-knude-fyr-genaabnet"
+ ],
+ "aros": [
+  "https://d-k2.dk/referencer/kultur/aros/",
+  null,
+  "https://www.arkitekturbilleder.dk/bygning/aros-museum-of-modern-art",
+  "https://dac.dk/magazine/steder/aros-evig-regnbue-over-aarhus-436",
+  "https://aarhuswiki.dk/wiki/ARoS_Kunstmuseum",
+  "https://www.aros.dk/permanente-vaerker/olafur-eliasson-your-rainbow-panorama-2011/",
+  "https://www.aros.dk/pressemeddelelser-og-pressekontakt/presse/aros-2026/"
+ ],
+ "legohouse": [
+  "https://www.archdaily.com/880900/lego-house-big?ad_medium=adbo_17",
+  "https://www.lego.com/cdn/product-assets/product.bi.additional.info.pdf/21037_EN_BI_Info_Booklet.pdf#page=10",
+  null,
+  "https://legohouse.com/da-dk/presse/den-kreative-leg",
+  "https://big.dk/projects/lego-brand-house-2740",
+  "https://legohouse.com/en-gb/what-s-on/masterpiece-gallery",
+  "https://www.lego.com/cdn/cs/aboutus/assets/blt3b90c6cf3fb867b8/The-LEGO-Group-Responsibility-Report-2014.pdf#page=14",
+  "https://www.lego.com/en-us/aboutus/news/2019/october/lego-house-grand-opening"
+ ]
+}

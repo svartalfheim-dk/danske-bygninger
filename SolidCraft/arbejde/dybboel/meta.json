@@ -1,0 +1,179 @@
+{
+ "key": "dybboel",
+ "title": "Dybbøl Mølle",
+ "view": [
+  24,
+  14
+ ],
+ "cut": [
+  "hat",
+  "vinger",
+  "rose",
+  "krop"
+ ],
+ "center": [
+  9,
+  0,
+  10
+ ],
+ "distance": 76,
+ "framing": [
+  24,
+  23
+ ],
+ "objects": {
+  "sokkel": {
+   "name": "Landskab",
+   "delta": [
+    0,
+    0,
+    -8
+   ],
+   "view": [
+    24,
+    14
+   ],
+   "anchor": null
+  },
+  "hus": {
+   "name": "Magasinbygningen",
+   "delta": [
+    11,
+    5,
+    0
+   ],
+   "view": [
+    18,
+    17
+   ],
+   "anchor": [
+    18,
+    -2.36,
+    3.3
+   ]
+  },
+  "bund": {
+   "name": "Undermøllen",
+   "delta": [
+    -7,
+    6,
+    -1
+   ],
+   "view": [
+    38,
+    10
+   ],
+   "anchor": [
+    0.3,
+    -4.76,
+    2.62
+   ]
+  },
+  "galleri": {
+   "name": "Omgangen",
+   "delta": [
+    -1,
+    -14,
+    4
+   ],
+   "view": [
+    24,
+    25
+   ],
+   "anchor": [
+    3,
+    -6,
+    4.84
+   ]
+  },
+  "krop": {
+   "name": "Møllekroppen",
+   "delta": [
+    7,
+    0,
+    3
+   ],
+   "view": [
+    34,
+    14
+   ],
+   "anchor": [
+    0.5,
+    -3.6,
+    9.34
+   ]
+  },
+  "hat": {
+   "name": "Den drejelige hat",
+   "delta": [
+    2,
+    0,
+    13
+   ],
+   "view": [
+    35,
+    14
+   ],
+   "anchor": [
+    1.2,
+    -2.6,
+    15.2
+   ]
+  },
+  "vinger": {
+   "name": "De fire vinger",
+   "delta": [
+    -15,
+    -12,
+    7
+   ],
+   "view": [
+    14,
+    9
+   ],
+   "anchor": [
+    0,
+    -4.44,
+    14.86
+   ]
+  },
+  "rose": {
+   "name": "Vindrosen",
+   "delta": [
+    6,
+    8,
+    8
+   ],
+   "view": [
+    139,
+    9
+   ],
+   "anchor": [
+    0.34,
+    5.64,
+    16.1
+   ]
+  },
+  "kvaern": {
+   "name": "Kværnen",
+   "delta": [
+    -11,
+    1,
+    6
+   ],
+   "view": [
+    30,
+    32
+   ],
+   "anchor": [
+    0,
+    -1.16,
+    6.26
+   ]
+  }
+ },
+ "section": [
+  -15,
+  37
+ ]
+}

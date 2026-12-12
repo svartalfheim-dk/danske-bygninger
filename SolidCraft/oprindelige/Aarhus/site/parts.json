@@ -1,0 +1,149 @@
+{
+ "kerne": {
+  "name": "Tårnets kerne",
+  "size": 1632,
+  "tri": 816,
+  "bytes": 900,
+  "count": 68
+ },
+ "ramme": {
+  "name": "Betonskelettet",
+  "size": 18288,
+  "tri": 9144,
+  "bytes": 3485,
+  "count": 762
+ },
+ "spil": {
+  "name": "Klokkespillet",
+  "size": 19455,
+  "tri": 24574,
+  "bytes": 80267,
+  "count": 110
+ },
+ "sydur": {
+  "name": "Uret mod Banegårdspladsen",
+  "size": 2069,
+  "tri": 1314,
+  "bytes": 8093,
+  "count": 66
+ },
+ "nordur": {
+  "name": "Uret mod Rådhuspladsen",
+  "size": 2070,
+  "tri": 1314,
+  "bytes": 8014,
+  "count": 66
+ },
+ "lav": {
+  "name": "Lavfløjen",
+  "size": 7782,
+  "tri": 3936,
+  "bytes": 4478,
+  "count": 313
+ },
+ "bue": {
+  "name": "Det hvælvede kobbertag",
+  "size": 1702,
+  "tri": 1162,
+  "bytes": 5598,
+  "count": 31
+ },
+ "hoej": {
+  "name": "Panoptikonfløjen",
+  "size": 61848,
+  "tri": 30924,
+  "bytes": 11327,
+  "count": 2577
+ },
+ "stribe": {
+  "name": "Ovenlys over kontorgangen",
+  "size": 1558,
+  "tri": 776,
+  "bytes": 1203,
+  "count": 66
+ },
+ "hoved": {
+  "name": "Hovedfløjen",
+  "size": 25416,
+  "tri": 12708,
+  "bytes": 6167,
+  "count": 1059
+ },
+ "indgang": {
+  "name": "Hovedindgangen",
+  "size": 5859,
+  "tri": 4344,
+  "bytes": 10808,
+  "count": 191
+ },
+ "hal": {
+  "name": "Rådhushallen",
+  "size": 36961,
+  "tri": 22774,
+  "bytes": 23790,
+  "count": 1289
+ },
+ "trappe": {
+  "name": "Trafikhallen og trappen",
+  "size": 26330,
+  "tri": 28320,
+  "bytes": 92409,
+  "count": 611
+ },
+ "raad": {
+  "name": "Byrådssalen",
+  "size": 20722,
+  "tri": 19360,
+  "bytes": 68241,
+  "count": 533
+ },
+ "tag": {
+  "name": "Hovedfløjens tag",
+  "size": 1104,
+  "tri": 552,
+  "bytes": 1467,
+  "count": 46
+ },
+ "shed": {
+  "name": "Hallens fire hvælv",
+  "size": 13874,
+  "tri": 11160,
+  "bytes": 9779,
+  "count": 109
+ },
+ "lys": {
+  "name": "Ovenlys ved trappen",
+  "size": 1560,
+  "tri": 780,
+  "bytes": 624,
+  "count": 65
+ },
+ "sokkel": {
+  "name": "Modelplade",
+  "size": 48,
+  "tri": 24,
+  "bytes": 134,
+  "count": 2
+ },
+ "park": {
+  "name": "Rådhusparken",
+  "size": 7221,
+  "tri": 8242,
+  "bytes": 72464,
+  "count": 96
+ },
+ "plads": {
+  "name": "Rådhuspladsen",
+  "size": 10328,
+  "tri": 14496,
+  "bytes": 76013,
+  "count": 99
+ },
+ "spring": {
+  "name": "Springvandet",
+  "size": 1036,
+  "tri": 1380,
+  "bytes": 13098,
+  "count": 9
+ }
+}

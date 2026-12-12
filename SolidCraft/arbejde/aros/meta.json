@@ -1,0 +1,179 @@
+{
+ "key": "aros",
+ "title": "ARoS",
+ "view": [
+  65,
+  24
+ ],
+ "cut": [
+  "glas",
+  "tag",
+  "lys",
+  "farver"
+ ],
+ "center": [
+  0,
+  0,
+  15.8
+ ],
+ "distance": 149,
+ "framing": [
+  48,
+  31
+ ],
+ "objects": {
+  "sokkel": {
+   "name": "Landskab",
+   "delta": [
+    0,
+    0,
+    -8
+   ],
+   "view": [
+    65,
+    24
+   ],
+   "anchor": null
+  },
+  "sale": {
+   "name": "Gallerierne",
+   "delta": [
+    -15,
+    -26,
+    1
+   ],
+   "view": [
+    51,
+    15
+   ],
+   "anchor": [
+    11,
+    -25.74,
+    23
+   ]
+  },
+  "by": {
+   "name": "Byfløjen",
+   "delta": [
+    9,
+    26,
+    2
+   ],
+   "view": [
+    -118,
+    15
+   ],
+   "anchor": [
+    11,
+    25.74,
+    23
+   ]
+  },
+  "gade": {
+   "name": "Museumsgaden",
+   "delta": [
+    0,
+    -3,
+    -5
+   ],
+   "view": [
+    92,
+    24
+   ],
+   "anchor": [
+    25.5,
+    -2.9129257115669636,
+    10
+   ]
+  },
+  "spiral": {
+   "name": "Spiraltrappen",
+   "delta": [
+    -31,
+    5,
+    0
+   ],
+   "view": [
+    65,
+    12
+   ],
+   "anchor": [
+    0,
+    -4,
+    25
+   ]
+  },
+  "glas": {
+   "name": "Glasfacaderne",
+   "delta": [
+    24,
+    -4,
+    2
+   ],
+   "view": [
+    82,
+    11
+   ],
+   "anchor": [
+    25.9,
+    -4,
+    23.83
+   ]
+  },
+  "tag": {
+   "name": "Tagterrassen",
+   "delta": [
+    3,
+    -2,
+    10
+   ],
+   "view": [
+    52,
+    49
+   ],
+   "anchor": [
+    18,
+    -14,
+    33.8
+   ]
+  },
+  "lys": {
+   "name": "Ringen på søjler",
+   "delta": [
+    2,
+    1,
+    16
+   ],
+   "view": [
+    41,
+    -10
+   ],
+   "anchor": [
+    13,
+    -20,
+    36
+   ]
+  },
+  "farver": {
+   "name": "Your rainbow panorama",
+   "delta": [
+    -3,
+    0,
+    24
+   ],
+   "view": [
+    46,
+    14
+   ],
+   "anchor": [
+    18.39,
+    -18.39,
+    38.9
+   ]
+  }
+ },
+ "section": [
+  65,
+  55
+ ]
+}

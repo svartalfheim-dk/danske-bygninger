@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>__TITLE__ · Bygningsatlas</title>
+<meta name="theme-color" content="#f5f3ed">
+<style>__STYLE__</style>
+</head>
+<body>
+<svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
+<symbol id="i-list" viewBox="0 0 24 24"><path d="M9 5h12M9 12h12M9 19h12M3 5h1M3 12h1M3 19h1"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7v.35" stroke-width="2.2"/></symbol>
+<symbol id="i-arr" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+<symbol id="i-up" viewBox="0 0 24 24"><path d="M6 18 18 6H7m11 0v11"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="i-minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+<symbol id="i-reset" viewBox="0 0 24 24"><path d="M3.5 4v5h5M4 9a8.6 8.6 0 1 1 .6 7"/></symbol>
+<symbol id="i-box" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10"/></symbol>
+<symbol id="i-stack" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+<symbol id="i-tag" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+<symbol id="i-door" viewBox="0 0 24 24"><path d="M3 21h18M5 21V10a7 7 0 0 1 14 0v11M12 21V3"/></symbol>
+<symbol id="i-rotate" viewBox="0 0 24 24"><path d="M5 9c-6 2-4 8 7 8s13-6 7-8m-11 5 4 3-4 3M12 3v9"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12c5-10 15-10 20 0-5 10-15 10-20 0z"/><circle cx="12" cy="12" r="3.5"/></symbol>
+<symbol id="i-focus" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5"/><path d="m12 6 5 3v6l-5 3-5-3V9z"/></symbol>
+<symbol id="i-north" viewBox="0 0 24 24"><path d="m12 2 8 18-8-4-8 4zM12 2v14"/><path d="m12 2 8 18-8-4z" fill="currentColor"/></symbol>
+</defs></svg>
+<div id="stage">
+<canvas id="model" tabindex="0" aria-label="__TITLE__ i 3D. Træk for at dreje og rul for at zoome. Brug piletasterne eller vælg i bygningslisten."></canvas>
+<div id="pins"></div>
+<div id="walk" hidden><button id="backpoint" aria-label="Forrige ståsted"><svg><use href="#i-arr"/></svg></button><div aria-live="polite"><small id="number"></small><span id="place"></span></div><button id="nextpoint" aria-label="Næste ståsted"><svg><use href="#i-arr"/></svg></button></div>
+<div id="hover" hidden></div>
+<div id="loading" role="status">Åbner __TITLE__ …</div>
+<button id="return" hidden><svg><use href="#i-arr"/></svg>Hele bygningen</button>
+</div>
+<header>
+<button id="brand" aria-label="Tilbage til hele __TITLE__"><svg id="crown" aria-hidden="true" viewBox="0 0 42 46" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#15463e" stroke-linejoin="round" stroke-width="2.15">
+<path d="M2.5 34V15.2L20.8 4 39.5 15.2V34L20.8 44Z" fill="#ecf1e8"/>
+<path d="M21 43.5v-19L2.5 15m18.5 9.5L39.5 15M8.6 37V18.4L27 7.8M14.7 40.2V21.5L33.3 11.4"/>
+<path fill="#15463e" stroke="none" d="m21 24.5 18.5-9.4v19L21 43.5Z"/>
+<path d="M27.2 40.5v-15l6.5-3.3v14.9" stroke="#ecf1e8" stroke-width="1.8"/>
+</svg>
+<span>__TITLE__<small>__SUB__</small></span></button>
+<nav><button class="pill" id="tilbage" aria-label="Tilbage til samlingen" title="Tilbage til samlingen"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Tilbage</span></button><button class="pill" id="browse" aria-label="Udforsk" aria-controls="panel" aria-expanded="false"><svg><use href="#i-list"/></svg><span>Udforsk</span></button>
+<button class="round" id="about" aria-label="Om modellen og kilder"><svg><use href="#i-info"/></svg></button></nav>
+</header>
+<div id="tools">
+<div id="hint"><svg><use href="#i-rotate"/></svg>Træk for at dreje <span></span> Vælg en del</div>
+<div id="dock">
+<button id="explode"><svg><use href="#i-stack"/></svg><span>Skil ad</span></button>
+<input type="range" min="0" max="100" step="1" value="0" id="split" aria-label="Hvor langt skal delene trækkes fra hinanden?" title="Træk bygningen fra hinanden">
+<i></i>
+<button id="labels" aria-label="Vis stednavne" title="Vis eller skjul stednavne" aria-pressed="true"><svg><use href="#i-tag"/></svg></button>
+<button id="views" aria-label="Vælg synsvinkel" title="Vælg synsvinkel" aria-expanded="false"><svg><use href="#i-box"/></svg></button>
+<button id="roof" aria-pressed="false" title="Se snit"><svg viewBox="0 0 24 24"><path d="M3 11 12 6l9 5-9 5-9-5zm0 5 9 5 9-5M9 4l3-2 3 2"/></svg><span>Se snit</span></button>
+<button id="rooms" aria-label="Udsyn" title="Udsyn"><svg><use href="#i-door"/></svg><span>Udsyn</span></button>
+</div>
+<div id="cameras" hidden></div>
+<div id="zooms"><button class="round" id="reset" title="Nulstil synsvinkel" aria-label="Nulstil synsvinkel"><svg><use href="#i-reset"/></svg></button><div class="vert"><button id="plus" aria-label="Zoom ind"><svg><use href="#i-plus"/></svg></button><button id="minus" aria-label="Zoom ud"><svg><use href="#i-minus"/></svg></button></div></div>
+</div>
+<aside id="panel" aria-label="Gå på opdagelse" hidden></aside>
+<dialog id="modal"><article></article></dialog>
+<script id="data" type="application/octet-stream">__DATA__</script>
+<script type="application/json" id="values">__VALUES__</script><script>__SCRIPT__</script>
+</body></html>

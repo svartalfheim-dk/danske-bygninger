@@ -1,0 +1,58 @@
+{
+ "model": "rubjerg.sc",
+ "maal_med_plade": [
+  17.0,
+  14.0,
+  25.62
+ ],
+ "legemer": 351,
+ "par": 21,
+ "mindste_afstand": 1.9301,
+ "naermeste_par": [
+  "galleri",
+  "lanterne"
+ ],
+ "visning": "Bygningens dele",
+ "forskydninger": {
+  "sokkel": [
+   0,
+   0,
+   -8
+  ],
+  "fod": [
+   -8,
+   -3,
+   -1
+  ],
+  "mur": [
+   6,
+   4,
+   0
+  ],
+  "doer": [
+   -3,
+   -8,
+   0
+  ],
+  "trappe": [
+   -7,
+   1,
+   2
+  ],
+  "galleri": [
+   2,
+   -3,
+   4
+  ],
+  "lanterne": [
+   -3,
+   1,
+   7
+  ],
+  "hat": [
+   2,
+   1,
+   9.8
+  ]
+ }
+}

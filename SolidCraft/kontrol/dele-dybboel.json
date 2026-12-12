@@ -1,0 +1,63 @@
+{
+ "model": "dybboel.sc",
+ "maal_med_plade": [
+  48.15,
+  25.0,
+  25.6
+ ],
+ "legemer": 541,
+ "par": 28,
+ "mindste_afstand": 2.0933,
+ "naermeste_par": [
+  "galleri",
+  "krop"
+ ],
+ "visning": "Bygningens dele",
+ "forskydninger": {
+  "sokkel": [
+   0,
+   0,
+   -8
+  ],
+  "hus": [
+   11,
+   5,
+   0
+  ],
+  "bund": [
+   -7,
+   6,
+   -1
+  ],
+  "galleri": [
+   -1,
+   -14,
+   4
+  ],
+  "krop": [
+   7,
+   0,
+   3
+  ],
+  "hat": [
+   2,
+   0,
+   13
+  ],
+  "vinger": [
+   -15,
+   -12,
+   7
+  ],
+  "rose": [
+   6,
+   8,
+   8
+  ],
+  "kvaern": [
+   -11,
+   1,
+   6
+  ]
+ }
+}

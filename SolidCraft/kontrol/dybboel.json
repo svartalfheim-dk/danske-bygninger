@@ -1,0 +1,79 @@
+{
+ "titel": "Dybbøl Mølle",
+ "model": "dybboel.sc",
+ "dele": 8,
+ "legemer": 541,
+ "lukkede": 541,
+ "trin": 618,
+ "fejl": 0,
+ "advarsler": 0,
+ "maal": [
+  40.85,
+  14.81,
+  24.69
+ ],
+ "top": 24.69,
+ "beregnet": 94.1,
+ "valgte": [
+  "bund",
+  "galleri",
+  "krop",
+  "hus"
+ ],
+ "areal_kort": 383.74,
+ "areal_model": 381.66,
+ "kilde": "GeoDanmark Vektor, Klimadatastyrelsen og GeoDanmark, CC BY 4.0, omarbejdet",
+ "sted": [
+  548597.35,
+  6084696.2
+ ],
+ "lokal_vinkel": -12.4,
+ "lokalId": "1057947783",
+ "registreret": "2015-05-06T17:16:09.000000Z",
+ "omrids": [
+  [
+   30.646,
+   7.26
+  ],
+  [
+   4.402,
+   6.292
+  ],
+  [
+   2.605,
+   6.593
+  ],
+  [
+   -1.411,
+   7.256
+  ],
+  [
+   -5.909,
+   4.803
+  ],
+  [
+   -7.338,
+   -0.436
+  ],
+  [
+   -4.837,
+   -5.476
+  ],
+  [
+   0.794,
+   -7.013
+  ],
+  [
+   6.03,
+   -3.118
+  ],
+  [
+   30.995,
+   -2.196
+  ],
+  [
+   30.646,
+   7.26
+  ]
+ ]
+}

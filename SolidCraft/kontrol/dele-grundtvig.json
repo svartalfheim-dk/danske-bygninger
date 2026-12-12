@@ -1,0 +1,73 @@
+{
+ "model": "grundtvig.sc",
+ "maal_med_plade": [
+  48.0,
+  90.0,
+  50.0
+ ],
+ "legemer": 2850,
+ "par": 45,
+ "mindste_afstand": 0.15,
+ "naermeste_par": [
+  "stole",
+  "nord"
+ ],
+ "visning": "Bygningens dele",
+ "forskydninger": {
+  "sokkel": [
+   0,
+   0,
+   -8
+  ],
+  "vest": [
+   -3,
+   -21,
+   0
+  ],
+  "indgang": [
+   -15,
+   -32,
+   0
+  ],
+  "taarn": [
+   0,
+   -3,
+   18
+  ],
+  "skib": [
+   0,
+   0,
+   1
+  ],
+  "stole": [
+   -25,
+   -8,
+   2
+  ],
+  "nord": [
+   -24,
+   3,
+   2
+  ],
+  "syd": [
+   24,
+   3,
+   2
+  ],
+  "hvaelv": [
+   -7,
+   1,
+   24
+  ],
+  "kor": [
+   0,
+   17,
+   1
+  ],
+  "tag": [
+   5,
+   5,
+   39
+  ]
+ }
+}

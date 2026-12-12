@@ -1,0 +1,197 @@
+{
+ "key": "egeskov",
+ "title": "Egeskov Slot",
+ "view": [
+  52,
+  20
+ ],
+ "cut": [
+  "tage",
+  "spir",
+  "gavle",
+  "vest",
+  "trappe"
+ ],
+ "center": [
+  0,
+  0,
+  12.4
+ ],
+ "distance": 113,
+ "framing": [
+  44,
+  26
+ ],
+ "objects": {
+  "sokkel": {
+   "name": "Landskab",
+   "delta": [
+    0,
+    0,
+    -8
+   ],
+   "view": [
+    52,
+    20
+   ],
+   "anchor": null
+  },
+  "vest": {
+   "name": "Det vestre langhus",
+   "delta": [
+    -21,
+    -6,
+    2
+   ],
+   "view": [
+    -46,
+    20
+   ],
+   "anchor": [
+    -10,
+    -11,
+    11
+   ]
+  },
+  "oest": {
+   "name": "Det østre langhus",
+   "delta": [
+    15,
+    4,
+    0
+   ],
+   "view": [
+    54,
+    14
+   ],
+   "anchor": [
+    9.1,
+    -11,
+    10.44
+   ]
+  },
+  "midte": {
+   "name": "Dobbeltmuren og brønden",
+   "delta": [
+    0,
+    0,
+    8
+   ],
+   "view": [
+    -73,
+    39
+   ],
+   "anchor": [
+    0.1,
+    1,
+    16.56
+   ]
+  },
+  "tage": {
+   "name": "De to tagrygge",
+   "delta": [
+    0,
+    7,
+    26
+   ],
+   "view": [
+    38,
+    30
+   ],
+   "anchor": [
+    4,
+    -9,
+    21.21
+   ]
+  },
+  "gavle": {
+   "name": "De kamtakkede gavle",
+   "delta": [
+    -4,
+    -24,
+    10
+   ],
+   "view": [
+    17,
+    8
+   ],
+   "anchor": [
+    -4.86,
+    -19.67,
+    21.2
+   ]
+  },
+  "taarne": {
+   "name": "De runde hjørnetårne",
+   "delta": [
+    31,
+    -3,
+    0
+   ],
+   "view": [
+    82,
+    14
+   ],
+   "anchor": [
+    12,
+    -22.81,
+    10.31
+   ]
+  },
+  "spir": {
+   "name": "Kobberspirene",
+   "delta": [
+    34,
+    0,
+    18
+   ],
+   "view": [
+    73,
+    15
+   ],
+   "anchor": [
+    11.3,
+    -21.6,
+    22.44
+   ]
+  },
+  "trappe": {
+   "name": "Trappetårnet",
+   "delta": [
+    -36,
+    4,
+    0
+   ],
+   "view": [
+    -114,
+    14
+   ],
+   "anchor": [
+    -16.97,
+    -0.4,
+    8.2
+   ]
+  },
+  "bro": {
+   "name": "Broerne",
+   "delta": [
+    -6,
+    -18,
+    -4
+   ],
+   "view": [
+    -56,
+    26
+   ],
+   "anchor": [
+    -18,
+    -4,
+    2.26
+   ]
+  }
+ },
+ "section": [
+  -79,
+  42
+ ]
+}
