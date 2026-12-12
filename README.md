@@ -5,25 +5,16 @@
 <p align="center">Skil ti danske bygninger ad i 3D, og gå på opdagelse i deres historie.</p>
 
 <p align="center">
-  <strong><a href="https://bygningsatlas.svartalfheim.dk/">Åbn galleriet</a></strong> ·
+  <strong><a href="https://bygningsatlas.svartalfheim.dk/">Galleri</a></strong> ·
   <a href="https://bygningsatlas.svartalfheim.dk/#kort">Kort</a> ·
   <a href="https://bygningsatlas.svartalfheim.dk/#tidslinje">Tidslinje</a> ·
   <a href="https://bygningsatlas.svartalfheim.dk/#fortaellinger">Fortællinger</a>
 </p>
 
 <p align="center">
-  <a href="https://bygningsatlas.svartalfheim.dk/#model/egeskov/dele"><picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="docs/egeskov-stille.webp">
-    <img width="32%" src="docs/egeskov.webp" alt="Åbn Egeskov Slot i 3D, og se de to langhuse hver for sig">
-  </picture></a>
-  <a href="https://bygningsatlas.svartalfheim.dk/#model/rundetaarn/dele"><picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="docs/rundetaarn-stille.webp">
-    <img width="32%" src="docs/rundetaarn.webp" alt="Åbn Rundetaarn i 3D, og se Sneglegangen omkring den hule kerne">
-  </picture></a>
-  <a href="https://bygningsatlas.svartalfheim.dk/#model/aros/dele"><picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="docs/aros-stille.webp">
-    <img width="32%" src="docs/aros.webp" alt="Åbn ARoS i 3D, og se regnbuen løftet fri af taget">
-  </picture></a>
+  <a href="https://bygningsatlas.svartalfheim.dk/#model/egeskov/dele"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/egeskov-stille.webp"><img width="32%" src="docs/egeskov.webp" alt="Åbn Egeskov Slot i 3D, og se de to langhuse hver for sig"></picture></a>
+  <a href="https://bygningsatlas.svartalfheim.dk/#model/rundetaarn/dele"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/rundetaarn-stille.webp"><img width="32%" src="docs/rundetaarn.webp" alt="Åbn Rundetaarn i 3D, og se Sneglegangen omkring den hule kerne"></picture></a>
+  <a href="https://bygningsatlas.svartalfheim.dk/#model/aros/dele"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/aros-stille.webp"><img width="32%" src="docs/aros.webp" alt="Åbn ARoS i 3D, og se regnbuen løftet fri af taget"></picture></a>
 </p>
 
 **Hvor er det lettest at gå op i Rundetaarn?** [Fjern ydermuren](https://bygningsatlas.svartalfheim.dk/#model/rundetaarn/loeft), og drej tårnet, så du ser ned på Sneglegangen. Følg først kanten langs kernen og så kanten langs vinduerne. Begge veje fører lige højt op. Hvilken ville du vælge?
