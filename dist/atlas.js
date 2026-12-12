@@ -1,6 +1,7 @@
 'use strict'
 const $=id=>document.getElementById(id)
 const shapes={
+ time:'<circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/>',
  cube:'<path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10M7.5 4.5l9 5"/>',
  grid:'<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',
  map:'<path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2zm6-2v16m6-14v16"/>',
@@ -19,6 +20,7 @@ const art=n=>window.STILLS?.[n]||'assets/'+n+'.webp'
 const main=$('indhold'),houses=window.HOUSES
 for(const b of houses){
  const info=window.REGISTER[b.id]
+ b.places=info.places||[]
  b.links={...info.links,...b.sources}
  b.parts=info.parts
  b.sections=info.sections
@@ -30,7 +32,7 @@ function modelPath(b,key,inside){
  return '#model/'+b.id+(key?'/'+key:'')+(inside?'/inde':'')
 }
 function modelButton(b,key='',label='Åbn i 3D',inside=false,style='primary'){
- const glyph=key==='tur'?'walk':key==='dele'?'layers':inside?'room':'cube'
+ const glyph=key==='tur'?'walk':['dele','loeft'].includes(key)?'layers':inside?'room':'cube'
  return '<a class="'+style+'" href="'+modelPath(b,key,inside)+'" aria-label="'+label+' · '+b.title+'">'+icon(glyph)+label+'</a>'
 }
 const link=(b,id)=>'<a target="_blank" rel="noopener noreferrer" href="'+b.links[id][1]+'">'+b.links[id][0]+'</a>'
@@ -43,7 +45,7 @@ function card(b){
  return `<article class="building ${b.tone}" data-house="${b.id}">
   <div class="art">
    <a class="model-link" href="${modelPath(b)}" aria-label="Udforsk ${b.title} i 3D">
-    <img class="whole" src="${art(b.id)}" alt="${b.alt}" width="1830" height="1210">
+    <img class="whole" loading="lazy" src="${art(b.id)}" alt="${b.alt}" width="1830" height="1210">
    </a>
    <button type="button" class="apart" aria-pressed="false" aria-label="Skil ${b.title} ad">${icon('layers')}<span>Skil ad</span></button>
   </div>
@@ -77,11 +79,30 @@ function storyTile([b,s]){
 function features(pairs,title='Fortællinger fra husene',more=true){
  return `<section class="features"><div class="sectionhead"><h2>${title}</h2>${more?'<a class="read" href="#fortaellinger">Alle fortællinger</a>':''}</div><div class="tiles">${pairs.map(storyTile).join('')}</div></section>`
 }
-function gallery(map){
- main.innerHTML=`<section class="intro">${heading('Danske bygninger','Drej bygningerne, skil dem ad, og gå på opdagelse i historien.')}
-  <nav class="views" aria-label="Vis samlingen som"><a href="#bygninger" ${map?'':'aria-current="page"'}>${icon('grid')}Galleri</a><a href="#kort" ${map?'aria-current="page"':''}>${icon('map')}Kort</a></nav></section>
-  ${map?mapHTML():`<section class="cards" aria-label="Bygninger">${houses.map(card).join('')}</section>`}
+const sequence=['christiansborg','grundtvig','aros','egeskov','aarhus-raadhus','rundetaarn','legohouse','oesterlars','dybboel','rubjerg']
+const galleryOrder=[...houses].sort((a,b)=>(sequence.indexOf(a.id)+1||1e3)-(sequence.indexOf(b.id)+1||1e3))
+function yearList(){
+ const year=b=>Number(String(b.year).match(/\d{3,4}/)?.[0]||0)
+ return `<ol class="years" aria-label="Bygninger efter årstal">${[...houses].sort((a,b)=>year(a)-year(b)).map(b=>
+  `<li><div class="date"><time>${b.year}</time><small>${b.yearNote}</small></div>
+   <a class="yearimg ${b.tone}" href="${modelPath(b)}"><img alt="Se ${b.title} i 3D" src="${art(b.id)}"></a>
+   <div><div class="meta">${b.city} · ${b.style}</div><h2><a href="#bygning/${b.id}">${b.title}</a></h2><p>${b.intro}</p>
+   <div class="actions">${modelButton(b,'','Åbn i 3D',false,'read')}<a class="read" href="#bygning/${b.id}">${icon('book')}Historie og kilder</a></div></div></li>`).join('')}</ol>`
+}
+function gallery(type){
+ const map=type==='kort',years=type==='tidslinje'
+ const msg=years?'Følg arkitekturen gennem tiden. Årstallet viser en begivenhed i hvert hus’ historie.':map?'Vælg en by på kortet for at se, hvilke bygninger du kan besøge.':'Udforsk '+houses.length+' bygninger i 3D. Drej dem, skil dem ad, og gå på opdagelse i historien.'
+ main.innerHTML=`<section class="intro">${heading('Danske bygninger',msg)}
+  <nav class="views" aria-label="Vis samlingen som"><a href="#bygninger" ${map||years?'':'aria-current="page"'}>${icon('grid')}Galleri</a><a href="#kort" ${map?'aria-current="page"':''}>${icon('map')}Kort</a><a href="#tidslinje" ${years?'aria-current="page"':''}>${icon('time')}Tidslinje</a></nav></section>
+  ${map?mapHTML():years?yearList():`<section class="cards" aria-label="Bygninger">${galleryOrder.map(card).join('')}</section>`}
   ${features(allStories.slice(0,3))}`
+ if(map){
+  const first=getHouse(location.hash.split('/')[1])
+  if(first){
+   const active=[...main.querySelectorAll('.pin')].find(n=>n.dataset.city===first.city)
+   active?.setAttribute('aria-current','location')
+  }
+ }
 }
 function mapHTML(){
  const cities=new Map()
@@ -91,21 +112,21 @@ function mapHTML(){
  }
  const pins=[...cities].map(([city,items],i)=>{
   const {xy:[x,y]}=items[0],left=(x-385000)*.002/11,top=(6470000-y)*.002/9.2
-  return `<a style="left:${left}%;top:${top}%" class="pin ${left<44?'west':''}" href="${items.length===1?modelPath(items[0]):'#kort/'+i}" aria-label="${city} · ${items.map(b=>b.title).join(', ')}"><span>${city}${items.length===1?'':' ('+items.length+')'}</span></a>`
+  return `<a style="left:${left}%;top:${top}%" data-city="${city}" class="pin ${(left>84||city==='Sønderborg'||city==='Billund')?'west':''}" href="${'#kort/'+items[0].id}" aria-label="${city} · ${items.map(b=>b.title).join(', ')}"><span>${city}${items.length===1?'':' ('+items.length+')'}</span></a>`
  }).join('')
  const selected=location.hash.split('/')[1]
- const list=[...cities][selected]?.[1]||houses
+ const list=selected&&getHouse(selected)?cities.get(getHouse(selected).city):houses
  return `<section class="mapbox">
  <div class="mapview"><div class="mapdraw"><img src="${window.STILLS?.danmark||'assets/danmark.svg'}" alt="Danmark" width="1100" height="920">${pins}</div></div>
- <div class="maplist"><h2>${list===houses?'Vælg en bygning':list[0].city}</h2>
+ <div class="maplist" tabindex="0" aria-label="Bygninger på kortet"><h2>${list===houses?'Vælg en bygning':list[0].city}</h2>
  ${list.map(b=>`<article><a class="little ${b.tone}" aria-label="Se ${b.title} i 3D" href="${modelPath(b)}"><img src="${art(b.id)}" alt=""></a>
  <div><small>${b.city} · ${b.year}</small><h3><a href="${modelPath(b)}">${b.title}</a></h3><a class="read" href="#bygning/${b.id}">Historie og kilder</a></div></article>`).join('')}
  ${list===houses?'':'<a class="read" href="#kort">Vis alle steder</a>'}
- <p class="credits">Kort fra <a href="https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/" target="_blank" rel="noopener">Natural Earth</a> · Adresser fra <a href="https://datafordeler.dk/dataoversigt/danmarks-adresseregister-dar/dar-graphql/" target="_blank" rel="noopener">DAR</a></p></div></section>`
+ <p class="credits">Kort fra <a href="https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/" target="_blank" rel="noopener">Natural Earth</a> · Adressedata fra <a href="https://datafordeler.dk/dataoversigt/danmarks-adresseregister-dar/dar-graphql/" target="_blank" rel="noopener">DAR</a></p></div></section>`
 }
 function storyIndex(id){
  const b=getHouse(id)
- main.innerHTML=`<section class="intro">${heading('Fortællinger','Fra de store brande til de små detaljer i messing og træ.')}</section>
+ main.innerHTML=`<section class="intro">${heading('Fortællinger','Fra vindrosen på Dybbøl Mølle til de otte ovenlys i Billund.')}</section>
  <div class="filters"><a href="#fortaellinger" ${b?'':'aria-current="page"'}>Alle</a>${houses.map(item=>`<a href="#fortaellinger/${item.id}" ${item===b?'aria-current="page"':''}>${item.short}</a>`).join('')}</div>
  <div class="tiles collections">${allStories.filter(([owner])=>!b||owner===b).map(storyTile).join('')}</div>`
 }
@@ -137,15 +158,15 @@ function article(b,s){
 function guide(b,section){
  return b.parts.filter(p=>p.group===section).map(p=>`<details id="del-${p.key}"><summary>${p.name}${icon('plus')}</summary><div>
  <p class="highlight">${p.fact}</p><h4>${p.lead}</h4><p>${p.note}</p>
- ${modelButton(b,p.key,'Se i 3D',p.group===4,'read')}
+ <div class="actions">${modelButton(b,p.key,'Se i 3D',p.group===4,'read')}${b.places.includes(p.key)?modelButton(b,p.key,'Se fra stedet',true,'read'):''}</div>
  ${sources(b,p.sources.join(' '))}</div></details>`).join('')
 }
 function building(b,part){
  main.innerHTML=`${crumb('Bygninger','bygninger')}${b.title}</nav>
  <section class="record">
  <div><div class="eyebrow">${b.city} · ${b.style}</div><h1>${b.title}</h1><p class="standfirst">${b.intro}</p>
- <dl><dt>Arkitekt${b.architects.includes(' og ')?'er':''}</dt><dd>${b.architects}</dd><dt>${b.yearNote}</dt><dd>${b.year}</dd><dt>Adresse</dt><dd>${b.address}</dd></dl>
- <div class="actions">${modelButton(b)}${modelButton(b,'tur','Tag på rundvisning',false,'read')}</div>
+ <dl><dt>${b.role||(b.architects.includes(' og ')?'Arkitekter':'Arkitekt')}</dt><dd>${b.architects}</dd><dt>${b.yearNote}</dt><dd>${b.year}</dd><dt>${b.id==='rubjerg'?'Sted':'Adresse'}</dt><dd>${b.address}</dd></dl>
+ <div class="actions">${modelButton(b)}${modelButton(b,'tur','Tag på rundvisning',false,'read')}${b.places.length?modelButton(b,'loeft','Se snit',false,'read'):''}</div>
  </div>
  <a class="recordart ${b.tone}" href="${modelPath(b,'dele')}" aria-label="Se ${b.title} skilt ad"><img alt="${b.title} adskilt i 3D" src="${art('dele-'+b.id)}"></a>
  </section>
@@ -155,7 +176,7 @@ function building(b,part){
  <div class="timeline"><h2>År for år</h2>${b.years.map(([year,text,r,key])=>`<div class="event"><time>${year}</time><div><p>${text}</p><div class="eventlinks">${modelButton(b,key,'Se i 3D',false,'read')}${link(b,r.split(' ')[0])}</div></div></div>`).join('')}</div></section>
  <section class="lookup"><div><h2>Bygningens dele</h2><p class="lead">Læs om de enkelte dele, eller se dem på nært hold i modellen.</p></div>
  <div class="chapters">${b.sections.map((s,i)=>`<section><h3>${s}</h3>${guide(b,i)}</section>`).join('')}</div></section>
- <section class="documentation"><div><h2>Fra tegning til model</h2><p>${b.limitations}</p><p>${b.mapcheck} Omridsene er også brugt som tegnegrundlag. Tallet beskriver alene sammenfald i plan.</p><button class="primary" data-plan="${b.id}">${icon("map")}Sammenlign omrids</button></div>
+ <section class="documentation"><div><h2>Fra tegning til model</h2><p>${b.limitations}</p><p>${b.mapcheck} Målet viser, hvor stor en del af det samlede omrids der er fælles. Kortet er også brugt som tegnegrundlag. Tallet siger ikke noget om nøjagtigheden i højden eller i de enkelte detaljer.</p><button class="primary" data-plan="${b.id}">${icon("map")}Sammenlign omrids</button></div>
  <div><h3>Tegninger og data</h3>${sources(b,b.maprefs)}<details class="allrefs"><summary>Alle kilder til ${b.short}${icon('plus')}</summary>${sources(b,Object.keys(b.links).join(' '))}</details></div></section>
  ${features(b.stories.slice(0,3).map(s=>[b,s]),'Fortællinger fra '+b.short)}`
  if(part&&b.parts.some(p=>p.key===part)){
@@ -174,13 +195,13 @@ function about(){
  <h2>Find dokumentationen</h2>
  <p>Vælg <strong>Historie og kilder</strong> på et bygningskort. Her finder du tidslinjen, opslag om de enkelte dele og de tegninger, der ligger til grund for modellen. Alt kan læses uden 3D.</p>
  <ul class="sources">${houses.map(b=>`<li><a href="#bygning/${b.id}">${b.title} · Historie og kilder</a></li>`).join('')}</ul>
- <h2>Kort og ophav</h2><p>Adresser og stedmarkeringer er hentet fra Danmarks Adresseregister via danske-data. Danmarkskortet er en forenkling af Natural Earths landegrænser. Omrids, højdedata og ortofoto er bearbejdet fra GeoDanmark og Klimadatastyrelsen. Christiansborg bygger desuden på Københavns Kommunes bymodel fra 2013.</p>
+ <h2>Kort og ophav</h2><p>Markørerne viser byer. De samler bygninger med samme bynavn. Stederne er fastlagt med danske-data fra Danmarks Adresseregister og GeoDanmarks bygningsomrids. Danmarkskortet er en forenkling af Natural Earths landegrænser. Omrids, højdedata og ortofoto er bearbejdet fra GeoDanmark og Klimadatastyrelsen. Christiansborg bygger desuden på Københavns Kommunes bymodel fra 2013.</p>
  <ul class="sources"><li><a href="https://datafordeler.dk/dataoversigt/danmarks-adresseregister-dar/dar-graphql/">DAR · Danmarks Adresseregister</a></li><li><a href="https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/">Natural Earth · Admin 0</a></li><li><a href="https://datafordeler.dk/vejledning/brugervilkaar/geodanmark-vektor/">GeoDanmark Vektor</a></li><li><a href="https://www.opendata.dk/city-of-copenhagen/kobenhavn-3d-bymodel">Københavns Kommune · Bydata</a></li><li><a href="https://creativecommons.org/licenses/by/4.0/deed.da">CC BY 4.0</a></li></ul></div>
  <aside class="photo"><a class="print sage" href="#model/aarhus-raadhus/trappe/inde"><img src="${art('trappe')}" alt="Inde i den runde trappe på Aarhus Rådhus"></a><div class="caption">Trafikhallen i Aarhus Rådhus</div></aside></section>`
 }
 const fold=s=>s.toLocaleLowerCase('da-DK').replaceAll('å','aa').replaceAll('ø','oe').replaceAll('æ','ae').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim()
 const records=houses.flatMap(b=>[
- [b.title,b.city+' · '+b.year,'#bygning/'+b.id,b.style+' '+b.architects+' '+b.address+' '+b.intro,'book'],
+ [b.title,b.city+' · '+b.year,'#bygning/'+b.id,b.style+' '+b.architects+' '+(b.id==='rundetaarn'?'Rundetårn ':'')+b.address+' '+b.intro,'book'],
  [b.title+' i 3D','Interaktiv model',modelPath(b),b.city+' '+b.style+' '+b.architects,'cube'],
  ...b.stories.map(s=>[s.title,b.short+' · Fortælling','#fortaelling/'+s.id,s.kind+' '+s.lead+' '+s.text.map(p=>p[0]).join(' '),'book']),
  ...b.parts.map(p=>[p.name,b.short+' · '+b.sections[p.group],modelPath(b,p.key,p.group===4),p.fact+' '+p.lead+' '+p.note,p.group===4?'room':'cube'])
@@ -279,7 +300,7 @@ function route(restore=false){
  else if(type==='fortaellinger'){tab='fortaellinger';storyIndex(id)}
  else if(type==='fortaelling'&&storyById(id)){tab='fortaellinger';article(...storyById(id))}
  else if(type==='om'){tab='om';about()}
- else gallery(type==='kort')
+ else gallery(type)
  for(const anchor of $('mainnav').children){
   if(anchor.hash==='#'+tab)anchor.setAttribute('aria-current','page')
   else anchor.removeAttribute('aria-current')

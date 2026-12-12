@@ -42,7 +42,7 @@ for(const b of HOUSES){
   media(s.cover)
   assert(keys.has(s.part))
   s.text.forEach(([,r])=>verify(r))
-  if(s.inside)assert(parts.some(p=>p.group===4&&p.key===s.part))
+  if(s.inside)assert(REGISTER[b.id].places?.includes(s.part)||parts.some(p=>p.group===4&&p.key===s.part))
   assert(s.quiz[1][s.quiz[2]])
  }
 }

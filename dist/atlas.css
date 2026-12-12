@@ -321,3 +321,93 @@ details .highlight{color:var(--accent);font-weight:580;margin-top:1px;font-size:
 #plan form{position:sticky;top:11px;height:0;display:flex;justify-content:end;margin-right:13px}
 #plan button{width:44px;height:44px;border-radius:50%;color:var(--ink);border:1px solid var(--line);background:#fff}
 #plan img{min-width:625px}
+
+.sand{--surface:#ede3d2;--bright:#f8f2e7;--wire:#755f41}
+.building{display:flex;flex-direction:column}
+.description{display:flex;flex-direction:column;flex:1}
+.description .actions{margin-top:auto}
+@media(min-width:1170px){
+ .cards{grid-template-columns:repeat(6,minmax(0,1fr));gap:26px}
+ .building{grid-column:span 2}
+ .building:nth-child(5n+4),.building:nth-child(5n+5){grid-column:span 3}
+ .building:is(:nth-child(5n+4),:nth-child(5n+5)) .art{aspect-ratio:2}
+ .description{padding:21px 23px 24px}
+ .description .meta{gap:7px;font-size:.81rem}
+ .description h2{font-size:clamp(1.9rem,2.38vw,2.3rem)}
+ .description .actions{gap:19px}
+ .description .actions a{font-size:.886rem;gap:7px}
+ .description .primary{padding:10px 16px}
+ .apart{top:12px;left:12px;padding:7px 12px}
+}
+@media(min-width:751px) and (max-width:1170px){
+ .intro{gap:16px}
+ .description .actions{gap:11px}
+ .description .actions a{font-size:.84rem;gap:6px}
+ .description .primary{padding-inline:13px}
+}
+.essay .print img:not(.blank){object-fit:contain}
+.essay .print:is(.hal,.sal,.ridder,.trappe,.raad,.grundtvig-2,.oesterlars-1,.aros-2) img{object-fit:cover}
+.story .print:not(.spir,.sal,.hal,.ridder,.trappe,.raad,.grundtvig-2,.oesterlars-1,.aros-2) img{object-fit:contain}
+.years{padding:0;margin:0;list-style:none}
+.years li{display:grid;grid-template-columns:minmax(168px,18%) 25% 1fr;gap:clamp(18px,3vw,53px);align-items:center;padding:28px 0;border-top:1px solid var(--line)}
+.years .date{display:flex;flex-direction:column;gap:8px}
+.years time{font:500 clamp(1.9rem,3vw,3rem)/1.07 var(--serif);color:var(--accent);letter-spacing:-.04em}
+.years small{color:var(--quiet);font-size:.91rem;line-height:1.32}
+.years h2{margin:8px 0;font-size:clamp(1.85rem,2.72vw,2.55rem)}
+.yearimg{display:block;aspect-ratio:1.5;border-radius:12px;background:var(--surface);overflow:hidden}
+.yearimg img{object-fit:contain;height:100%}
+.years p{max-width:52ch;color:var(--text);line-height:1.46}
+.years .actions{margin-top:5px}
+.pin[aria-current] span{color:white;background:var(--ink)}
+.pin[aria-current]:before{background:#0b4739;outline:2px solid #29574855}
+.maplist{min-height:0;overflow:auto;overscroll-behavior:contain}
+.maplist article{padding-block:14px}
+.maplist .little{width:24%;aspect-ratio:1.31}
+.little img{height:100%;object-fit:contain}
+.maplist .credits{margin-top:0}
+.maplist>a.read{padding:14px;margin-top:8px;border:1px solid var(--line);border-radius:24px}
+@media(min-width:751px){
+ .maplist{height:clamp(458px,44vw,635px)}
+ .mapview{overflow:hidden}
+ .mapdraw{width:min(100%,760px);margin:auto}
+}
+@media(max-width:750px){
+ .maplist{max-height:none;overflow:visible}
+ .mapview{max-height:none}
+ .mapdraw{width:100%;margin-block:10px}
+ .maplist .little{width:23%}
+ .years li{grid-template-columns:1fr 1.15fr;gap:20px}
+ .years li>div:last-child{grid-column:1/-1}
+ .years .date{gap:5px}
+ .years time{font-size:2rem}
+ .years .actions{gap:21px}
+ .years p{font-size:.98rem}
+ .years h2{font-size:2.08rem}
+ .years .date small{font-size:.86rem}
+ .views{align-self:flex-start}
+ .views a{padding:0 12px}
+}
+.mapdraw{container-type:inline-size}
+.mapdraw .pin{gap:4px;min-height:32px}
+@container(max-width:600px){
+ .mapdraw .pin{gap:3px;min-height:28px}
+ .mapdraw .pin span{font-size:clamp(.65rem,2.88cqw,.83rem);padding:5px 6px}
+ .mapdraw .pin[data-city="Østerlars"] span{position:relative;top:8px}
+ .mapdraw .pin:before{width:10px;height:10px;border-width:2px}
+ .mapdraw .pin{transform:translate(-7px,-50%)}
+ .mapdraw .pin.west{transform:translate(calc(-100% + 7px),-50%)}
+}
+@container(max-width:390px){
+ .mapdraw .pin span{padding:4px}
+ .mapdraw .pin{gap:2px}
+ .mapdraw .pin[data-city="Kværndrup"] span{position:relative;top:-3px}
+ .mapdraw .pin[data-city="Østerlars"] span{top:12px}
+}
+@media(max-width:470px){
+ .views a{padding:0 10px;gap:5px;font-size:.875rem}
+}
+@media(max-width:365px){
+ .views a{padding:0 8px;gap:4px;font-size:.83rem}
+ .views a svg{width:15px}
+ .intro .views{max-width:100%}
+}

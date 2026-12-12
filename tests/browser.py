@@ -39,23 +39,26 @@ with sync_playwright() as pw:
   assert p.evaluate("document.documentElement.scrollWidth<=innerWidth+1"),(p.url,p.viewport_size)
  def two(url,w,h,name):
   start(url,w,h)
-  assert p.locator('.building').count()==2
+  assert p.locator('.building').count()==p.evaluate('HOUSES.length')
   fits()
   shot('Galleri-'+name)
   assert not [c for c in connections if '/models/' in c]
-  click('.sage .apart')
-  click('.sage .primary')
+  click('[data-house=aarhus-raadhus] .apart')
+  click('[data-house=aarhus-raadhus] .primary')
   model('',1)
   frame.click('#tilbage')
   p.wait_for_selector('.separated')
-  assert p.locator('.sage .apart').inner_text()=='Saml'
+  assert p.locator('[data-house=aarhus-raadhus] .apart').inner_text()=='Saml'
   p.go_forward()
   model('',1)
   p.go_back()
   click('a[href="#kort"]')
   fits()
   shot('Kort-'+name)
-  click('.pin:not(.west)')
+  click('[data-city="Aarhus"]')
+  p.wait_for_selector('.maplist h2:text-is("Aarhus")')
+  assert p.locator('.maplist article').count()==2
+  click('.maplist .little')
   model()
   frame.click('#tilbage')
   p.wait_for_selector('.mapview')
@@ -107,8 +110,12 @@ with sync_playwright() as pw:
   start(base,w,h)
   fits()
   if w==320:shot('Smal')
-  for key in ['kort','fortaellinger','fortaelling/tre-kroner','bygning/christiansborg','bygning/aarhus-raadhus','om']:
+  for key in ['kort','tidslinje','fortaellinger','fortaelling/tre-kroner','bygning/christiansborg','bygning/aarhus-raadhus','om']:
    route('#'+key);fits()
+   if key=='tidslinje':
+    assert p.locator('.years li').count()==p.evaluate('HOUSES.length')
+    assert p.locator('.years h2').first.inner_text()=='Østerlars Rundkirke'
+    if w==1366:shot('Tidslinje')
    if w==1366 and key=='fortaellinger':shot('Historier')
    if w==390 and key=='bygning/aarhus-raadhus':shot('Bygning-mobil')
   close()
