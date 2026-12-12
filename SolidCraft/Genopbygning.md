@@ -64,7 +64,7 @@ solidcraft-cli eval samling.sc --json-out genaabnet.json --quiet
 1. Vælg et kort id og lav en opskrift som `src/rubjerg.py`. Brug unikke nøgler, beskrivende navne, passende startvinkler og forskydninger. Sokkel og landskab har deres egen komponent.
 2. Udarbejd et lokalt grundlag i samme format som `kortudsnit/`, og vælg relevante omrids i `src/efterse.py`. Sammenhold kort og højder med daterede arkitekturtegninger, snit og fotos. Notér ombygninger og usikre mål.
 3. Tilføj kilder, opslag, tidslinje, kamerapositioner og quizzer. Brug den nye nøgle i `huse`. Generér først geometri og kontroller, dernæst visninger og webfiler. Tilføj nøglen til standardlisten i `src/installer.py`, hvis den skal med ved fremtidig kørsel uden argumenter.
-4. Kontrollér galleriet, markøren på kortet, den fælles tidslinje og mindst ét opslag i hver gruppe. Kør prøverne i [projektets vejledning](../README.md). Lav en ny enkeltfil til offlinebrug fra projektets rodmappe.
+4. Kontrollér galleriet, markøren på kortet, den fælles tidslinje og mindst ét opslag i hver gruppe. Kør prøverne i [udviklervejledningen](../UDVIKLING.md#kør-og-test). Lav en ny enkeltfil til offlinebrug fra projektets rodmappe.
 
 ```sh
 node tests/catalog.mjs
