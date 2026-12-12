@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f9faf7">
+<meta name="description" content="Gå på opdagelse i dansk arkitektur. Skil Christiansborg og Aarhus Rådhus ad i 3D, besøg salene og følg bygningernes historie.">
+<title>Danske bygninger · Bygningsatlas</title>
+<link rel="icon" href="assets/atlas.svg" type="image/svg+xml">
+<link rel="stylesheet" href="atlas.css">
+<script defer src="register.js"></script>
+<script defer src="bygninger.js"></script>
+<script defer src="atlas.js"></script>
+</head>
+<body>
+<a class="skip" href="#indhold">Gå til indhold</a>
+<div id="site">
+<header class="mast"><div class="wrap bar">
+ <a href="#bygninger" class="brand"><img src="assets/atlas.svg" width="40" height="44" alt="">Bygningsatlas</a>
+ <nav id="mainnav" aria-label="Hovedmenu">
+  <a href="#bygninger">Bygninger</a><a href="#fortaellinger">Fortællinger</a><a href="#om">Om samlingen</a>
+ </nav>
+ <div class="quick">
+ <button class="searchbutton" aria-label="Søg i samlingen" aria-haspopup="dialog"><svg viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="7.5"/><path d="m16 16 5.2 5.2"/></svg><span>Søg</span></button>
+ <button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="mainnav"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+ </div>
+</div></header>
+<main id="indhold" tabindex="-1" class="wrap">
+ <noscript><h1>Danske bygninger</h1><p>Slå JavaScript til for at åbne samlingen og modellerne i 3D.</p></noscript>
+</main>
+<footer><div class="wrap foot"><a href="#bygninger" class="brand"><img src="assets/atlas.svg" width="31" height="34" alt="">Bygningsatlas</a><a href="#om">Metode og kilder</a><button type="button" class="searchbutton">Søg i samlingen</button></div></footer>
+</div>
+<dialog id="search" aria-label="Søg i samlingen">
+ <div class="searchtop"><svg viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="7.5"/><path d="m16 16 5.2 5.2"/></svg><input id="query" type="search" autocomplete="off" placeholder="Søg efter hus, arkitekt eller detalje" aria-label="Søg efter hus, arkitekt eller detalje"><button id="cancel" aria-label="Luk søgning"><svg viewBox="0 0 24 24"><path d="m5 5 14 14m-14 0L19 5"/></svg></button></div>
+ <div id="found" role="status"></div><div id="hits"></div>
+</dialog>
+<dialog id="plan" aria-label="Sammenligning af model og tagomrids"><form method="dialog"><button aria-label="Luk tegning"><svg viewBox="0 0 24 24"><path d="m5 5 14 14m-14 0L19 5"/></svg></button></form><img alt=""></dialog>
+<div id="viewer" hidden></div>
+</body>
+</html>
